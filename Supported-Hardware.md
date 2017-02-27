@@ -8,6 +8,8 @@
 * Strafe
 * Strafe RGB
 
+\* = hardware playback not supported. Settings will be saved to software only.
+
 ### Mice
 * M65 RGB
 * M65 PRO RGB
