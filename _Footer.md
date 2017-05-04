@@ -1,1 +1,1 @@
-# ¯\_(ツ)_/¯
+http://ckb-next.org/
