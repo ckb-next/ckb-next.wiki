@@ -1,6 +1,6 @@
 # General information
 
-All files required to create a .pkg for macOS lie here. The package is created on macOS with [Packages](http://s.sudre.free.fr/Software/Packages/about.html) tool, its template is saved under `ckb-next/ckb-next.pkgproj`.
+All files required to create a .pkg for macOS lie under `macos/`. The package is created on macOS with [Packages](http://s.sudre.free.fr/Software/Packages/about.html) tool, its template is saved under `ckb-next/ckb-next.pkgproj`.
 
 # Preparation
 
