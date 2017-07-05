@@ -1,3 +1,7 @@
+---
+This article is a stub. Don't edit it unless you know what you are doing. Don't follow it unless you know what you are doing.
+---
+
 There are three basic ways how to install this software: automatic, semi-automatic and manual methods.
 
 
