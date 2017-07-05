@@ -1,6 +1,6 @@
 # General information
 
-All files required to create a .pkg for macOS lie under `macos/`. The package is created on macOS with [Packages](http://s.sudre.free.fr/Software/Packages/about.html) tool, its template is saved under `ckb-next/ckb-next.pkgproj`.
+All files required to create a .pkg for macOS lie under `macos/`. The package is created on macOS with [Packages](http://s.sudre.free.fr/Software/Packages/about.html) tool, its template is saved under `macos/ckb-next/ckb-next.pkgproj`.
 
 # Preparation
 
@@ -23,4 +23,4 @@ Don't forget to:
 * run `Build -> Clean`. You don't want a package to report an error just because you didn't clean up and the settings interfere
 * update `VERSION_MAJOR`, `VERSION_MAJOR` and `VERSION_PATCH` **manually** in the main `CMakeLists.txt` after every annotated tag created in git
 
-As a result you'll see `ckb-next.pkg` in `ckb-next/build/ckb-next.pkg`.
+As a result you'll see `ckb-next.pkg` in `macos/ckb-next/build/ckb-next.pkg`.
