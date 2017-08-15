@@ -2,19 +2,19 @@
 This article is a stub. Don't edit it unless you know what you are doing. Don't follow it unless you know what you are doing.
 ---
 
-## CMake install options
+To pass some switch to CMake use `-DOPTION=VALUE` syntax. For example:
 
-To pass an option to CMake use `-DOPTION=VALUE` syntax.
-
-For example, to disable the animations and to build a release configuration one would write:
-
-```cmake
-cmake -DWITH_ANIMATIONS=OFF -DCMAKE_BUILD_TYPE=Debug ..
+```console
+cmake -DFOO=ON -DSURNAME=DOE -DBAR=OFF ..
 ```
 
-You can also configure the project in a GUI using `cmake-gui` and in a TUI using `ccmake` (if they are installed).
+turns on `FOO`, sets `SURNAME` to `"DOE"` string and turns off `BAR`.
 
-### Linux only
+# Linux-only options
+
+### `WITH_MVIZ`
+
+Build with music visualizer.
 
 | Option                | Description                           | Default value   |
 | :---------:           | :-------------:                       | :-------------: |
@@ -45,3 +45,6 @@ You can also configure the project in a GUI using `cmake-gui` and in a TUI using
 | WITH_RANDOM       | Build with "Random" animation   | ON              |
 | WITH_RIPPLE       | Build with "Ripple" animation   | ON              |
 | WITH_WAVE         | Build with "Wave" animation     | ON              |
+
+
+You can also configure the project in a GUI using `cmake-gui` and in a TUI using `ccmake` (if they are installed).
