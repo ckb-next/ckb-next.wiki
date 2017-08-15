@@ -28,7 +28,7 @@ Build with music visualizer. By default becomes `OFF` if `WITH_ANIMATIONS` is `O
 
 ### `INSTALL_DIR_ANIMATIONS:STRING="${CMAKE_INSTALL_LIBEXECDIR}/ckb-next-animations"`
 
-Where to install animations. `${CMAKE_INSTALL_LIBEXECDIR}` means the value of `[CMAKE_INSTALL_LIBEXECDIR](https://cmake.org/cmake/help/latest/module/GNUInstallDirs.html?highlight=libexecdir)` option, which is `libexec` according to GNU Coding Standards. Different for macOS.
+Where to install animations. `${CMAKE_INSTALL_LIBEXECDIR}` means the value of [`CMAKE_INSTALL_LIBEXECDIR`](https://cmake.org/cmake/help/latest/module/GNUInstallDirs.html?highlight=libexecdir) option, which is `libexec` according to GNU Coding Standards. Different for macOS.
 
 # macOS-only options
 
