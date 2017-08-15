@@ -62,3 +62,16 @@ sudo make uninstall
 ```
 
 The compilation and installation steps are required because `install` target generates an install manifest that later allows to determine which files to remove and what is their location.
+
+> __NOTE__: this works only with ckb-next >=0.2.9.
+
+If you have been using ckb-next 0.2.8 (with old `ckb` and `ckb-daemon` binaries) or even ckb <=0.2.7 (by ccMSC), you will have to remove files manually. First of all, you must terminate the GUI and stop the daemon. If you don't know how to do it, just repeat the process as above with minimal configuration:
+
+```console
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make
+sudo make install
+sudo make uninstall
+```
+
+This will ensure that it is safe to remove ckb/ckb-next files. While executing the above you will see 
