@@ -95,12 +95,6 @@ Execute pre-install tasks to ensure correct installation, such as: close the GUI
 
 > __Note__: privileged access is required for operations upon the daemon at configure time as it is owned by root. If this is unacceptable, disable `SAFE_INSTALL` and prepare the filesystem manually.
 
-### `SAFE_UNINSTALL:BOOL=ON`
-
-Execute pre-uninstall tasks to ensure correct removal, such as: close the GUI, stop and disable the daemon depending on an init system. Intended to be used with direct removals without package manager.
-
-> __Note__: Package maintainers are supposed to disable `SAFE_UNINSTALL` and provide idiomatic solutions according to their package managers' guidelines to ensure similar behaviour.
-
 ### `WITH_SHIPPED_QUAZIP:BOOL=OFF`
 
 Use shipped QuaZip5 instead of system package. Intended for distributions like Ubuntu 14.04 which lack QuaZip5 in the repositories. Otherwise, it is advised to always use a system package.
