@@ -24,7 +24,7 @@ Install `git` and clone the repository:
 git clone https://github.com/mattanger/ckb-next.git
 ```
 
-ckb-next uses [CMake](https://cmake.org/) during the build process. See [TODO: link](foo.bar) for the list of available switches.
+ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) wiki page for the list of available switches.
 
 Install the required (cmake, glibc, Qt5, libudev, zlib, libappindicator, quazip) and optional (libpulse) packages:
 
@@ -33,7 +33,7 @@ Install the required (cmake, glibc, Qt5, libudev, zlib, libappindicator, quazip)
 * Ubuntu (16.04+): `sudo apt-get install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev`
 * Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel`
 
-Generate the desired configuration with CMake (it is __highly__ recommended to read [TODO: link](foo.bar) before proceeding):
+Generate the desired configuration with CMake (it is __highly__ recommended to read [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) wiki page before proceeding):
 
 ```console
 cd ckb-next
