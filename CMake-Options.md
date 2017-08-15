@@ -41,6 +41,15 @@ For example:
 cmake -DCMAKE_PREFIX_PATH="/foo/bar/qt5" ..
 ```
 
+### `USE_BREW_QUAZIP:BOOL=ON`
+
+Use QuaZip package provided by Homebrew package manager. If you turn this option off, you have to pass the location of QuaZip installation root inside `CMAKE_PREFIX_PATH`. If `USE_BREW_QT5` is `OFF` too, you have to pass both paths as in a [;-list](https://cmake.org/cmake/help/latest/manual/cmake-language.7.html#lists).
+For example:
+
+```console
+cmake -DCMAKE_PREFIX_PATH="/path/to/quazip;/path/to/qt5" ..
+```
+
 ### `INSTALL_DIR_ANIMATIONS:STRING="ckb-next.app/Resources/ckb-next-animations"`
 
 Where to install animations. Different for Linux.
