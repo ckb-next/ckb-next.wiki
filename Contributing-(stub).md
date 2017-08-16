@@ -1,0 +1,1 @@
+You can contribute to the project by [opening a pull request](https://github.com/mattanger/ckb-next/pulls). If you'd like to contribute but don't know what you can do, take a look at [the issue tracker](https://github.com/mattanger/ckb-next/issues) and see if any features/problems are still unresolved. Feel free to ask if you'd like some ideas.
