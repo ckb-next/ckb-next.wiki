@@ -19,7 +19,7 @@ make -j6
 sudo make install
 ```
 
-# Building
+# Building mpkg
 
 After executing the commands above you are ready to proceed with the Packages application. To generate the package, open the template using Packages and choose `Build -> Build` in the Menu Bar. However the testing process is inevitable, so you can choose `Build -> Build and Run` immediately.
 
@@ -27,6 +27,18 @@ Don't forget to:
 * run `Build -> Clean` before building another one
 * update ckb-next version in the main `CMakeLists.txt` after every annotated tag created in git
 
-As a result you'll see `ckb-next_vX.Y.Z.mpkg` under `macos/pkgproj/build`.
+As a result you'll see `ckb-next.mpkg` under `macos/pkgproj/build`.
 
-> __TIP__: you can use package name in the template to name the `.mpkg` the way you like.
+> __TIP__: you can use package name in the template to name the `.mpkg` the way you like, however, this is not recommended as you will have to edit `appdmg.json`.
+
+# Building dmg
+
+To actually distribute something a `.dmg` must be created - this is a virtual disk with file compression, while `.mpkg` is essentially a directory. [Appdmg](https://github.com/LinusU/node-appdmg) script is used for that. To generate a basic dmg use:
+
+```code
+.../macos $ appdmg appdmg.json ckb-next.dmg
+```
+
+To control its behaviour edit `appdmg.json` and read the tool's docs.
+
+Upload the generated `.dmg` and remove it from the tree to not accidentally commit it.
