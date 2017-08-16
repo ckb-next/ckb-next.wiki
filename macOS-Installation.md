@@ -2,84 +2,93 @@
 This article is a stub. Don't edit it unless you know what you are doing. Don't follow it unless you know what you are doing.
 ---
 
-There are three basic ways how to install this software: automatic, semi-automatic and manual methods.
+# Pre-built package
 
-### Automatic method
+1. Download the latest `.mpkg` file from [Releases](https://github.com/mattanger/ckb-next/releases) page
+2. Double-click or `open *.mpkg` from Terminal and follow the on-screen instructions
 
-"Automatic" method means you run a macOS installer (in `.pkg` format) prepared by developers of this project and it does everything required.
+Launch `ckb-next` as you would normally do with a GUI program.
 
-##### Installing
+> __NOTE__: we are looking for maintainers to support Homebrew, MacPorts etc. Open an issue if you are willing to help.
 
-Official binary:
+# Build from source
 
-1. Download the latest `.pkg` file from [Releases](https://github.com/mattanger/ckb-next/releases) page
-2. Double-click and follow the on-screen instructions
+Install `git` and clone the repository:
 
-Then just launch `ckb-next` like you would normally do with any app.
+```console
+git clone https://github.com/mattanger/ckb-next.git
+cd ckb-next
+```
 
-*If you would like to maintain a package for Homebrew, we are happy to accept it, use [this issue](https://github.com/mattanger/ckb-next/issues/5) for communication*.
+> __NOTE__: git is the preferred way to obtain the source code, because it is used to versionize the binary.
 
-##### Uninstalling
+ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) for the list of available switches.
 
-The Mac way:
+Install the latest version of Xcode from the App Store. While it's downloading, open the Terminal and execute `xcode-select --install` to install Command Line Tools. Then open Xcode, accept the license agreement and wait for it to install any additional components (if necessary). When you see the "Welcome to Xcode" screen, from the top bar choose `Xcode -> Preferences -> Locations -> Command Line Tools` and select an SDK version.
 
-1. Remove ckb-next from `Applications`
-2. `sudo rm -f /Library/LaunchDaemons/ckb-next-daemon.plist` - removes daemon's plist
+Open a terminal.
 
-##### Upgrading
+Install [Homebrew](https://brew.sh/) and execute:
 
-Here's something you'd not like to hear: you can't really follow project's releases without "Watching" the whole thing. [At least we are not alone.](https://github.com/isaacs/github/issues/410) Nevertheless, press "Watch" and give it a try!
+```console
+brew install qt5 quazip
+```
 
-*However, as soon as somebody starts maintaining this on Homebrew, you can smoothly upgrade ckb-next with the package manager.*
+Generate the desired configuration with CMake:
 
-Anyway, if you managed to get a newer `.pkg`, just repeat what [Installing](MACOS_INSTALLATION.md#installing) describes.
+> __NOTE__: it is highly recommended to get familiar with [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) first.
 
+```console
+mkdir build && cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+```
 
-### Semi-automatic method
+> __NOTE__: here and afterwards in any wiki article it is desireable to launch `cmake ...` in a clean `build` directory. So, every time you `cd` into the build directory do `rm -rf *` in it. Or at least try building in a clean `build` directory before reporting issues with CMake. Even though CMake is supposed to pick up all the changes, on early stages of CMake usage throughout the project certain changes to CMake scripts might prevent desired behaviour.
 
-"Semi-automatic" means that you can still get the job done, but change some of the decisions made by the developers. On the other hand, it takes some time to download all the tools.
+Compile and install:
 
-##### Preparation for manual compilation:
+```console
+make
+sudo make install
+```
 
-ckb-next **requires** Qt5, Xcode Command Line Tools and Xcode itself.
+Launch `ckb-next` as you would normally do with a GUI program.
 
-* download Xcode from the App Store
-* install Command Line Tools using (guess what) the command line: `xcode-select --install`
-* install Qt5
-    * either using Homebrew: `brew install qt5` aka *the recommended way*
-    * or with an official Qt5 binary installer: [here](https://www.qt.io/download-open-source/) aka *the not recommended way*
+# Uninstallation
 
-If you decide to install Qt5 the second way you will need to set `BREW_QT5` to `OFF` and populate `CMAKE_PREFIX_PATH` with a root directory of Qt5 installation. Look at [CMake install options](CMAKE_CONFIG.md) to find out how.
+If you were using a pre-built package of ckb-next or ckb (any version):
 
-##### Building and installing
+* Open a terminal
+* Execute:
+    ```console
+    killall -9 ckb
+    killall -9 ckb-next
+    sudo unload -w /Library/LaunchDaemons/com.ckb.daemon.plist
+    sudo unload -w /Library/LaunchDaemons/org.next.ckb.daemon.plist
+    sudo rm -r /Applications/ckb.app
+    sudo rm -r /Applications/ckb-next.app
+    sudo rm /Library/LaunchDaemons/com.ckb.daemon.plist
+    sudo rm /Library/LaunchDaemons/org.next.ckb.daemon.plist
+    sudo rm /Library/Application\ Support/ckb-next-daemon
+    ```
 
-Step-by-step:
+> __NOTE__: you will almost certainly receive a few errors like `No such file or directory`. Don't worry, it's okay.
 
-* *clone* the repository (don't just download the zip! we need to have git information)
-* `cd` into the source directory
-* run
-	1. `mkdir build && cd build` - required for CMake's out-of-source build
-	2. `cmake ..` - generates CMake configuration files and Makefiles. Here you can pass different options and customize your installation. See [CMake install options](CMAKE_CONFIG.md) for the full list of options.
-	3. `make -j"$(getconf _NPROCESSORS_ONLN)"` - compiles the code using all cores
-	4. `sudo make install`
-	5. as the comment says at the end of the installation, 
-	```
-	sudo chown -R $(whoami):staff /Applications/ckb-next.app
-	```
+Otherwise, ckb-next provides `uninstall` target, but it's a bit hacky. You should recall all `-DOPTION=VALUE` flags you have used when generating the configuration for installation, build `install` target and then build `uninstall` target. For example:
 
-##### Upgrading
+```console
+cmake -DCMAKE_BUILD_TYPE=Release -DWITH_GUI=OFF -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBEXECDIR=lib ..
+make
+sudo make install
+sudo make uninstall
+```
 
-To install a new version remove the old source code directory and continue with [Building](LINUX_INSTALLATION.md#building) (starting from cloning again). CMake will replace everything for you. You may need to reboot afterwards.
+The compilation and installation steps are required because `install` target generates an install manifest that later allows to determine which files to remove and what is their location.
 
-##### Uninstalling
+> __NOTE__: this method works only with ckb-next >=0.2.9.
 
-The repository contains a script. Run `sudo macos/uninstall.sh` provided that you are in the ckb-next source code root directory.
+> __NOTE__: this method is the preferred and supported way to remove ckb-next.
 
+> __NOTE__: this method will _not_ remove any of the files belonging to ckb-next <=0.2.8 or ckb <=0.2.7 _if they are not overlapping with ckb-next >=0.2.9_. It will only _ensure_ it is safe to remove any ckb-related files, whatever the version would be, and only remove ckb-next >=0.2.9 components.
 
-### Manual method
-
-"Manual" method means you're on your own. Do what you want and how you want. Not recommended for users not familiar with the project.
-
-If you are reading this we suppose you can hack on the project and figure everything out yourself.
-
-You are highly advised to take a look at `CMakeLists.txt` files here and there before trying to install/remove something manually, especially on `install()` instructions. It contains all the information you might need. Then there's `macos` directory in the root of the source tree which describes how to generate your own `.pkg` if you want.
+If you have been using ckb-next 0.2.8 (with old `ckb` and `ckb-daemon` binaries) or even ckb <=0.2.7 (by ccMSC), you will have to remove files manually. The example of removal for pre-built packages above is also suitable for removal after manual compilation. It is possible to encounter some leftovers, those commands are not panacea.
