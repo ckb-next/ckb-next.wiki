@@ -16,9 +16,9 @@ Below is the list of all available options with their description. The syntax of
 cmake -DWITH_MVIZ=ON ..
 ```
 
-> __Note__: if you want to configure multiple options, you must do so in one call to cmake, as shown in the very first example.
+> __NOTE__: if you want to configure multiple options, you must do so in one call to cmake, as shown in the very first example.
 
-> __Note__: you can also configure the project in a GUI using `cmake-gui` and in a TUI using `ccmake` (if they are installed).
+> __NOTE__: you can also configure the project in a GUI using `cmake-gui` and in a TUI using `ccmake` (if they are installed).
 
 # Linux-only options
 
@@ -100,9 +100,9 @@ Build with 'Wave' animation. Requires `WITH_ANIMATIONS` and `WITH_GUI` to be `ON
 
 Execute pre-install tasks to ensure correct installation, such as: close the GUI, stop and disable the daemon depending on an init system. Intended to be used with direct installations without package manager.
 
-> __Note__: Package maintainers are supposed to disable `SAFE_INSTALL` and provide idiomatic solutions according to their package managers' guidelines to ensure similar behaviour.
+> __NOTE__: Package maintainers are supposed to disable `SAFE_INSTALL` and provide idiomatic solutions according to their package managers' guidelines to ensure similar behaviour.
 
-> __Note__: privileged access is required for operations upon the daemon at configure time as it is owned by root. If this is unacceptable, disable `SAFE_INSTALL` and prepare the filesystem manually.
+> __NOTE__: privileged access is required for operations upon the daemon at configure time as it is owned by root. If this is unacceptable, disable `SAFE_INSTALL` and prepare the filesystem manually.
 
 ### `WITH_SHIPPED_QUAZIP:BOOL=OFF`
 
