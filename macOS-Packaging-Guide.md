@@ -14,7 +14,7 @@ The package is generated based on a fixed up bundle, so first one needs to insta
 git clone https://github.com/mattanger/ckb-next.git
 cd ckb-next
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=10.10 ..
 make -j6
 sudo make install
 ```
