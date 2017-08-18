@@ -20,6 +20,8 @@ cmake -DWITH_MVIZ=ON ..
 
 > __NOTE__: you can also configure the project in a GUI using `cmake-gui` and in a TUI using `ccmake` (if they are installed).
 
+> __NOTE__: all variables here, unless otherwise stated, are created by ckb-next. For a full list of all CMake variables and properties see [CMake documentation](https://cmake.org/cmake/help/latest/index.html).
+
 # Linux-only options
 
 ### `WITH_MVIZ:BOOL=ON`
