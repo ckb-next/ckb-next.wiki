@@ -4,6 +4,8 @@ This article is a stub. Don't edit it unless you know what you are doing. Don't 
 
 All files required to create a `.mpkg` for macOS lie under `macos/`. The package is created on macOS with [Packages](http://s.sudre.free.fr/Software/Packages/about.html) tool, its template is saved under `macos/pkgproj/ckb-next.pkgproj`. [Appdmg](https://github.com/LinusU/node-appdmg) is used to create a virtual disk, its template is saved under `macos/pkgproj/appdmg.json`.
 
+> __NOTE__: as a side effect ckb-next will be installed at your computer. This is due to the fact that a package is currently generated based off of files in the system paths. This might change in the future.
+
 ### Prerequisites
 
 ```console
