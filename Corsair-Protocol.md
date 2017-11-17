@@ -239,7 +239,7 @@ Example response:
 
 ### `0e 13 11 0X` - Query Xth zone colour
 
-Returns the current colour of the logo zone.
+Returns the current colour of the Xth zone. It responds to zone 0 and 1 on my mouse.
 
 Example response:
 ```
