@@ -45,6 +45,8 @@ Example response from an M65 Pro RGB:
 
 `0e 13 02` - Mouse DPI.
 
+There are six mouse DPI modes - sniper mode at 0, and 5 user-selectable modes from 1-6.
+
 `0e 13 02 00` - Mouse DPI indicator mode - note this is not the same as the DPI mode.
 
 Example response:
@@ -53,7 +55,7 @@ Example response:
 13 [Mouse]
 02 [DPI]
 00 [DPI Indicator mode]
-02 [Mode 2]
+02 [User mode 2]
 ```
 
 `0e 13 02 01` - Mouse DPI mode.
@@ -64,6 +66,19 @@ Example response:
 13 [Mouse]
 02 [DPI]
 01 [DPI Mode]
-02 [Mode 2]
+02 [User mode 2]
+```
+
+`0e 13 03 00`, `0e 13 03 01` - Mouse lift height.
+
+There are 4 lift height modes, from Low at 1 to High at 5. Anything outside this range should be accepted, but assumed to be Low.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+03 [Lift height]
+01 [??? - the mouse accepts 0 and 1, but doesn't reply to anything outside of that]
+02 [Medium lift height]
 ```
 
