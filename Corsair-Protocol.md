@@ -215,19 +215,19 @@ Example response:
 00 [??? - Unhelpful, I know.]
 ```
 
-### *`0e 13 11 00`*, *`0e 13 11 01`* - ???
+### `0e 13 11 0X` - Query Xth zone colour
 
-This might be a short int.
+Returns the current colour of the logo zone.
 
 Example response:
 ```
 0e [Read command]
 13 [Mouse]
-11 [???]
-00 [???]
-ff [???]
-ff [??? - 0xffff is definitely a 16-bit int]
-00 [???]
+11 [Colour]
+00 [Lighting zone 0]
+ff [Colour red channel]
+ff [Colour green channel]
+00 [Colour blue channel]
 ```
 
 ### *`0e 13 dX 00`*, `0e 13 dX 01` - Query Xth DPI zone info.
