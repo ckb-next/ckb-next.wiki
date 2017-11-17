@@ -9,12 +9,34 @@ If we aren't sure what a command does, we'll put the dubious command in *italics
 ## What we know so far
 
 All packets have a 64 byte payload, padded with zeroes.
+The first four bytes of the command are echoed in the response packet.
+
 - `07` - Write command - does not get a reply from the board.
 - `0e` - Read command - gets a reply from the board.
 
-## `0e` fields
+## Host to device
 
-The first four bytes of the command are echoed in the response packet.
+## `07` fields - write property
+
+### `07 02` - Reset
+
+### `07 02 00` - Medium reset
+
+So named because it takes an amount of time in between the fast reset and the slow reset. 
+
+### `07 02 01` - Fast reset
+
+This seems to be a quick-ish reset.
+
+### `07 02 aa` - Rat poison
+
+So named because it kills my mouse, turning the lights off and disconnecting from USB, requiring a power cycle to work again.
+
+### `07 02 f0` - Slow reset
+
+This takes about a second to reset. It's sent after firmware updating, for example.
+
+## `0e` fields - read property
 
 ### *`0e 0e`* - ???
 
