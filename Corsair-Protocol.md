@@ -36,6 +36,26 @@ So named because it kills my mouse, turning the lights off and disconnecting fro
 
 This takes about a second to reset. It's sent after firmware updating, for example.
 
+### `07 04` - Special function control
+
+### `07 04 01` - Special function hardware control
+
+On mice, this makes the physical DPI and sniper buttons control the DPI settings, and the mouse will report an amplified mouse movement accordingly. On keyboards, this lets the hardware control the M-keys. This is the default in HID mode.
+
+### `07 04 02` - Special function software control
+
+On mice, this makes the physical DPI and sniper buttons generate events, but the mouse will do nothing about them by itself. On keyboards, this generates driver events for the M-keys. This is the default in Corsair mode.
+
+### *`07 05`* - Lighting control
+
+### *`07 05 01`* - Switch to hardware lighting control
+
+The ckb code says this is meant to enable hardware lighting control, like when the device comes out of reset. However, I can't get anything from it. Perhaps it requires you to set a colour and then switch it into hardware mode?
+
+### *`07 05 02`* - Switch to software lighting control
+
+The ckb code says this is meant to enable software lighting control, like when the device is used by CUE. However, it just turns off all the lights.
+
 ## `0e` fields - read property
 
 ### *`0e 0e`* - ???
@@ -57,9 +77,8 @@ Example response:
 
 ckb-next only parses from the first 16 bytes.
 
-Example response from an M65 Pro RGB:
+Example response:
 ```
-[First four bytes of command:]
 0e [Read command]
 01 [Firmware information]
 00 [Invalid bytes here from the host are accepted and ignored]
@@ -276,6 +295,8 @@ ff [DPI light green channel]
 ff [DPI light blue channel]
 ```
 
+### `0e 15` - mode information
+
 ### `0e 15 01 0X` - Query Xth mode ID
 
 This returns a 16-byte GUID, plus a 4-byte "modified" flag for the Xth mode.
@@ -290,6 +311,8 @@ Example response:
 <16 byte little endian GUID, omitted for brevity>
 <4 byte little endian modified flag, omitted for brevity>
 ```
+
+### `0e 16` - mode names
 
 ### `0e 16 01 0X` - Query Xth mode name
 
