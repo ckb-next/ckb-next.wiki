@@ -73,7 +73,7 @@ Example response:
 01 [Firmware information]
 00 [Invalid bytes here from the host are accepted and ignored]
 00 [Invalid bytes here from the host are accepted and ignored]
-01 [???]
+01 [??? - Possibly 16.8M colour support?]
 01 [???]
 00 [???]
 01 [???]
