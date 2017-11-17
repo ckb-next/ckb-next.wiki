@@ -1,5 +1,5 @@
-Corsair Protocol
-================
+Corsair Version 2 Protocol
+==========================
 
 Guidance
 --------
@@ -22,12 +22,12 @@ Example response from an M65 Pro RGB:
 [First four bytes of command:]
 0e [Read command]
 01 [Firmware information]
-00 [Zero bytes from command]
-00
+00 [Invalid bytes here from the host are accepted and ignored]
+00 [Invalid bytes here from the host are accepted and ignored]
 01 [???]
-01
-00
-01 
+01 [???]
+00 [???]
+01 [???]
 06 [Firmware version low byte]
 02 [Firmware version high byte]
 04 [Bootloader version low byte]
@@ -82,3 +82,15 @@ Example response:
 02 [Medium lift height]
 ```
 
+`0e 13 04 00`, `0e 13 04 01` - Mouse angle snap.
+
+Mouse angle snap is either off (0) or on (1).
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+04 [Angle snap]
+01 [??? - the mouse accepts 0 and 1, but doesn't reply to anything outside of that]
+00 [Angle snap is off]
+```
