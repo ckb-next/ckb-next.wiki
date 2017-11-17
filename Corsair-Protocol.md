@@ -28,9 +28,9 @@ So named because it takes an amount of time in between the fast reset and the sl
 
 This seems to be a quick-ish reset.
 
-### `07 02 aa` - Rat poison
+### `07 02 aa` - Reboot to bootloader
 
-So named because it kills my mouse, turning the lights off and disconnecting from USB, requiring a power cycle to work again.
+This reboots to the built-in bootloader, appearing as a virtual FAT12 device. Don't try to write to the bootloader through this on Linux at least - the device doesn't take write reordering very well.
 
 ### `07 02 f0` - Slow reset
 
