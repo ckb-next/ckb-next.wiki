@@ -1,6 +1,10 @@
 Corsair Protocol
 ================
 
+Guidance
+--------
+If bytes are omitted from the response, it means that we don't think they matter.
+
 What we know so far
 -------------------
 All packets have a 64 byte payload, padded with zeroes.
@@ -12,13 +16,6 @@ All packets have a 64 byte payload, padded with zeroes.
 The first four bytes of the command are echoed in the response packet.
 
 `0e 01` - Firmware identification. ckb-next only parses from the first 16 bytes.
-
-Example from CKB:
-```
-0e [Read command]
-01 [Firmware information]
-<62 zero bytes>
-```
 
 Example response from an M65 Pro RGB:
 ```
@@ -43,3 +40,30 @@ Example response from an M65 Pro RGB:
 
 <A lot more data, that we're still figuring out>
 ```
+
+`0e 13` - Mouse-related functions (we think)
+
+`0e 13 02` - Mouse DPI.
+
+`0e 13 02 00` - Mouse DPI indicator mode - note this is not the same as the DPI mode.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+02 [DPI]
+00 [DPI Indicator mode]
+02 [Mode 2]
+```
+
+`0e 13 02 01` - Mouse DPI mode.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+02 [DPI]
+01 [DPI Mode]
+02 [Mode 2]
+```
+
