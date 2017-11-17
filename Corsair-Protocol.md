@@ -10,9 +10,12 @@ If we aren't sure what a command does, we'll put the dubious command in *italics
 
 All packets have a 64 byte payload, padded with zeroes.
 The first four bytes of the command are echoed in the response packet.
+The protocol is poll based - the mouse may reply to an `0e` command with an arbitrary amount of `01` events terminated with an `03` event before replying.
 
-- `07` - Write command - does not get a reply from the board.
-- `0e` - Read command - gets a reply from the board.
+- `01` - Event from device to host.
+- `03` - End of event stack indicator.
+- `07` - Write command from host to device - does not get a reply from the board.
+- `0e` - Read command from host to device - gets a reply from the board.
 
 ## Host to device
 
