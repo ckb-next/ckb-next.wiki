@@ -214,6 +214,7 @@ Example response:
 00 [???]
 ff [???]
 ff [??? - 0xffff is definitely a 16-bit int]
+00 [???]
 ```
 
 ### *`0e 13 dX 00`*, `0e 13 dX 01` - Query Xth DPI zone info.
