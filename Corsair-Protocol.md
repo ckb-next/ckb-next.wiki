@@ -51,7 +51,11 @@ Example response:
 00 [???]
 ```
 
-### `0e 01` - Firmware identification. ckb-next only parses from the first 16 bytes.
+### `0e 01` - Firmware identification.
+
+**This should be your first packet!**
+
+ckb-next only parses from the first 16 bytes.
 
 Example response from an M65 Pro RGB:
 ```
