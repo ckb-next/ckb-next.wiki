@@ -202,7 +202,7 @@ Example response:
 00 [??? - Unhelpful, I know.]
 ```
 
-### *`0e 13 11 00`*, *`0e 13 10 01`* - ???
+### *`0e 13 11 00`*, *`0e 13 11 01`* - ???
 
 This might be a short int.
 
