@@ -58,19 +58,6 @@ The ckb code says this is meant to enable software lighting control, like when t
 
 ## `0e` fields - read property
 
-### *`0e 0e`* - ???
-
-This could be a bool? But we don't have any information to go on.
-
-Example response:
-```
-0e [Read command]
-0e [???]
-00 [??? - seems to be ignored]
-00 [??? - seems to be ignored]
-00 [???]
-```
-
 ### `0e 01` - Firmware identification.
 
 **This should be your first packet!**
@@ -98,6 +85,19 @@ Example response:
 01 [Poll rate in milliseconds]
 
 <A lot more data, that we're still figuring out>
+```
+
+### *`0e 0e`* - ???
+
+This could be a bool? But we don't have any information to go on.
+
+Example response:
+```
+0e [Read command]
+0e [???]
+00 [??? - seems to be ignored]
+00 [??? - seems to be ignored]
+00 [???]
 ```
 
 ### `0e 13` - Mouse-related functions (we think)
