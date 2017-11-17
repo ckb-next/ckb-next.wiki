@@ -16,6 +16,19 @@ All packets have a 64 byte payload, padded with zeroes.
 
 The first four bytes of the command are echoed in the response packet.
 
+### *`0e 0e`* - ???
+
+This could be a bool? But we don't have any information to go on.
+
+Example response:
+```
+0e [Read command]
+0e [???]
+00 [??? - seems to be ignored]
+00 [??? - seems to be ignored]
+00 [???]
+```
+
 ### `0e 01` - Firmware identification. ckb-next only parses from the first 16 bytes.
 
 Example response from an M65 Pro RGB:
@@ -235,4 +248,38 @@ dc [Y DPI low byte]
 ff [DPI light red channel]
 ff [DPI light green channel]
 ff [DPI light blue channel]
+```
+
+### `0e 15 01 0X` - Query Xth mode ID
+
+This returns a 16-byte GUID, plus a 4-byte "modified" flag for the Xth mode.
+With the exception of the K95, most keyboards and mice have only one mode.
+
+Example response:
+```
+0e [Read command]
+15 [Mode ID]
+01 [??? - required to be 1]
+01 [Query 1st mode ID]
+<16 byte little endian GUID, omitted for brevity>
+<4 byte little endian modified flag, omitted for brevity>
+```
+
+### `0e 16 01 0X` - Query Xth mode name
+
+This returns a null-terminated 16 character ASCII string, with zero bytes after every character to create a 32 byte response.
+
+Example response:
+```
+0e [Read command]
+16 [Mode name]
+01 [??? - required to be 1]
+01 [Query 1st mode name]
+48 [ASCII 'H']
+00 [Separator]
+77 [ASCII 'w']
+00 [Separator]
+4d [ASCII 'M']
+00 [Separator]
+<etc for another 26 bytes>
 ```
