@@ -3,7 +3,8 @@
 ## Guidance
 
 If bytes are omitted from the response, it means that we don't think they matter.
-If we aren't sure what a command's sibling does, we'll put the command used in ckb in (brackets).
+
+If we aren't sure what a command does, we'll put the dubious command in *italics*.
 
 ## What we know so far
 
@@ -43,6 +44,20 @@ Example response from an M65 Pro RGB:
 
 ### `0e 13` - Mouse-related functions (we think)
 
+### *`0e 13 01 00`*, *`0e 13 01 01`* - ???
+
+This seems to be multiple booleans.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+01 [???]
+00 [???]
+01 [??? - bool?]
+01 [??? - bool?]
+```
+
 ### `0e 13 02` - Mouse DPI.
 
 There are six mouse DPI modes - sniper mode at 0, and 5 user-selectable modes from 1-6.
@@ -69,7 +84,7 @@ Example response:
 02 [User mode 2]
 ```
 
-### `0e 13 03 00`, (`0e 13 03 01`) - Mouse lift height.
+### *`0e 13 03 00`*, `0e 13 03 01` - Mouse lift height.
 
 There are 4 lift height modes, from Low at 1 to High at 5. Anything outside this range should be accepted, but assumed to be Low.
 
@@ -82,7 +97,7 @@ Example response:
 02 [Medium lift height]
 ```
 
-### `0e 13 04 00`, (`0e 13 04 01`) - Mouse angle snap.
+### *`0e 13 04 00`*, `0e 13 04 01` - Mouse angle snap.
 
 Mouse angle snap is either off (0) or on (1).
 
@@ -95,7 +110,7 @@ Example response:
 00 [Angle snap is off]
 ```
 
-### `0e 13 05 00`, (`0e 13 05 01`) - DPI enabled bitmask.
+### *`0e 13 05 00`*, `0e 13 05 01` - DPI enabled bitmask.
 
 Returns a bit mask of all enabled DPI settings, where the Nth bit is set if the Nth DPI setting is enabled.
 
@@ -106,4 +121,97 @@ Example response:
 05 [DPI bitmask]
 01 [??? - the mouse accepts 0 and 1 but doesn't reply to anything outside of that]
 3f [All six DPI modes are enabled]
+```
+
+### *`0e 13 06 00`*, *`0e 13 06 01`* - ???
+
+This might return a percentage? But of what?
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+06 [???]
+00 [???]
+64 [100 - I think this is a percentage, but of what?]
+```
+
+### *`0e 13 07 00`*, *`0e 13 07 01`* - ???
+
+This seems to be a boolean.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+07 [???]
+00 [???]
+01 [I think this is a bool, but I need to dig more.]
+```
+
+### *`0e 13 0a 00`*, *`0e 13 0a 01`* - ???
+
+This could be a boolean? Or a int.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+0a [???]
+00 [???]
+00 [??? - Helpful, I know, but it *does* return something]
+```
+
+### *`0e 13 0b 00`*, *`0e 13 0b 01`* - ???
+
+This is a bool. It's set with `... 01` but clear with `... 00`.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+0b [???]
+01 [???]
+01 [A bool, I think.]
+```
+
+### *`0e 13 0c 00`*, *`0e 13 0c 01`* - ???
+
+This is an int of some form, I think. It gives an int with `... 01`, but zeroes with `... 00`.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+0c [???]
+01 [???]
+0a [???]
+ff [??? - 0xff0a (converting endian) is 65,290. Any ideas?]
+```
+
+### *`0e 13 10 00`*, *`0e 13 10 01`* - ???
+
+This is possibly a bool?
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+10 [???]
+00 [???]
+00 [??? - Unhelpful, I know.]
+```
+
+### *`0e 13 11 00`*, *`0e 13 10 01`* - ???
+
+This might be a short int.
+
+Example response:
+```
+0e [Read command]
+13 [Mouse]
+11 [???]
+00 [???]
+ff [???]
+ff [??? - 0xffff is definitely a 16-bit int]
 ```
