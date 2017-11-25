@@ -337,6 +337,6 @@ Example response:
 <etc for another 26 bytes>
 ```
 
-# `7f NN SS 00` - Multiple packet stream
+## `7f NN SS 00` - Multiple packet stream
 
 When the protocol needs to send a message that is more than a 64-byte packet long, it sends a series of `7f` packets containing the data, with an incrementing nonce in `NN`, and the data length in `SS` (no more than 60 bytes per packet). 
