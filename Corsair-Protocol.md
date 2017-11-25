@@ -148,7 +148,7 @@ dc
 
 ### *`0e 0e`* - ???
 
-This could be a bool? But we don't have any information to go on.
+This is a bool.
 
 Example response:
 ```
@@ -156,7 +156,7 @@ Example response:
 0e [???]
 00 [??? - seems to be ignored]
 00 [??? - seems to be ignored]
-00 [???]
+00 [??? - 0 for my M65 Pro, 1 for @l2y's Strafe RGB]
 ```
 
 ### `0e 13` - Mouse-related functions (we think)
