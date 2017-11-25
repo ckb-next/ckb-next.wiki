@@ -1,5 +1,7 @@
 # Corsair Version 2 Protocol
 
+**If you have a Corsair keyboard or mouse and wish to help with this document, please file an issue mentioning @ZirconiumX and this wiki page.**
+
 ## Guidance
 
 If bytes are omitted from the response, it means that we don't think they matter.
@@ -66,9 +68,9 @@ The ckb code says this is meant to enable software lighting control, like when t
 
 **This should be your first packet!**
 
-ckb-next only parses from the first 16 bytes.
+ckb-next only parses from the first 16 bytes. This packet seems to have two forms, which diverge at the 21st byte according to whether the device is a keyboard or mouse.
 
-Example response:
+Example response (common):
 ```
 0e [Read command]
 01 [Firmware information]
@@ -79,16 +81,69 @@ Example response:
 00 [???]
 01 [???]
 06 [Firmware version low byte]
-02 [Firmware version high byte]
+02 [Firmware version high byte - firmware is 2.06]
 04 [Bootloader version low byte]
-00 [Bootloader version high byte]
+00 [Bootloader version high byte - bootloader is v4]
 1c [Corsair USB Vendor ID low byte]
-1b [Corsair USB Vendor ID high byte]
+1b [Corsair USB Vendor ID high byte - Corsair's USB vendor ID is 1b1c]
 2e [Corsair USB Product ID low byte]
-1b [Corsair USB Product ID high byte]
+1b [Corsair USB Product ID high byte - 1b2e is the M65 Pro RGB Mouse]
 01 [Poll rate in milliseconds]
+01 [???]
+01 [???]
+01 [???]
+30 [???]
+```
 
-<A lot more data, that we're still figuring out>
+Continuation from a keyboard:
+```
+c0 [??? - keyboard identification byte?]
+ff [???] 
+40 [???]
+00 [???]
+03 [???]
+00 [???]
+00 [???]
+00 [???]
+02 [??? - varies between keyboards]
+04 [??? - varies between keyboards]
+01 [??? - varies between keyboards]
+02 [??? - varies between keyboards]
+```
+
+Continuation from a mouse:
+```
+c1 [??? - mouse identification byte?]
+ff [???]
+40
+01
+56
+00
+01
+01
+00
+00
+00
+00
+00
+00
+00
+00
+01
+00
+00
+01
+00
+00
+00
+01
+00
+01
+aa
+00
+6c
+dc
+02
 ```
 
 ### *`0e 0e`* - ???
