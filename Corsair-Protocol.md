@@ -16,6 +16,7 @@ The protocol is poll based - the mouse may reply to an `0e` command with an arbi
 - `03` - End of event stack indicator.
 - `07` - Write command from host to device - does not get a reply from the board.
 - `0e` - Read command from host to device - gets a reply from the board.
+- `7f` - Multiple packet stream
 
 ## Host to device
 
@@ -335,3 +336,7 @@ Example response:
 00 [Separator]
 <etc for another 26 bytes>
 ```
+
+# `7f NN SS 00` - Multiple packet stream
+
+When the protocol needs to send a message that is more than a 64-byte packet long, it sends a series of `7f` packets containing the data, with an incrementing nonce in `NN`, and the data length in `SS` (no more than 60 bytes per packet). 
