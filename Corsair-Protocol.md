@@ -334,7 +334,7 @@ ff [??? - 0xff0a (converting endian) is 65,290. Any ideas?]
 
 ### *`0e 13 10 00`*, *`0e 13 10 01`* - ???
 
-This is possibly a bool?
+This is possibly a colour? It seems to give different results depending on byte 4.
 
 Example response:
 ```
@@ -342,7 +342,9 @@ Example response:
 13 [Mouse]
 10 [???]
 00 [???]
-00 [??? - Unhelpful, I know.]
+00 [Red channel?]
+ff [Green channel?]
+ff [Blue channel?]
 ```
 
 ### `0e 13 11 0X` - Query Xth zone colour
