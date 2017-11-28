@@ -68,7 +68,7 @@ Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-
 
 `NN` indicates the number of bytes in the `7f` packet stream payloads (60 byte payload per packet) - must be a multiple of 3 (for red, green and blue).
 
-### *`07 28 0C 0N 0F` - Submit colour change - 24 bit colour
+### *`07 28 0C 0N 0F`* - Submit colour change - 24 bit colour
 
 Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-next/wiki/Corsair-Protocol#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of:
 
