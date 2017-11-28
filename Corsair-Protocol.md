@@ -62,6 +62,25 @@ The ckb code says this is meant to enable hardware lighting control, like when t
 
 The ckb code says this is meant to enable software lighting control, like when the device is used by CUE. However, it just turns off all the lights.
 
+### *`07 27 00 00 NN`* - Submit colour change - 9 bit colour
+
+Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-next/wiki/Corsair-Protocol#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of red values per key (one byte, least significant three bits of colour), followed by green (same format), followed by blue (same format). The bytes must be contiguous - the green bytes must start at the end of the red bytes, even if this is in the middle of a packet.
+
+`NN` indicates the number of bytes in the `7f` packet stream payloads (60 byte payload per packet) - must be a multiple of 3 (for red, green and blue).
+
+### *`07 28 0C 0N 0F` - Submit colour change - 24 bit colour
+
+Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-next/wiki/Corsair-Protocol#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of:
+
+`C` is the colour type, `N` is the number of packets (not bytes!) for this colour, `F` is a finish marker - `1` if not finished, `2` if finished.
+
+- Red values per key (one byte of colour) in 3 `7f` packets.
+- `07 28 01 03 01` - `C` for red is `1`, `0N` is number of packets for this colour - `3`, `0F` is `1` - packets are not finished.
+- Green values per key (one byte of colour) in 3 `7f` packets.
+- `07 28 02 03 01` - `C` for green is `2`, `0N` is number of packets for this colour - `3`, `0F` is `1` - packets are not finished.
+- Blue values per key (one byte of colour) in 3 `7f` packets.
+- `07 28 03 03 02` - `C` for blue is `3`, `0N` is number of packets for this colour - `3`, `0F` is `2` - packets are not finished.
+
 ## `0e` fields - read property
 
 ### `0e 01` - Firmware identification.
