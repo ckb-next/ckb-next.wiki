@@ -59,17 +59,23 @@ On mice, this makes the physical DPI and sniper buttons generate events, but the
 
 The ckb code says this is meant to enable hardware lighting control, like when the device comes out of reset. However, I can't get anything from it. Perhaps it requires you to set a colour and then switch it into hardware mode?
 
-### *`07 05 02`* - Switch to software lighting control
+### *`07 05 02 00 0X`* - Switch to software lighting control
 
 The ckb code says this is meant to enable software lighting control, like when the device is used by CUE. However, it just turns off all the lights.
 
-### *`07 27 00 00 NN`* - Submit colour change - 9 bit colour
+`X` needs to be `3` on keyboards. For mice, `X` needs to be `1` to enable lighting, and `0` to disable it.
+
+### *`07 22 ZZ 01`* - Submit mouse colour change
+
+Packet payload is a stream of `RR GG BB` bytes for each lighting zone. `ZZ` is the number of lighting zones.
+
+### *`07 27 00 00 NN`* - Submit keyboard colour change - 9 bit colour
 
 Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-next/wiki/Corsair-Protocol#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of red values per key (one byte, least significant three bits of colour), followed by green (same format), followed by blue (same format). The bytes must be contiguous - the green bytes must start at the end of the red bytes, even if this is in the middle of a packet.
 
 `NN` indicates the number of bytes in the `7f` packet stream payloads (60 byte payload per packet) - must be a multiple of 3 (for red, green and blue).
 
-### *`07 28 0C 0N 0F`* - Submit colour change - 24 bit colour
+### *`07 28 0C 0N 0F`* - Submit keyboard colour change - 24 bit colour
 
 Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-next/wiki/Corsair-Protocol#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of:
 
