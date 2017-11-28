@@ -332,22 +332,7 @@ Example response:
 ff [??? - 0xff0a (converting endian) is 65,290. Any ideas?]
 ```
 
-### *`0e 13 10 00`*, *`0e 13 10 01`* - ???
-
-This is possibly a colour? It seems to give different results depending on byte 4.
-
-Example response:
-```
-0e [Read command]
-13 [Mouse]
-10 [???]
-00 [???]
-00 [Red channel?]
-ff [Green channel?]
-ff [Blue channel?]
-```
-
-### `0e 13 11 0X` - Query Xth zone colour
+### `0e 13 1X 01` - Query Xth zone hardware profile colour
 
 Returns the current colour of the Xth zone. It responds to zone 0 and 1 on my mouse.
 
@@ -355,8 +340,8 @@ Example response:
 ```
 0e [Read command]
 13 [Mouse]
-11 [Colour]
-00 [Lighting zone 0]
+11 [Lighting zone 1 (logo light) hardware colour]
+01 [???]
 ff [Colour red channel]
 ff [Colour green channel]
 00 [Colour blue channel]
