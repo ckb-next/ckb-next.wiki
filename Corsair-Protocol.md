@@ -143,7 +143,7 @@ c1 [??? - mouse identification byte?]
 ff [???]
 40
 01
-56
+56 [Bitmask of the lighting zones on the mouse - with the LSB as zeroth bit, this has zones 1, 2, 4 and 6]
 00
 01
 01
