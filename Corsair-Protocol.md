@@ -67,7 +67,7 @@ The ckb code says this is meant to enable software lighting control, like when t
 
 ### *`07 22 ZZ 01`* - Submit mouse colour change
 
-Packet payload is a stream of `RR GG BB` bytes for each lighting zone. `ZZ` is the number of lighting zones.
+Packet payload is a stream of `NN RR GG BB` bytes for each lighting zone - `NN` is the lighting zone number, and `RR`, `GG` and `BB` are the red, green and blue bytes respectively. `ZZ` is the number of lighting zones.
 
 ### *`07 27 00 00 NN`* - Submit keyboard colour change - 9 bit colour
 
