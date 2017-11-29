@@ -61,9 +61,15 @@ The ckb code says this is meant to enable hardware lighting control, like when t
 
 ### *`07 05 02 00 0X`* - Switch to software lighting control
 
+**This should be your second packet.**
+
 The ckb code says this is meant to enable software lighting control, like when the device is used by CUE. However, it just turns off all the lights.
 
 `X` needs to be `3` on keyboards. For mice, `X` needs to be `1` to enable lighting, and `0` to disable it.
+
+### `07 13 1X 01 RR GG BB` - Write Xth zone hardware profile colour
+
+`RR`, `GG` and `BB` are the red, green and blue bytes. Note that it does not change the lighting colour, that has to be done with a `07 22` packet.
 
 ### *`07 22 ZZ 01`* - Submit mouse colour change
 
