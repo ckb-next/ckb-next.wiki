@@ -394,7 +394,7 @@ Example response:
 
 ### `0e 16 01 0X` - Query Xth mode name
 
-This returns a null-terminated 16 character ASCII string, with zero bytes after every character to create a 32 byte response.
+This returns a null-terminated 16 character UTF-16LE string.
 
 Example response:
 ```
@@ -402,12 +402,12 @@ Example response:
 16 [Mode name]
 01 [??? - required to be 1]
 01 [Query 1st mode name]
-48 [ASCII 'H']
-00 [Separator]
-77 [ASCII 'w']
-00 [Separator]
-4d [ASCII 'M']
-00 [Separator]
+48
+00 [U+0048 'H']
+77 
+00 [U+0077 'w']
+4d 
+00 [U+004d 'M']
 <etc for another 26 bytes>
 ```
 
