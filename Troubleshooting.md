@@ -8,7 +8,7 @@ USB quirks consist of colon-separated `VID` (vendor ID), `PID` (product ID) and 
 lsusb | grep 1b1c | awk '{ split($6, a, ":"); print "0x" a[1] ":0x" a[2] ":0x20000408"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^1/usbhid.quirks=1/'
 ```
 
-For example: `usbhid.quirks=1b1c:1b20:0x20000408`
+For example: `usbhid.quirks=0x1b1c:0x1b20:0x20000408`
 
 For instructions on adding `cmdline` parameters in Ubuntu, see [this](https://wiki.ubuntu.com/Kernel/KernelBootParameters).
 
