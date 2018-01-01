@@ -1,27 +1,22 @@
 ### Linux
 
-If you have problems connecting the device to your system (device doesn't respond, ckb-daemon doesn't recognize or can't connect it) and/or you experience long boot times when using the keyboard, try adding the following to your kernel's `cmdline`:
+#### USB Quirks
+If you have problems connecting the device to your system (device doesn't respond, ckb-daemon doesn't recognize or can't connect it) and/or you experience long boot times when using the keyboard, try adding USB quirks to your kernel's `cmdline`.
 
-* K65 RGB: `usbhid.quirks=0x1B1C:0x1B17:0x20000408`
-* K70: `usbhid.quirks=0x1B1C:0x1B09:0x20000408`
-* K70 LUX: `usbhid.quirks=0x1B1C:0x1B36:0x20000408`
-* K70 RGB: `usbhid.quirks=0x1B1C:0x1B13:0x20000408`
-* K95: `usbhid.quirks=0x1B1C:0x1B08:0x20000408`
-* K95 RGB: `usbhid.quirks=0x1B1C:0x1B11:0x20000408`
-* Strafe: `usbhid.quirks=0x1B1C:0x1B15:0x20000408`
-* Strafe RGB: `usbhid.quirks=0x1B1C:0x1B20:0x20000408`
-* M65 RGB: `usbhid.quirks=0x1B1C:0x1B12:0x20000408`
-* Sabre RGB Optical: `usbhid.quirks=0x1B1C:0x1B14:0x20000408`
-* Sabre RGB Laser: `usbhid.quirks=0x1B1C:0x1B19:0x20000408`
-* Scimitar RGB: `usbhid.quirks=0x1B1C:0x1B1E:0x20000408`
+USB quirks consist of colon-separated `VID` (vendor ID), `PID` (product ID) and flags. In order to get yours, open a terminal and execute:
+```sh
+lsusb | grep 1b1c | awk '{ split($6, a, ":"); print "0x" a[1] ":0x" a[2] ":0x20000408"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^1/usbhid.quirks=1/'
+```
 
-For instructions on adding `cmdline` parameters in Ubuntu, see https://wiki.ubuntu.com/Kernel/KernelBootParameters
+For example: `usbhid.quirks=1b1c:1b20:0x20000408`
 
-If you have multiple devices, combine them with commas, starting after the `=`. For instance, for K70 RGB + M65 RGB: `usbhid.quirks=0x1B1C:0x1B13:0x20000408,0x1B1C:0x1B12:0x20000408`
+For instructions on adding `cmdline` parameters in Ubuntu, see [this](https://wiki.ubuntu.com/Kernel/KernelBootParameters).
 
-If it still doesn't work, try replacing `0x20000408` with `0x4`. Note that this will cause the kernel driver to ignore the device(s) completely, so you need to ensure ckb-daemon is running at boot or else you'll have no input. This will not work if you are using full-disk encryption.
+If it still doesn't work, try replacing `0x20000408` with `0x4`. *Note that this will cause the kernel driver to ignore the device(s) completely, so you need to ensure ckb-daemon is running at boot or else you'll have no input. This will not work if you are using full-disk encryption.*
 
-If you see **GLib** critical errors like
+#### GLib critical errors at colour chooser
+
+If you see GLib critical errors like
 ```
 GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INSTANTIATABLE (instance_type)' failed
 ```
