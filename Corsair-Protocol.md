@@ -92,7 +92,7 @@ Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-
 - Green values per key (one byte of colour) in 3 `7f` packets.
 - `07 28 02 03 01` - `C` for green is `2`, `0N` is number of packets for this colour - `3`, `0F` is `1` - packets are not finished.
 - Blue values per key (one byte of colour) in 3 `7f` packets.
-- `07 28 03 03 02` - `C` for blue is `3`, `0N` is number of packets for this colour - `3`, `0F` is `2` - packets are not finished.
+- `07 28 03 03 02` - `C` for blue is `3`, `0N` is number of packets for this colour - `3`, `0F` is `2` - packet stream is finished.
 
 ## `0e` fields - read property
 
