@@ -178,6 +178,17 @@ dc
 02
 ```
 
+Continuation from a mousepad:
+```
+c2 [??? - mouse identification byte?]
+ff [???] 
+40 
+00
+00
+00
+...
+```
+
 ### *`0e 0e`* - ???
 
 This is a bool.
