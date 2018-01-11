@@ -180,7 +180,7 @@ dc
 
 Continuation from a mousepad:
 ```
-c2 [??? - mouse identification byte?]
+c2 [??? - mousepad identification byte?]
 ff [???] 
 40 
 00
