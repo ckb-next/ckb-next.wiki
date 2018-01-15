@@ -5,7 +5,7 @@ If you have problems connecting the device to your system (device doesn't respon
 
 USB quirks consist of colon-separated `VID` (vendor ID), `PID` (product ID) and flags. In order to get yours, open a terminal and execute:
 ```sh
-lsusb | grep 1b1c | awk '{ split($6, a, ":"); print "0x" a[1] ":0x" a[2] ":0x20000408"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^1/usbhid.quirks=1/'
+lsusb | grep 1b1c | awk '{ split($6, a, ":"); print "0x" a[1] ":0x" a[2] ":0x20000408"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^0x/usbhid.quirks=0x/'
 ```
 
 For example: `usbhid.quirks=0x1b1c:0x1b20:0x20000408`
