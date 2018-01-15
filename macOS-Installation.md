@@ -4,12 +4,20 @@ This article is a stub. Don't edit it unless you know what you are doing. Don't 
 
 # Pre-built package
 
-1. Download the latest `.mpkg` file from [Releases](https://github.com/mattanger/ckb-next/releases) page
-2. Double-click or `open *.mpkg` from Terminal and follow the on-screen instructions
-
-Launch `ckb-next` as you would normally do with a GUI program.
+Download the latest `.mpkg` file from [Releases](https://github.com/mattanger/ckb-next/releases), double-click and follow the instructions.
 
 > __NOTE__: we are looking for maintainers to support Homebrew, MacPorts etc. Open an issue if you are willing to help.
+
+
+# Semi-automatic install
+
+Install `git`, clone the repository, execute `quickinstall` and follow the instructions:
+
+```console
+git clone https://github.com/mattanger/ckb-next.git
+cd ckb-next
+./quickinstall
+```
 
 # Build from source
 
@@ -24,63 +32,45 @@ cd ckb-next
 
 ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) for the list of available switches.
 
-Install the latest version of Xcode from the App Store. While it's downloading, open the Terminal and execute `xcode-select --install` to install Command Line Tools. Then open Xcode, accept the license agreement and wait for it to install any additional components (if necessary). When you see the "Welcome to Xcode" screen, from the top bar choose `Xcode -> Preferences -> Locations -> Command Line Tools` and select an SDK version.
+Install the latest version of Xcode from the App Store. Then open a terminal and execute `xcode-select --install` to install Command Line Tools. Then open Xcode, accept the license agreement and wait for it to install any additional components. After you finally see the "Welcome to Xcode" screen, from the top bar choose `Xcode -> Preferences -> Locations -> Command Line Tools` and select an SDK version.
 
-Open a terminal.
-
-Install [Homebrew](https://brew.sh/) and execute:
+Install [Homebrew](https://brew.sh/) and the dependencies:
 
 ```console
 brew install qt5 quazip
 ```
 
-Generate the desired configuration with CMake:
-
-> __NOTE__: it is highly recommended to get familiar with [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) first.
+Generate the desired configuration with CMake, compile and install:
 
 ```console
-mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
+cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON
+cmake --build build --target all -- -j
+sudo cmake --build build --target install
 ```
-
-> __NOTE__: here and afterwards in any wiki article it is desireable to launch `cmake ...` in a clean `build` directory. So, every time you `cd` into the build directory do `rm -rf *` in it. Or at least try building in a clean `build` directory before reporting issues with CMake. Even though CMake is supposed to pick up all the changes, on early stages of CMake usage throughout the project certain changes to CMake scripts might prevent desired behaviour.
-
-Compile and install:
-
-```console
-make
-sudo make install
-```
-
-Launch `ckb-next` as you would normally do with a GUI program.
 
 # Uninstallation
 
 If you were using a pre-built package of ckb-next or ckb (any version):
 
-* Open a terminal
-* Execute:
-    ```console
-    killall -9 ckb
-    killall -9 ckb-next
-    sudo unload -w /Library/LaunchDaemons/com.ckb.daemon.plist
-    sudo unload -w /Library/LaunchDaemons/org.next.ckb.daemon.plist
-    sudo rm -r /Applications/ckb.app
-    sudo rm -r /Applications/ckb-next.app
-    sudo rm /Library/LaunchDaemons/com.ckb.daemon.plist
-    sudo rm /Library/LaunchDaemons/org.next.ckb.daemon.plist
-    sudo rm /Library/Application\ Support/ckb-next-daemon
-    ```
+```console
+killall -KILL ckb
+killall -KILL ckb-next
+sudo unload -w /Library/LaunchDaemons/com.ckb.daemon.plist
+sudo unload -w /Library/LaunchDaemons/org.next.ckb.daemon.plist
+sudo rm -rf /Applications/ckb.app
+sudo rm -rf /Applications/ckb-next.app
+sudo rm -rf /Library/LaunchDaemons/com.ckb.daemon.plist
+sudo rm -rf /Library/LaunchDaemons/org.next.ckb.daemon.plist
+sudo rm -rf /Library/Application\ Support/ckb-next-daemon
+```
 
-> __NOTE__: you will almost certainly receive a few errors like `No such file or directory`. Don't worry, it's okay.
-
-Otherwise, ckb-next provides `uninstall` target, but it's a bit hacky. You should recall all `-DOPTION=VALUE` flags you have used when generating the configuration for installation, build `install` target and then build `uninstall` target. For example:
+Otherwise, ckb-next provides `uninstall` target, but it's a bit tricky. You should recall all `-DOPTION=VALUE` flags you have used when generating the configuration for installation, build `install` target and then build `uninstall` target. For example:
 
 ```console
-cmake -DCMAKE_BUILD_TYPE=Release -DWITH_GUI=OFF -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBEXECDIR=lib ..
-make
-sudo make install
-sudo make uninstall
+cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON -DWITH_GUI=OFF -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBEXECDIR=lib
+cmake --build build --target all -- -j
+sudo cmake --build build --target install
+sudo cmake --build build --target uninstall
 ```
 
 The compilation and installation steps are required because `install` target generates an install manifest that later allows to determine which files to remove and what is their location.
