@@ -2,17 +2,17 @@ Welcome to the ckb-next wiki!
 
 Pages for users:
   * [Supported Hardware](Supported-Hardware)
-  * [Linux Installation](Linux-Installation.md)
-  * [macOS Installation](macOS-Installation.md)
-  * [Troubleshooting](Troubleshooting.md)
-  * [Known Issues](Known-Issues.md)
-  * [ckb-next-daemon Manual](CKB-Daemon-Manual.md)
+  * [Linux Installation](Linux-Installation)
+  * [macOS Installation](macOS-Installation)
+  * [Troubleshooting](Troubleshooting)
+  * [Known Issues](Known-Issues)
+  * [ckb-next-daemon Manual](CKB-Daemon-Manual)
 
 Pages for developers:
-  * [Maintainer's README](Maintainers-README.md)
-  * [macOS Packaging](macOS-Packaging.md)
+  * [Maintainer's README](Maintainers-README)
+  * [macOS Packaging](macOS-Packaging)
 
 Other pages:
-  * [CMake Options](CMake-Options.md)
-  * [Corsair Protocol](Corsair-Protocol.md)
-  * [Roadmap](Roadmap.md)
+  * [CMake Options](CMake-Options)
+  * [Corsair Protocol](Corsair-Protocol)
+  * [Roadmap](Roadmap)
