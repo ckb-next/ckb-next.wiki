@@ -1,7 +1,7 @@
 Welcome to the ckb-next wiki!
 
 Pages for users:
-  * [Supported Hardware](Supported-Hardware.md)
+  * [Supported Hardware](Supported-Hardware)
   * [Linux Installation](Linux-Installation.md)
   * [macOS Installation](macOS-Installation.md)
   * [Troubleshooting](Troubleshooting.md)
