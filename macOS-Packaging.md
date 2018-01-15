@@ -12,15 +12,13 @@ All files required to create a `.mpkg` for macOS lie under `macos/`. The package
 brew install npm
 brew cask install packages
 npm install -g appdmg
-
-git clone https://github.com/mattanger/ckb-next.git
-cd ckb-next
-mkdir build && cd build
 ```
 
 ### Generation
 
 ```console
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=10.10 ..
-make macos-package
+git clone https://github.com/mattanger/ckb-next.git
+cd ckb-next
+cmake -H. -Bbuild -DCMAKE_OSX_DEPLOYMENT_TARGET=10.10 -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON
+cmake --build build --target macos-package
 ```
