@@ -55,8 +55,8 @@ If you were using a pre-built package of ckb-next or ckb (any version):
 ```console
 killall -KILL ckb
 killall -KILL ckb-next
-sudo unload -w /Library/LaunchDaemons/com.ckb.daemon.plist
-sudo unload -w /Library/LaunchDaemons/org.next.ckb.daemon.plist
+sudo launchctl unload -w /Library/LaunchDaemons/com.ckb.daemon.plist
+sudo launchctl unload -w /Library/LaunchDaemons/org.next.ckb.daemon.plist
 sudo rm -rf /Applications/ckb.app
 sudo rm -rf /Applications/ckb-next.app
 sudo rm -rf /Library/LaunchDaemons/com.ckb.daemon.plist
