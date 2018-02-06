@@ -42,7 +42,7 @@ Install the required (cmake, glibc, Qt5, libudev, zlib, libappindicator, quazip)
 * Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch)
 * Ubuntu (16.04+): `sudo apt-get install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev`
 * Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel`
-* openSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel libpulse-devel`
+* openSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel libpulse-devel quazip-qt5-devel`
 
 Generate the desired configuration with CMake, compile and install:
 
