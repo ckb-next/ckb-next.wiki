@@ -41,8 +41,8 @@ Install the required (cmake, glibc, Qt5, libudev, zlib, libappindicator, quazip)
 * Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libappindicator quazip libpulse`
 * Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch)
 * Ubuntu (16.04+): `sudo apt-get install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev`
-* Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel`
-* openSUSE (partial): `sudo zypper install zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel gcc-c++`
+* Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel`
+* openSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel libpulse-devel`
 
 Generate the desired configuration with CMake, compile and install:
 
