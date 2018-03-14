@@ -1,1 +1,1 @@
-http://ckb-next.org/
+http://ckb-next.info/
