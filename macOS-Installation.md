@@ -4,7 +4,7 @@ This article is a stub. Don't edit it unless you know what you are doing. Don't 
 
 # Pre-built package
 
-Download the latest `.mpkg` file from [Releases](https://github.com/mattanger/ckb-next/releases), double-click and follow the instructions.
+Download the latest `.mpkg` file from [Releases](https://github.com/ckb-next/ckb-next/releases), double-click and follow the instructions.
 
 > __NOTE__: we are looking for maintainers to support Homebrew, MacPorts etc. Open an issue if you are willing to help.
 
@@ -14,7 +14,7 @@ Download the latest `.mpkg` file from [Releases](https://github.com/mattanger/ck
 Install `git`, clone the repository, execute `quickinstall` and follow the instructions:
 
 ```console
-git clone https://github.com/mattanger/ckb-next.git
+git clone https://github.com/ckb-next/ckb-next.git
 cd ckb-next
 ./quickinstall
 ```
@@ -24,11 +24,11 @@ cd ckb-next
 Install `git` and clone the repository:
 
 ```console
-git clone https://github.com/mattanger/ckb-next.git
+git clone https://github.com/ckb-next/ckb-next.git
 cd ckb-next
 ```
 
-> __NOTE__: git is the preferred way to obtain the source code, because it is used to versionize the binary.
+> __NOTE__: git is the preferred way to obtain the source code, because it is used to obtain the version for the binary.
 
 ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) for the list of available switches.
 
@@ -75,10 +75,10 @@ sudo cmake --build build --target uninstall
 
 The compilation and installation steps are required because `install` target generates an install manifest that later allows to determine which files to remove and what is their location.
 
-> __NOTE__: this method works only with ckb-next >=0.2.9.
+> __NOTE__: this method works only with ckb-next >=0.3.0.
 
 > __NOTE__: this method is the preferred and supported way to remove ckb-next.
 
-> __NOTE__: this method will _not_ remove any of the files belonging to ckb-next <=0.2.8 or ckb <=0.2.7 _if they are not overlapping with ckb-next >=0.2.9_. It will only _ensure_ it is safe to remove any ckb-related files, whatever the version would be, and only remove ckb-next >=0.2.9 components.
+> __NOTE__: this method will _not_ remove any of the files belonging to ckb-next <=0.2.9 or ckb <=0.2.7 _if they are not overlapping with ckb-next >=0.3.0_. It will only _ensure_ it is safe to remove any ckb-related files, whatever the version would be, and only remove ckb-next >=0.3.0 components.
 
-If you have been using ckb-next 0.2.8 (with old `ckb` and `ckb-daemon` binaries) or even ckb <=0.2.7 (by ccMSC), you will have to remove files manually. The example of removal for pre-built packages above is also suitable for removal after manual compilation. It is possible to encounter some leftovers, those commands are not panacea.
+If you have been using ckb-next <=0.2.9 (with old `ckb` and `ckb-daemon` binaries) or even ckb <=0.2.7 (by ccMSC), you will have to remove files manually. The example of removal for pre-built packages above is also suitable for removal after manual compilation. It is possible to encounter some leftovers, those commands are not panacea.
