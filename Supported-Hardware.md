@@ -7,7 +7,7 @@
     * LUX RGB
     * RGB RAPIDFIRE
 * K68:
-    *RGB
+    * RGB
     * non-RGB
 * K70:
     * RGB
