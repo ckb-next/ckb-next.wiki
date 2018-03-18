@@ -6,25 +6,25 @@
     * non-RGB
     * LUX RGB
     * RGB RAPIDFIRE
-* K68
+* K68:
+    *RGB
+    * non-RGB
 * K70:
     * RGB
     * non-RGB
     * LUX RGB
     * LUX non-RGB
     * RGB RAPIDFIRE
-    * non-RGB RAPIDFIRE
+    * RAPIDFIRE non-RGB
 * K95:
     * RGB
     * non-RGB\*
-    * Platinum\**
+    * Platinum\*
 * Strafe:
     * RGB
     * non-RGB
 
 \* = hardware playback not supported. Settings will be saved to software only.
-
-\** = partial support, static hardware playback only.
 
 ### Mice
 
@@ -39,3 +39,6 @@
     * PRO RGB
 * Harpoon
 * Glaive
+
+### Mousepads
+* MM800 Polaris
