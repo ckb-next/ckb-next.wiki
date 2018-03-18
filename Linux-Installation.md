@@ -1,7 +1,3 @@
----
-This article is a stub. Don't edit it unless you know what you are doing. Don't follow it unless you know what you are doing.
----
-
 > __NOTE__: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`. If you don't know what this means, you can safely ignore this.
 
 # Distro-specific packages
@@ -19,7 +15,7 @@ This article is a stub. Don't edit it unless you know what you are doing. Don't 
 Install `git`, clone the repository, execute `quickinstall` and follow the instructions:
 
 ```console
-git clone https://github.com/mattanger/ckb-next.git
+git clone https://github.com/ckb-next/ckb-next.git
 cd ckb-next
 ./quickinstall
 ```
@@ -29,15 +25,15 @@ cd ckb-next
 Install `git` and clone the repository:
 
 ```console
-git clone https://github.com/mattanger/ckb-next.git
+git clone https://github.com/ckb-next/ckb-next.git
 cd ckb-next
 ```
 
 ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) for the list of available options.
 
-Install the required (cmake, glibc, Qt5, libudev, zlib, libappindicator, quazip) and optional (libpulse) packages:
+Install the required (cmake, glibc, Qt5, libudev, zlib) and optional (libpulse, libappindicator, quazip) packages:
 
-* Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libappindicator quazip libpulse`
+* Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libappindicator-gtk2 quazip libpulse`
 * Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch)
 * Ubuntu (16.04+): `sudo apt-get install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev`
 * Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel`
@@ -70,9 +66,9 @@ The compilation and installation steps are required because `install` target gen
 
 > __NOTE__: this method is the preferred and supported way to remove ckb-next.
 
-> __NOTE__: this method will _not_ remove any of the files which belong to ckb-next <=0.2.8 or ckb <=0.2.7 _if they are not overlapping with ckb-next >=0.2.9_. It will only _ensure_ it is safe to remove any ckb-related files, whatever the version would be, and only remove ckb-next >=0.2.9 components.
+> __NOTE__: this method will _not_ remove any of the files which belong to ckb-next <=0.2.9 or ckb <=0.2.7 _if they are not overlapping with ckb-next >=0.3.0_. It will only _ensure_ it is safe to remove any ckb-related files, whatever the version would be, and only remove ckb-next >=0.3.0 components.
 
-If you have been using ckb-next 0.2.8 (with old `ckb` and `ckb-daemon` binaries) or even ckb <=0.2.7 (by ccMSC), you will have to remove files manually. First of all, you must terminate the GUI and stop the daemon. If you don't know how to do it, just repeat the process as above with minimal configuration:
+If you have been using ckb-next <=0.2.9 (with old `ckb` and `ckb-daemon` binaries) or even ckb <=0.2.7 (by ccMSC), you will have to remove files manually. First of all, you must terminate the GUI and stop the daemon. If you don't know how to do it, just repeat the process as above with minimal configuration:
 
 ```console
 cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON
@@ -95,7 +91,7 @@ where `<init>` is one of:
 * Upstart
 * OpenRC
 
-Depending on that here is how to remove ckb-next <=0.2.8:
+Depending on that here is how to remove ckb-next <=0.3.0:
 
 1. Remove the GUI:
 
@@ -142,5 +138,3 @@ Depending on that here is how to remove ckb-next <=0.2.8:
     ```console
     sudo rm /usr/share/icons/hicolor/512x512/apps/ckb.png
     ```
-
-It is possible to encounter some leftovers, the steps above are not panacea. Upgrade to 0.2.9 and be free of doing that.
