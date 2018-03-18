@@ -98,17 +98,15 @@ Build with 'Ripple' animation. Requires `WITH_ANIMATIONS` and `WITH_GUI` to be `
 
 Build with 'Wave' animation. Requires `WITH_ANIMATIONS` and `WITH_GUI` to be `ON`. If any of those is `OFF`, this option is implicitly `OFF` by default.
 
-### `SAFE_INSTALL:BOOL=ON`
+### `SAFE_INSTALL:BOOL=OFF`
 
 Execute pre-install tasks to ensure correct installation, such as: close the GUI, stop and disable the daemon depending on an init system. Intended to be used with direct installations without package manager.
-
-> __NOTE__: Package maintainers are supposed to disable `SAFE_INSTALL` and provide idiomatic solutions according to their package managers' guidelines to ensure similar behaviour.
 
 > __NOTE__: privileged access is required for operations upon the daemon at configure time as it is owned by root. If this is unacceptable, disable `SAFE_INSTALL` and prepare the filesystem manually.
 
 ### `WITH_SHIPPED_QUAZIP:BOOL=OFF`
 
-Use shipped QuaZip5 instead of system package. Intended for distributions like Ubuntu 14.04 which lack QuaZip5 in the repositories. Otherwise, it is advised to always use a system package.
+Force use of shipped QuaZip5 instead of system package. Enable only if there is an issue with the system library. It is advised to always use a system package.
 
 ### `DEBUG_USB_SEND:BOOL=OFF`
 
@@ -116,7 +114,11 @@ Show the contents of USB packets being sent to device. Intended for ckb-next dev
 
 ### `DEBUG_USB_RECV:BOOL=OFF`
 
-Show the contents of USB packets being received from device. Intended for ckb-next developers.
+Show the contents of USB packets being received from device through os_usbrecv(). Intended for ckb-next developers.
+
+### `DEBUG_USB_INPUT:BOOL=OFF`
+
+Show the contents of USB packets being received from device through the input thread. Intended for ckb-next developers.
 
 ### `WITH_SANITIZERS:BOOL=OFF`
 
