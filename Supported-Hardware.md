@@ -1,6 +1,6 @@
 ### Keyboards
 
-* K55
+* K55\*
 * K63
 * K65:
     * RGB
