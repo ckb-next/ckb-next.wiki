@@ -14,7 +14,7 @@ For instructions on adding `cmdline` parameters in Ubuntu, see [this](https://wi
 
 If it still doesn't work, try replacing `0x20000408` with `0x4`. *Note that this will cause the kernel driver to ignore the device(s) completely, so you need to ensure ckb-daemon is running at boot or else you'll have no input. This will not work if you are using full-disk encryption.*
 
-#### GLib critical errors at colour chooser
+#### GLib critical errors and lock up at colour chooser
 
 If you see GLib critical errors like
 ```
@@ -22,11 +22,22 @@ GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INST
 ```
 read [this Arch Linux thread](https://bbs.archlinux.org/viewtopic.php?id=214147) and try different combinations from it. If it doesn't help, you might want get support from your distribution community and tell them you cannot solve the problem in this thread.
 
-If you're using **Unity** and the tray icon doesn't appear correctly, run `sudo apt-get install libappindicator-dev`. Then reinstall ckb.
-
-#### Fedora 26 Color Changer Freeze Fix
-
+#### For Fedora 26+:
 If you're running Fedora 26, a working solution for the color changer freezing issue is to install qt5ct `dnf install qt5ct` then modify your /etc/environment file to contain the line `QT_QPA_PLATFORMTHEME=qt5ct`
+
+#### For Ubuntu:
+If you're running Ubuntu 17.10 and higher, you can install qt5ct from a PPA.
+```
+sudo add-apt-repository ppa:mati75/qt5ct
+sudo apt-get update
+sudo apt-get install qt5ct qt5-style-plugins
+echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile
+```
+Then log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown menu.
+Click ok, and after restarting ckb-next you should no longer get freezes.
+
+If the tray icon doesn't appear correctly, run `sudo apt-get install libappindicator-dev`. Then reinstall ckb-next.
+(Only for source installations)
 
 ### OS X/macOS
 
