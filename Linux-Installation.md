@@ -91,7 +91,7 @@ where `<init>` is one of:
 * Upstart
 * OpenRC
 
-Depending on that here is how to remove ckb-next <=0.3.0:
+Depending on that here is how to remove ckb-next < 0.3.0:
 
 1. Remove the GUI:
 
@@ -103,7 +103,7 @@ Depending on that here is how to remove ckb-next <=0.3.0:
 
     * systemd:
         ```console
-        sudo rm /usr/lib/systemd/system/ckb-next-daemon.service
+        sudo rm /usr/lib/systemd/system/ckb-daemon.service
         ```
     * Upstart:
         ```console
