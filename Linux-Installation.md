@@ -91,7 +91,7 @@ where `<init>` is one of:
 * Upstart
 * OpenRC
 
-Depending on that here is how to remove ckb-next < 0.3.0:
+### Uninstallation of ckb-next < 0.3.0:
 
 1. Remove the GUI:
 
