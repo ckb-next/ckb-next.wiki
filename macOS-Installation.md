@@ -1,5 +1,5 @@
 ---
-This article is a stub. Don't edit it unless you know what you are doing. Don't follow it unless you know what you are doing.
+This article is a stub.
 ---
 
 # Pre-built package
@@ -37,7 +37,7 @@ Install the latest version of Xcode from the App Store. Then open a terminal and
 Install [Homebrew](https://brew.sh/) and the dependencies:
 
 ```console
-brew install qt5 quazip
+brew install cmake qt5 quazip
 ```
 
 Generate the desired configuration with CMake, compile and install:
