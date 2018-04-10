@@ -1,7 +1,10 @@
 ### Linux
 
+#### Random system crashes or freezes
+If you are getting random kernel crashes after installing the software, either update to the latest git version of the software, or manually patch your kernel with the diff from here https://lkml.org/lkml/2018/4/6/952
+
 #### USB Quirks
-If you have problems connecting the device to your system (device doesn't respond, ckb-daemon doesn't recognize or can't connect it) and/or you experience long boot times when using the keyboard, try adding USB quirks to your kernel's `cmdline`.
+If you have problems connecting the device to your system (device doesn't respond, ckb-next-daemon doesn't recognize or can't connect it) and/or you experience long boot times when using the keyboard, try adding USB quirks to your kernel's `cmdline`.
 
 USB quirks consist of colon-separated `VID` (vendor ID), `PID` (product ID) and flags. In order to get yours, open a terminal and execute:
 ```sh
