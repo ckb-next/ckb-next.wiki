@@ -13,6 +13,7 @@ Other `ckb*` devices contain the following:
 - `notify1`: Keyboard- or mouse notifications, used for macro recording.
 - `features`: Device features.
 - `fwversion`: Device firmware version (not present on all devices).
+- `layout`: Device layout, if applicable.
 - `model`: Device description/model.
 - `pollrate`: Poll rate in milliseconds (not present on all devices).
 - `productid`: Contains the USB productID of the hardware
@@ -45,7 +46,7 @@ The `features` node describes features supported by the device, which may not be
 Keyboard layout
 ---------------
 
-The driver has no concept of keyboard layouts; all keys are referred to by their English names regardless of the underlying hardware. This means that, for instance, in an AZERTY layout the `q` key in ckb-daemon corresponds to A on the physical keyboard. Note that on UK/european (ISO) layouts, the backslash key (beside left shift) is called `bslash_iso`, while `bslash` refers to the backslash on the US keyboard. The key next to Enter on the ISO keyboard is known as `hash`. See `src/ckb-daemon/keymap.c` for the full table of supported keys.
+The driver can autodetect physical key layouts for a keyboard, but cannot detect the actual key layout; to the daemon a British QWERTY keyboard, a French AZERTY and a German QWERTZ keyboard are the same (ISO), but an American QWERTY keyboard (ANSI) and a British QWERTY keyboard (ISO) are different. All keys are referred to by their English names regardless of the underlying hardware. This means that, for instance, in an AZERTY layout the `q` key in ckb-daemon corresponds to A on the physical keyboard. Note that on UK/european (ISO) layouts, the backslash key (beside left shift) is called `bslash_iso`, while `bslash` refers to the backslash on the US keyboard. The key next to Enter on the ISO keyboard is known as `hash`. See `src/ckb-daemon/keymap.c` for the full table of supported keys.
 
 For technical reasons, the OSX driver may swap the `bslash_iso` and `grave` keys if the keyboard layout is not set correctly. To compensate for this, write `layout iso` or `layout ansi` to the command node.
 
