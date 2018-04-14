@@ -40,6 +40,7 @@
     * PRO RGB
 * Harpoon
 * Glaive
+* Katar
 
 ### Mousepads
 * MM800 Polaris
