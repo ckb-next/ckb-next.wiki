@@ -10,26 +10,9 @@
 
 > __NOTE__: we are looking for maintainers to support other Linux distributions. Open an issue if you are willing to help.
 
-# Semi-automatic install
-
-Install `git`, clone the repository, execute `quickinstall` and follow the instructions:
-
-```console
-git clone https://github.com/ckb-next/ckb-next.git
-cd ckb-next
-./quickinstall
-```
-
 # Build from source
 
-Install `git` and clone the repository:
-
-```console
-git clone https://github.com/ckb-next/ckb-next.git
-cd ckb-next
-```
-
-ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) for the list of available options.
+ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/ckb-next/ckb-next/wiki/CMake-Options) for the list of available options.
 
 Install the required (cmake, glibc, Qt5, libudev, zlib) and optional (libpulse, libappindicator, quazip) packages:
 
@@ -39,12 +22,16 @@ Install the required (cmake, glibc, Qt5, libudev, zlib) and optional (libpulse, 
 * Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel`
 * openSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel libpulse-devel quazip-qt5-devel libudev-devel`
 
-Generate the desired configuration with CMake, compile and install:
+Install `git` and clone the repository, or download the zip archive.
 
 ```console
-cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON
-cmake --build build --target all -- -j
-sudo cmake --build build --target install
+git clone https://github.com/ckb-next/ckb-next.git
+cd ckb-next
+```
+
+Then run the quickinstall script.
+```console
+./quickinstall
 ```
 
 # Uninstallation
