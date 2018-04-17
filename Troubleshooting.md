@@ -25,10 +25,10 @@ GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INST
 ```
 read [this Arch Linux thread](https://bbs.archlinux.org/viewtopic.php?id=214147) and try different combinations from it. If it doesn't help, you might want get support from your distribution community and tell them you cannot solve the problem in this thread.
 
-#### For Fedora 26+:
+##### For Fedora 26+:
 If you're running Fedora 26, a working solution for the color changer freezing issue is to install qt5ct `dnf install qt5ct` then modify your /etc/environment file to contain the line `QT_QPA_PLATFORMTHEME=qt5ct`
 
-#### For Ubuntu:
+##### For Ubuntu:
 If you're running Ubuntu 17.10 and higher, you can install qt5ct from a PPA.
 ```
 sudo add-apt-repository ppa:mati75/qt5ct
@@ -39,8 +39,20 @@ echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile
 Then log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown menu.
 Click ok, and after restarting ckb-next you should no longer get freezes.
 
+#### Misbehaving tray icon
 If the tray icon doesn't appear correctly, run `sudo apt-get install libappindicator-dev`. Then reinstall ckb-next.
 (Only for source installations)
+
+#### Missing libGL.so
+If during installation the following error appears, there is some issue with the graphics driver.
+```
+The imported target "Qt5::Gui" references the file "/usr/lib/x86_64-linux-gnu/libGL.so" but this file does not exist.
+```
+The following has been reported to correct this on Debian with the nvidia drivers installed using the nvidia installer.
+Please keep in mind that if the cause is not the same, it might make the situation **worse**.
+```
+sudo rm /usr/lib/x86_64-linux-gnu/libGL.so ;; sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/x86_64-linux-gnu/libGL.so
+```
 
 ### OS X/macOS
 
