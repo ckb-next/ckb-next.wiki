@@ -26,7 +26,13 @@ GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INST
 read [this Arch Linux thread](https://bbs.archlinux.org/viewtopic.php?id=214147) and try different combinations from it. If it doesn't help, you might want get support from your distribution community and tell them you cannot solve the problem in this thread.
 
 ##### For Fedora 26+:
-If you're running Fedora 26, a working solution for the color changer freezing issue is to install qt5ct `dnf install qt5ct` then modify your /etc/environment file to contain the line `QT_QPA_PLATFORMTHEME=qt5ct`
+If you're running Fedora 26, install qt5ct.
+```
+dnf install qt5ct qt5-qtstyleplugins
+echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile
+```
+Then log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown menu.
+Click ok, and after restarting ckb-next you should no longer get freezes.
 
 ##### For Ubuntu:
 If you're running Ubuntu 17.10 and higher, you can install qt5ct from a PPA.
