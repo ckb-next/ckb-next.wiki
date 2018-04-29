@@ -9,7 +9,18 @@ Download the latest `.mpkg` file from [Releases](https://github.com/ckb-next/ckb
 > __NOTE__: we are looking for maintainers to support Homebrew, MacPorts etc. Open an issue if you are willing to help.
 
 
-# Semi-automatic install
+# Build from source
+
+Install the latest version of Xcode from the App Store. Then open a terminal and execute `xcode-select --install` to install Command Line Tools. Then open Xcode, accept the license agreement and wait for it to install any additional components. After you finally see the "Welcome to Xcode" screen, from the top bar choose `Xcode -> Preferences -> Locations -> Command Line Tools` and select an SDK version.
+
+Install [Homebrew](https://brew.sh/) and the dependencies:
+
+```console
+brew install cmake qt5 quazip
+```
+> __NOTE__: If Qt is not found, you might need to temporarily add it to PATH.
+
+## Semi-automatic installation
 
 Install `git`, clone the repository, execute `quickinstall` and follow the instructions:
 
@@ -19,8 +30,7 @@ cd ckb-next
 ./quickinstall
 ```
 
-# Build from source
-
+## Manual installation
 Install `git` and clone the repository:
 
 ```console
@@ -30,15 +40,7 @@ cd ckb-next
 
 > __NOTE__: git is the preferred way to obtain the source code, because it is used to obtain the version for the binary.
 
-ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/mattanger/ckb-next/wiki/CMake-Options) for the list of available switches.
-
-Install the latest version of Xcode from the App Store. Then open a terminal and execute `xcode-select --install` to install Command Line Tools. Then open Xcode, accept the license agreement and wait for it to install any additional components. After you finally see the "Welcome to Xcode" screen, from the top bar choose `Xcode -> Preferences -> Locations -> Command Line Tools` and select an SDK version.
-
-Install [Homebrew](https://brew.sh/) and the dependencies:
-
-```console
-brew install cmake qt5 quazip
-```
+ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/ckb-next/ckb-next/wiki/CMake-Options) for the list of available switches.
 
 Generate the desired configuration with CMake, compile and install:
 
