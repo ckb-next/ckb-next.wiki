@@ -120,10 +120,12 @@ where `<init>` is one of:
 
     ```console
     sudo rm /usr/share/applications/ckb.desktop
+    sudo rm /usr/local/share/applications/ckb.desktop
     ```
 
 6. Remove the icon:
 
     ```console
     sudo rm /usr/share/icons/hicolor/512x512/apps/ckb.png
+    sudo rm /usr/local/share/icons/hicolor/512x512/apps/ckb.png
     ```
