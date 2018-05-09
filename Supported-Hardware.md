@@ -1,7 +1,7 @@
 ### Keyboards
 
 * K55\*
-* K63 (Non wireless version)
+* K63 (wired only version)
 * K65:
     * RGB
     * non-RGB
