@@ -3,10 +3,10 @@
 #### Random system crashes or freezes
 If you are getting random kernel crashes after installing the software, either update to the latest git version of the software, or manually patch your kernel with the diff from here https://lkml.org/lkml/2018/4/6/952
 
-#### USB Quirks
-If you have problems connecting the device to your system (device doesn't respond, ckb-next-daemon doesn't recognize or can't connect it) and/or you experience long boot times when using the keyboard, try adding USB quirks to your kernel's `cmdline`.
+#### USB HID Quirks
+If you have problems connecting the device to your system (device doesn't respond and/or you experience long boot times when using the keyboard), try adding these quirks to your kernel's `cmdline`.
 
-USB quirks consist of colon-separated `VID` (vendor ID), `PID` (product ID) and flags. In order to get yours, open a terminal and execute:
+Usbhid quirks consist of colon-separated `VID` (vendor ID), `PID` (product ID) and flags. In order to get yours, open a terminal and execute:
 ```sh
 lsusb | grep 1b1c | awk '{ split($6, a, ":"); print "0x" a[1] ":0x" a[2] ":0x20000408"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^0x/usbhid.quirks=0x/'
 ```
@@ -16,6 +16,16 @@ For example: `usbhid.quirks=0x1b1c:0x1b20:0x20000408`
 For instructions on adding `cmdline` parameters in Ubuntu, see [this](https://wiki.ubuntu.com/Kernel/KernelBootParameters).
 
 If it still doesn't work, try replacing `0x20000408` with `0x4`. *Note that this will cause the kernel driver to ignore the device(s) completely, so you need to ensure ckb-daemon is running at boot or else you'll have no input. This will not work if you are using full-disk encryption.*
+
+#### USBCore Quirks
+For kernel versions 4.17 and higher, you can also add the following usbcore quirks to the `cmdline` to work around issues such as devices not being recognised.
+
+To generate the appropriate ones, execute:
+```sh
+lsusb | grep 1b1c | awk '{ split($6, a, ":"); print a[1] ":" a[2] ":g"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^/usbcore.quirks=/'
+```
+
+For example: `usbcore.quirks=1b1c:1b2e:g`
 
 #### GLib critical errors and lock up at colour chooser
 
