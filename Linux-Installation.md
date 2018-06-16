@@ -5,7 +5,7 @@
 * Fedora, CentOS/RHEL (maintained by [@hevanaa](https://github.com/hevanaa)):
     * [`johanh/ckb`](https://copr.fedorainfracloud.org/coprs/johanh/ckb/) - based on the latest GitHub release
 * Arch Linux (maintained by [@makz27](https://github.com/makz27), [@light2yellow](https://github.com/light2yellow)):
-    * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest GitHub [release](https://github.com/mattanger/ckb-next/releases)
+    * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest GitHub release
     * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on `master` branch
 
 > __NOTE__: we are looking for maintainers to support other Linux distributions. Open an issue if you are willing to help.
