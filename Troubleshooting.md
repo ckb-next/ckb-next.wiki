@@ -3,7 +3,7 @@
 #### Random system crashes or freezes
 If you are getting random kernel crashes after installing the software, either update to the latest git version of the software, or manually patch your kernel with the diff from here https://lkml.org/lkml/2018/4/6/952
 
-#### USB HID Quirks
+#### USBHID Quirks
 If you have problems connecting the device to your system (device doesn't respond and/or you experience long boot times when using the keyboard), try adding these quirks to your kernel's `cmdline`.
 
 Usbhid quirks consist of colon-separated `VID` (vendor ID), `PID` (product ID) and flags. In order to get yours, open a terminal and execute:
