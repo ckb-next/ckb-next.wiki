@@ -29,7 +29,7 @@ For example: `usbcore.quirks=1b1c:1b2e:g`
 
 #### GLib critical errors and lock up at colour chooser
 
-If you see GLib critical errors like
+If you see GLib critical errors such as
 ```
 GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INSTANTIATABLE (instance_type)' failed
 ```
