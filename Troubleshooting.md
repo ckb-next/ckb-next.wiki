@@ -1,7 +1,13 @@
 ### Linux
 
 #### Random system crashes or freezes
-If you are getting random kernel crashes after installing the software, either update to the latest git version of the software, or manually patch your kernel with the diff from here https://lkml.org/lkml/2018/4/6/952
+If you are getting random kernel crashes after installing the software, make sure you are running the latest version of the following kernels:
+* 4.4
+* 4.9
+* 4.14
+* 4.16 or higher
+
+Alternatively, update to version ≥0.3.0 of the software, or manually patch your kernel with the diff from here https://lkml.org/lkml/2018/4/6/952
 
 #### USBHID Quirks
 If you have problems connecting the device to your system (device doesn't respond and/or you experience long boot times when using the keyboard), try adding these quirks to your kernel's `cmdline`.
