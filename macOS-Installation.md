@@ -53,7 +53,6 @@ sudo cmake --build build --target install
 # Uninstallation
 
 If you were using a pre-built package of ckb-next or ckb (any version):
-Some may return errors, but that should be expected.
 
 ```console
 killall -KILL ckb
@@ -66,6 +65,8 @@ sudo rm -rf /Library/LaunchDaemons/com.ckb.daemon.plist
 sudo rm -rf /Library/LaunchDaemons/org.next.ckb.daemon.plist
 sudo rm -rf /Library/Application\ Support/ckb-next-daemon
 ```
+Some may return errors, but that should be expected.
+
 
 Otherwise, ckb-next provides `uninstall` target, but it's a bit tricky. You should recall all `-DOPTION=VALUE` flags you have used when generating the configuration for installation, build `install` target and then build `uninstall` target. For example:
 
