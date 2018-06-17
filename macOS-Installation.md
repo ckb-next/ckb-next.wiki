@@ -53,6 +53,7 @@ sudo cmake --build build --target install
 # Uninstallation
 
 If you were using a pre-built package of ckb-next or ckb (any version):
+Some may return errors, but that should be expected.
 
 ```console
 killall -KILL ckb
