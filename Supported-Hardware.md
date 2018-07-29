@@ -17,6 +17,8 @@
     * LUX non-RGB
     * RGB RAPIDFIRE
     * RAPIDFIRE non-RGB
+    * RGB MK.2\*
+    * RGB MK.2 SE\*
 * K95:
     * RGB
     * non-RGB\*
