@@ -7,6 +7,7 @@
     * non-RGB
     * LUX RGB
     * RGB RAPIDFIRE
+* K66
 * K68:
     * RGB
     * non-RGB
@@ -26,8 +27,7 @@
 * Strafe:
     * RGB
     * non-RGB
-
-\* = hardware playback not supported. Settings will be saved to software only.
+    * RGB MK.2\*
 
 ### Mice
 
@@ -39,10 +39,12 @@
     * Laser RGB
 * Scimitar:
     * RGB
-    * PRO RGB
+    * PRO RGB*
 * Harpoon
-* Glaive
+* Glaive*
 * Katar
+
+\* = hardware playback not supported. Settings will be saved to software only.
 
 ### Mousepads
 * MM800 Polaris
