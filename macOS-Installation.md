@@ -4,7 +4,9 @@ This article is a stub.
 
 # Pre-built package
 
-Download the latest `.mpkg` file from [Releases](https://github.com/ckb-next/ckb-next/releases), double-click and follow the instructions.
+Download the latest `.dmg` file from [Releases](https://github.com/ckb-next/ckb-next/releases), double-click and follow the instructions.
+
+**Only download the `-legacy` one if you are running OSX 10.10 or earlier.**
 
 > __NOTE__: we are looking for maintainers to support Homebrew, MacPorts etc. Open an issue if you are willing to help.
 
