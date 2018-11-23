@@ -20,6 +20,7 @@
     * RAPIDFIRE non-RGB
     * RGB MK.2\*
     * RGB MK.2 SE\*
+    * RGB MK.2 LP\*
 * K95:
     * RGB
     * non-RGB\*
