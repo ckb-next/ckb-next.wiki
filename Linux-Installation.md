@@ -2,6 +2,9 @@
 
 # Distro-specific packages
 
+* Arch Linux (maintained by [@tatokis](https://github.com/tatokis):
+     * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest GitHub release
+     * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
 * Fedora, CentOS/RHEL (maintained by [@hevanaa](https://github.com/hevanaa)):
     * [`johanh/ckb`](https://copr.fedorainfracloud.org/coprs/johanh/ckb/) - based on the latest GitHub release
 * Gentoo [overlay](https://github.com/orangeturtle739/panther) (maintained by [@orangeturtle739](https://github.com/orangeturtle739)):
