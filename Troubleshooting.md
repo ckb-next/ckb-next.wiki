@@ -28,7 +28,7 @@ For kernel versions 4.17 and higher, you can also add the following usbcore quir
 
 To generate the appropriate ones, execute:
 ```sh
-lsusb | grep 1b1c | awk '{ split($6, a, ":"); print a[1] ":" a[2] ":g"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^/usbcore.quirks=/'
+lsusb | grep 1b1c | awk '{ split($6, a, ":"); print a[1] ":" a[2] ":gn"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^/usbcore.quirks=/'
 ```
 
 For example: `usbcore.quirks=1b1c:1b2e:g`
