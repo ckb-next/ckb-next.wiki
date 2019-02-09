@@ -31,7 +31,7 @@ To generate the appropriate ones, execute:
 lsusb | grep 1b1c | awk '{ split($6, a, ":"); print a[1] ":" a[2] ":gn"}' | tr '\n' ',' | sed -e 's/,$/\n/;s/^/usbcore.quirks=/'
 ```
 
-For example: `usbcore.quirks=1b1c:1b2e:g`
+For example: `usbcore.quirks=1b1c:1b2e:gn`
 
 #### GLib critical errors and lock up at colour chooser
 
