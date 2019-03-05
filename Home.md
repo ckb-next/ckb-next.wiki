@@ -7,6 +7,7 @@ Pages for users:
   * [Troubleshooting](Troubleshooting)
   * [Known Issues](Known-Issues)
   * [ckb-next-daemon Manual](CKB-Daemon-Manual)
+  * [Animations Manual](Animations)
 
 Pages for developers:
   * [Maintainer's README](Maintainers-README)
