@@ -65,6 +65,11 @@ Click ok, and after restarting ckb-next you should no longer get freezes.
 If the tray icon doesn't appear correctly, run `sudo apt-get install libappindicator-dev`. Then reinstall ckb-next.
 (Only for source installations)
 
+#### Could not find or load the Qt platform plugin "xcb"
+You can run `QT_DEBUG_PLUGINS=1 ckb-next` to get more details on why the plugin failed to load.
+
+On Ubuntu it has been reported that running `sudo apt install --reinstall libxcb-xinerama0` fixed this issue, however there can be many other causes for this error message.
+
 #### Missing libGL.so
 If during installation the following error appears, there is some issue with the graphics driver.
 ```
