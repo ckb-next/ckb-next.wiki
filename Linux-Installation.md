@@ -1,7 +1,7 @@
 > __NOTE__: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`. If you don't know what this means, you can safely ignore this.
 
 # Distro-specific packages
-# Official
+## Official
 * Fedora (28+)
      * `ckb-next` - based on latest release
 ## Unofficial
