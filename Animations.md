@@ -39,7 +39,7 @@ Syntax is either `rgb <r><g><b><a>` or `rgb <k>:<r><g><b><a>`:
 - `<k>` is the optional key name you want to assign a color to
 
 <details>
-Specifically `<k>` corresponds to a led zone, which includes each individual key on a keyboard, the front and back panels of a mouse, or specific zones on a three-zone keyboard.
+Specifically "&lt;k&gt;" corresponds to a led zone, which includes each individual key on a keyboard, the front and back panels of a mouse, or specific zones on a three-zone keyboard.
 
 If you are really curious as to what zones your device has, check `src/gui/keymap.cpp` and check the third item in the `Key` struct.
 </details>
