@@ -33,8 +33,9 @@
 ### Mice
 
 * M65:
-    * non-RGB
+    * RGB
     * PRO RGB
+    * Elite RGB
 * Sabre:
     * Optical RGB
     * Laser RGB
