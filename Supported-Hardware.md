@@ -35,7 +35,7 @@
 * M65:
     * RGB
     * PRO RGB
-    * Elite RGB
+    * Elite RGB*
 * Sabre:
     * Optical RGB
     * Laser RGB
