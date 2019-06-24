@@ -16,9 +16,12 @@ version=1
 
 ```
 
-Currently, only version 1 of the profile container format exists.
-
 Each profile is stored as `ckbprofileX.ini`, and uses the internal data structures that the ckb-next GUI uses.
 
 Each file in the `.ckb` archive must contain another file with the same name and the `.s256` suffix, for example `ckbpkg.metadata.s256`.
 Inside, it should contain a sha256sum of the file without the suffix in text format, and it must end with a line feed `(\n)`.
+
+## Version Changelog
+1. First version of the format.
+2. Each mode now contains a KbWindowInfo class. Version was bumped up to prevent older versions from importing and discarding them.
+     
