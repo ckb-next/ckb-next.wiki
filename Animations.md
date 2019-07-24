@@ -99,4 +99,4 @@ do \
 done;
 ```
 
-Both of these commands inspect the result of `git status --porcelain`. They either set the whole keyboard green/red, depending on whether the working directory is clean/dirty respectively, or only the space key blue/purple when a new file exists in the working director
+Both of these commands inspect the result of `git status --porcelain`. They either set the whole keyboard green/red, depending on whether the working directory is clean/dirty respectively, or only the space key blue/purple when a new file exists in the working directory
