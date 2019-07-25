@@ -81,6 +81,14 @@ Please keep in mind that if the cause is not the same, it might make the situati
 sudo rm /usr/lib/x86_64-linux-gnu/libGL.so ;; sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/x86_64-linux-gnu/libGL.so
 ```
 
+#### Crashes in SDL applications on a Raspberry Pi
+If you are getting errors similar to
+```
+Assertion failure at RPI_ShowCursor (/home/pi/workspace/sdl/src/video/raspberry/SDL_rpimouse.c:171), triggered 1 time
+```
+then make sure all your devices have the latest firmware.
+Such a crash has been reported with Parsec and a Glaive RGB. Updating the firmware resolved it.
+
 ### OS X/macOS
 
 - **“ckb.pkg” can’t be opened because it is from an unidentified developer**
