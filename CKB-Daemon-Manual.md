@@ -1,3 +1,6 @@
+# Due to how Corsair devices are designed, you can not use these commands with the GUI running at the same time.
+## If you wish to change lighting externally, use the [pipe animation](https://github.com/ckb-next/ckb-next/wiki/Animations#pipe).
+
 The daemon provides devices at `/dev/input/ckb*`, where * is the device number, starting at 1. Up to 9 devices may be connected at once and controlled independently. The daemon additionally provides `/dev/input/ckb0`, which stores driver information.
 
 **Mac note:** The devices on OSX are located at `/var/run/ckb*` and not `/dev/input/ckb*`. So wherever you see `/dev/input` in this document, replace it with `/var/run`.
