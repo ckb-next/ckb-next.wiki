@@ -4,10 +4,12 @@
 ## Official
 * Fedora (28+)
      * `ckb-next` - based on latest release
-## Unofficial
-* Arch Linux (maintained by [@tatokis](https://github.com/tatokis):
+* Arch Linux
      * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest GitHub release
      * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
+* Void Linux (maintained by [@steinex](https://github.com/steinex)):
+     * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on latest release
+## Unofficial
 * Gentoo [overlay](https://github.com/orangeturtle739/panther) (maintained by [@orangeturtle739](https://github.com/orangeturtle739)):
     * [`app-misc/ckb-next-0.X.Y`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the latest GitHub release
     * [`app-misc/ckb-next-9999`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the `master` branch
