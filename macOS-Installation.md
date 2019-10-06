@@ -6,7 +6,7 @@ This article is a stub.
 
 Download the latest `.dmg` file from [Releases](https://github.com/ckb-next/ckb-next/releases), double-click and follow the instructions.
 
-**Only download the `-legacy` one if you are running OSX 10.10 or earlier.**
+**Only download the `-legacy` one if you are running OSX 10.11 or earlier.**
 
 > __NOTE__: we are looking for maintainers to support Homebrew, MacPorts etc. Open an issue if you are willing to help.
 
