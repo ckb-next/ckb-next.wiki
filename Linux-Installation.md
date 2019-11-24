@@ -1,6 +1,6 @@
 > __NOTE__: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`. If you don't know what this means, you can safely ignore this.
 
-# Distro-specific packages
+# Packages
 ## Official
 * Fedora (28+)
      * `ckb-next` - based on latest release
@@ -8,9 +8,9 @@
      * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest GitHub release
      * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
 * Void Linux (maintained by [@steinex](https://github.com/steinex)):
-     * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on latest release
+     * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
 * Ubuntu (18.04, 19.04, 19.10) or equivalent (Linux Mint 19, Pop!_OS)
-     * [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest Github release
+     * [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
 ## Unofficial
 * Gentoo [overlay](https://github.com/orangeturtle739/panther) (maintained by [@orangeturtle739](https://github.com/orangeturtle739)):
     * [`app-misc/ckb-next-0.X.Y`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the latest GitHub release
@@ -23,10 +23,12 @@ ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake O
 
 Install the required (cmake, glibc, Qt5, libudev, zlib) and optional (libpulse, libappindicator, quazip) packages:
 
-* Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libappindicator-gtk2 quazip libpulse`
-* Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch)
-* Ubuntu (16.04+): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev`
-* Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel`
+* Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libappindicator-gtk2 quazip libpulse qt5-tools`
+
+* Ubuntu (18.04+): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev qttools5-dev`
+* Ubuntu (16.04): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev qttools5-dev-tools`
+<!-- * Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev qttools5-dev-tools` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch) -->
+* Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel qt5-linguist`
 
    If the above returns `nothing provides pkgconfig`, make sure `exclude=xorg-x11*` is commented or removed in `/etc/dnf/dnf.conf`
 * openSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel libpulse-devel quazip-qt5-devel libudev-devel`
