@@ -51,14 +51,18 @@ Then log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown 
 Click ok, and after restarting ckb-next you should no longer get freezes.
 
 ##### For Ubuntu:
-If you're running Ubuntu 17.10 and higher, you can install qt5ct from a PPA.
+If you're running Ubuntu 16.04, you can add the following PPA for qt5ct.
 ```
 sudo add-apt-repository ppa:mati75/qt5ct
 sudo apt-get update
+```
+
+Then, for all Ubuntu versions, install it using these commands:
+```
 sudo apt-get install qt5ct qt5-style-plugins
 echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile
 ```
-Then log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown menu.
+Log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown menu.
 Click ok, and after restarting ckb-next you should no longer get freezes.
 
 #### Misbehaving tray icon
