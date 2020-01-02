@@ -1,4 +1,4 @@
-# Corsair Version 2 Protocol
+# Corsair NXP Protocol Version 2
 
 **If you have a Corsair keyboard or mouse and wish to help with this document, please file an issue mentioning @ZirconiumX and this wiki page.**
 
