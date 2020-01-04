@@ -11,6 +11,7 @@
      * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
 * Ubuntu (18.04, 19.04, 19.10) or equivalent (Linux Mint 19, Pop!_OS)
      * [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
+     * [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
 ## Unofficial
 * Gentoo [overlay](https://github.com/orangeturtle739/panther) (maintained by [@orangeturtle739](https://github.com/orangeturtle739)):
     * [`app-misc/ckb-next-0.X.Y`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the latest GitHub release
