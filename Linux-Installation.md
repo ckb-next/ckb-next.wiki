@@ -16,45 +16,51 @@
 * Gentoo [overlay](https://github.com/orangeturtle739/panther) (maintained by [@orangeturtle739](https://github.com/orangeturtle739)):
     * [`app-misc/ckb-next-0.X.Y`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the latest GitHub release
     * [`app-misc/ckb-next-9999`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the `master` branch
-> __NOTE__: we are looking for maintainers to support other Linux distributions. Open an issue if you are willing to help.
 
 # Build from source
 
-ckb-next uses [CMake](https://cmake.org/) during the build process. See [CMake Options](https://github.com/ckb-next/ckb-next/wiki/CMake-Options) for the list of available options.
+Install the required packages:
 
-Install the required (cmake, glibc, Qt5, libudev, zlib) and optional (libpulse, libappindicator, quazip) packages:
+* Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libappindicator-gtk2 quazip libpulse qt5-tools libxcb xcb-util-wm qt5-x11extras git`
 
-* Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libappindicator-gtk2 quazip libpulse qt5-tools libxcb xcb-util-wm qt5-x11extras`
-
-* Ubuntu (18.04+): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev`
-* Ubuntu (16.04): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev-tools`
+* Debian/Ubuntu (18.04+): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev git`
+* Ubuntu (16.04): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev-tools git`
 <!-- * Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev qttools5-dev-tools` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch) -->
-* Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel qt5-linguist qt5-qtx11extras-devel xcb-util-wm-devel xcb-util-devel libxcb-devel`
+* Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel libappindicator-devel systemd-devel pulseaudio-libs-devel qt5-linguist qt5-qtx11extras-devel xcb-util-wm-devel xcb-util-devel libxcb-devel git`
 
    If the above returns `nothing provides pkgconfig`, make sure `exclude=xorg-x11*` is commented or removed in `/etc/dnf/dnf.conf`
-* OpenSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel libpulse-devel quazip-qt5-devel libudev-devel libqt5-linguist-devel`
+* OpenSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel libappindicator-devel systemd-devel libpulse-devel quazip-qt5-devel libudev-devel libqt5-linguist-devel git`
 
-Install `git` and clone the repository, or download the zip archive.
 
+And then run the following to download, compile, and install ckb-next:
 ```console
 git clone https://github.com/ckb-next/ckb-next.git
 cd ckb-next
-```
-
-Then run the quickinstall script.
-```console
 ./quickinstall
 ```
 
 # Uninstallation
 
-Use a package manager to uninstall if you are using a distro-specific package.
+If using a package, uninstall ckb-next using the package manager.
 
-Otherwise, ckb-next provides `uninstall` target, but it's a bit tricky. You should recall all `-DOPTION=VALUE` flags you have used when generating the configuration for installation, build `install` target and then build `uninstall` target. For example:
+If you built ckb-next from source using quickinstall, and haven't deleted the previous ckb-next folder, you can use
 
 ```console
-cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON -DWITH_GUI=OFF -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBEXECDIR=lib
-cmake --build build --target all -- -j
+cd ckb-next
+sudo cmake --build build --target uninstall
+```
+
+If you used quickinstall, but no longer have the original folder, you can re-run quickinstall using the [instructions above](https://github.com/ckb-next/ckb-next/wiki/Linux-Installation#build-from-source), and then after it finishes, simply run
+
+```console
+sudo cmake --build build --target uninstall
+```
+
+If you ran cmake manually, you should recall all `-DOPTION=VALUE` flags (if any) you have used, build the `install` target and then build the `uninstall` target. For example:
+
+```console
+cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBEXECDIR=lib
+cmake --build build --target all -- -j 4
 sudo cmake --build build --target install
 sudo cmake --build build --target uninstall
 ```
@@ -62,8 +68,6 @@ sudo cmake --build build --target uninstall
 The compilation and installation steps are required because `install` target generates an install manifest that later allows to determine which files to remove and what is their location.
 
 > __NOTE__: this method works only with ckb-next >=0.2.9.
-
-> __NOTE__: this method is the preferred and supported way to remove ckb-next.
 
 > __NOTE__: this method will _not_ remove any of the files which belong to ckb-next <=0.2.9 or ckb <=0.2.7 _if they are not overlapping with ckb-next >=0.3.0_. It will only _ensure_ it is safe to remove any ckb-related files, whatever the version would be, and only remove ckb-next >=0.3.0 components.
 
@@ -75,20 +79,6 @@ cmake --build build --target all -- -j
 sudo cmake --build build --target install
 sudo cmake --build build --target uninstall
 ```
-
-This will ensure that it is safe to remove ckb and/or ckb-next files. While executing the first command above you will see:
-
-```console
-...
--- <init> detected
-...
-```
-
-where `<init>` is one of:
-
-* systemd
-* Upstart
-* OpenRC
 
 ### Uninstallation of ckb-next < 0.3.0:
 
