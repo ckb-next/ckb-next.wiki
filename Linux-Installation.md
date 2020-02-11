@@ -41,7 +41,10 @@ cd ckb-next
 
 # Uninstallation
 
-If using a package, uninstall ckb-next using the package manager.
+If using a package (PPA/AUR/…), uninstall ckb-next using the system package manager (apt/pacman/…).
+
+## Uninstallation from source
+### ckb-next v0.3.0 or newer
 
 If you built ckb-next from source using quickinstall, and haven't deleted the previous ckb-next folder, you can use
 
@@ -67,65 +70,12 @@ sudo cmake --build build --target uninstall
 
 The compilation and installation steps are required because `install` target generates an install manifest that later allows to determine which files to remove and what is their location.
 
-> __NOTE__: this method works only with ckb-next >=0.2.9.
+### ckb-next 0.2.9 or older, or ckb:
 
-> __NOTE__: this method will _not_ remove any of the files which belong to ckb-next <=0.2.9 or ckb <=0.2.7 _if they are not overlapping with ckb-next >=0.3.0_. It will only _ensure_ it is safe to remove any ckb-related files, whatever the version would be, and only remove ckb-next >=0.3.0 components.
-
-If you have been using ckb-next <=0.2.9 (with old `ckb` and `ckb-daemon` binaries) or even ckb <=0.2.7 (by ccMSC), you will have to remove files manually. First of all, you must terminate the GUI and stop the daemon. If you don't know how to do it, just repeat the process as above with minimal configuration:
+You can run the following command to delete any files that may exist from older versions of ckb.
+It is normal for some errors (no such file or directory) to show up.
 
 ```console
-cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=Release -DSAFE_INSTALL=ON -DSAFE_UNINSTALL=ON
-cmake --build build --target all -- -j
-sudo cmake --build build --target install
-sudo cmake --build build --target uninstall
+sudo rm -r /usr/bin/ckb /usr/lib/systemd/system/ckb-daemon.service /etc/init/ckb-daemon.conf /etc/init.d/ckb-daemon /usr/bin/ckb-daemon /usr/bin/ckb-animations /usr/lib/animations /usr/share/applications/ckb.desktop /usr/local/share/applications/ckb.desktop /usr/share/icons/hicolor/512x512/apps/ckb.png /usr/local/share/icons/hicolor/512x512/apps/ckb.png
 ```
 
-### Uninstallation of ckb-next < 0.3.0:
-
-1. Remove the GUI:
-
-    ```console
-    sudo rm /usr/bin/ckb
-    ```
-
-2. Remove the daemon's service file:
-
-    * systemd:
-        ```console
-        sudo rm /usr/lib/systemd/system/ckb-daemon.service
-        ```
-    * Upstart:
-        ```console
-        sudo rm /etc/init/ckb-daemon.conf
-        ```
-    * OpenRC:
-        ```console
-        sudo rm /etc/init.d/ckb-daemon
-        ```
-
-3. Remove the daemon:
-
-    ```console
-    sudo rm /usr/bin/ckb-daemon
-    ```
-
-4. Remove animations:
-
-    ```console
-    sudo rm -rf /usr/bin/ckb-animations
-    sudo rm -rf /usr/lib/animations
-    ```
-
-5. Remove .desktop file:
-
-    ```console
-    sudo rm /usr/share/applications/ckb.desktop
-    sudo rm /usr/local/share/applications/ckb.desktop
-    ```
-
-6. Remove the icon:
-
-    ```console
-    sudo rm /usr/share/icons/hicolor/512x512/apps/ckb.png
-    sudo rm /usr/local/share/icons/hicolor/512x512/apps/ckb.png
-    ```
