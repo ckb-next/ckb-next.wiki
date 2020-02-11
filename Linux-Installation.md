@@ -9,7 +9,7 @@
      * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
 * Void Linux (maintained by [@steinex](https://github.com/steinex)):
      * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
-* Ubuntu (18.04, 19.04, 19.10) or equivalent (Linux Mint 19, Pop!_OS)
+* Ubuntu (16.04, 18.04, 19.04, 19.10) or equivalent (Linux Mint 19, Pop!_OS)
      * [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
      * [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
 ## Unofficial
