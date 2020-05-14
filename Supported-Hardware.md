@@ -12,6 +12,7 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
 * K66
 * K68:
     * RGB
+    * RGB RAPIDFIRE (same as RGB)
     * non-RGB
 * K70:
     * RGB
