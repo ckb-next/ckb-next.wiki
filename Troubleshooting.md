@@ -35,35 +35,19 @@ For example: `usbcore.quirks=1b1c:1b2e:gn`
 
 #### GLib critical errors and lock up at colour chooser
 
-If you see GLib critical errors such as
+Qt5 attempts to set a theme to blend in with your window system, but sometimes it detects the wrong theme or no theme at all. This can cause GLib critical errors when trying to open the ckb-next colour selector such as this:
 ```
 GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INSTANTIATABLE (instance_type)' failed
 ```
-read [this Arch Linux thread](https://bbs.archlinux.org/viewtopic.php?id=214147) and try different combinations from it. If it doesn't help, you might want get support from your distribution community and tell them you cannot solve the problem in this thread.
 
-##### For Fedora 26+:
-If you're running Fedora 26, install qt5ct.
-```
-dnf install qt5ct qt5-qtstyleplugins
-echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile
-```
-Then log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown menu.
-Click ok, and after restarting ckb-next you should no longer get freezes.
-
-##### For Ubuntu:
-If you're running Ubuntu 16.04, you can add the following PPA for qt5ct.
-```
-sudo add-apt-repository ppa:mati75/qt5ct
-sudo apt-get update
-```
-
-Then, for all Ubuntu versions, install it using these commands:
-```
-sudo apt-get install qt5ct qt5-style-plugins
-echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile
-```
-Log out and back in, run `qt5ct` and select `gtk2` from the Style dropdown menu.
-Click ok, and after restarting ckb-next you should no longer get freezes.
+These can be fixed by doing the following:
+- Install `qt5ct`
+  - Fedora 26+: `dnf install qt5ct qt5-qtstyleplugins`
+  - Ubuntu 16.04+: `sudo add-apt-repository ppa:mati75/qt5ct; sudo apt-get update; sudo apt-get install qt5ct qt5-style-plugins`
+- `echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile`
+- **log out and log in again.**
+- run `qt5ct`, select `gtk2` from the Style dropdown menu, and click OK.
+- restart ckb-next.
 
 #### Misbehaving tray icon
 If the tray icon doesn't appear correctly, run `sudo apt-get install libappindicator-dev`. Then reinstall ckb-next.
