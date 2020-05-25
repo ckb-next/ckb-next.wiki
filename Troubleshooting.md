@@ -35,7 +35,7 @@ For example: `usbcore.quirks=1b1c:1b2e:gn`
 
 #### GLib critical errors and lock up at colour chooser
 
-Qt5 attempts to set a theme to blend in with your window system, but sometimes it detects the wrong theme or no theme at all. This can cause GLib critical errors when trying to open the ckb-next colour selector such as this:
+Qt5 attempts to set a theme to blend in with your window system, but the theming engine contains bugs that can cause GLib critical errors when trying to open the ckb-next colour selector such as this:
 ```
 GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INSTANTIATABLE (instance_type)' failed
 ```
@@ -43,11 +43,12 @@ GLib-GObject-CRITICAL **: g_type_add_interface_static: assertion 'G_TYPE_IS_INST
 These can be fixed by doing the following:
 - Install `qt5ct`
   - Fedora 26+: `dnf install qt5ct qt5-qtstyleplugins`
-  - Ubuntu 16.04+: `sudo add-apt-repository ppa:mati75/qt5ct; sudo apt-get update; sudo apt-get install qt5ct qt5-style-plugins`
+  - Ubuntu 16.10+: `sudo apt-get update; sudo apt-get install qt5ct qt5-style-plugins`
+    - 16.04 users should install this PPA before running the above: `sudo add-apt-repository ppa:mati75/qt5ct`
 - `echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> ~/.profile`
-- **log out and log in again.**
-- run `qt5ct`, select `gtk2` from the Style dropdown menu, and click OK.
-- restart ckb-next.
+- **Log out and log in again.**
+- Run `qt5ct`, select `gtk2` from the Style dropdown menu, and click OK.
+- Restart ckb-next.
 
 #### Misbehaving tray icon
 If the tray icon doesn't appear correctly, run `sudo apt-get install libappindicator-dev`. Then reinstall ckb-next.
