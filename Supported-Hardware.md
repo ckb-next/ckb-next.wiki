@@ -45,6 +45,7 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
 * Scimitar:
     * RGB
     * PRO RGB*
+    * Elite RGB*
 * Harpoon
 * Glaive*
 * Katar
