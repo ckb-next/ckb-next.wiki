@@ -1,6 +1,4 @@
----
-This article is a stub.
----
+# macOS is no longer officially supported. For more information, please refer to [issue #660](https://github.com/ckb-next/ckb-next/issues/660).
 
 # Pre-built package
 
