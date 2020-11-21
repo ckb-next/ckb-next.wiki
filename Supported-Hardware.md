@@ -24,6 +24,7 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
     * RGB MK.2\*
     * RGB MK.2 SE\*
     * RGB MK.2 LP\*
+* K90
 * K95:
     * RGB
     * non-RGB\*
@@ -46,9 +47,13 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
     * RGB
     * PRO RGB*
     * Elite RGB*
-* Harpoon
+* Harpoon:
+    * RGB
+    * Pro RGB
 * Glaive*
 * Katar
+* Ironclaw RGB
+* Nightsword RGB
 
 \* = hardware playback not supported. Settings will be saved to software only.
 
