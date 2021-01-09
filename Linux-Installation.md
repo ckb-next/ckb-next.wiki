@@ -5,7 +5,7 @@
 * Fedora (28+)
      * `ckb-next` - based on latest release
 * Arch Linux
-     * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest GitHub release
+     * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest release
      * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
 * Void Linux (maintained by [@steinex](https://github.com/steinex)):
      * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
