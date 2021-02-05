@@ -28,7 +28,7 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
 * K95:
     * RGB
     * non-RGB\*
-    * Platinum\*
+    * Platinum\* (**not the K95 Platinum XT**)
 * Strafe:
     * RGB
     * non-RGB
