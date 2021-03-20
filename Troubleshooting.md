@@ -20,6 +20,7 @@ lsusb | grep 1b1c | awk '{ split($6, a, ":"); print "0x" a[1] ":0x" a[2] ":0x200
 For example: `usbhid.quirks=0x1b1c:0x1b20:0x20000408`
 
 For instructions on adding `cmdline` parameters in Ubuntu, see [this](https://wiki.ubuntu.com/Kernel/KernelBootParameters).
+
 On Pop!_OS you can run `sudo kernelstub -a usbhid.quirks=0x1b1c:0x1b20:0x20000408`.
 
 If it still doesn't work, try replacing `0x20000408` with `0x4`. *Note that this will cause the kernel driver to ignore the device(s) completely, so you need to ensure ckb-daemon is running at boot or else you'll have no input. This will not work if you are using full-disk encryption.*
