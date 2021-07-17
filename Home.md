@@ -8,6 +8,7 @@ Pages for users:
   * [Known Issues](Known-Issues)
   * [ckb-next-daemon Manual](CKB-Daemon-Manual)
   * [Animations Manual](Animations)
+  * [Community Pipe Animation Scripts](Community-Pipe-Scripts)
 
 Pages for developers:
   * [Maintainer's README](Maintainers-README)
