@@ -1,23 +1,21 @@
 > __NOTE__: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`. If you don't know what this means, you can safely ignore this.
 
 # Packages
-## Official
-* Fedora (28+)
-     * `ckb-next` - based on latest release
-* Arch Linux
-     * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest release
-     * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
-* Void Linux (maintained by [@steinex](https://github.com/steinex)):
-     * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
-* Ubuntu (18.04, 20.04, 20.10, 21.04) or equivalent (Linux Mint 19+, Pop!_OS)
+## Recommended packages
+* Ubuntu (18.04, 20.04, 21.04, 21.10) or equivalent (Linux Mint 19+, Pop!_OS)
      * [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
      * [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
+* Arch Linux / Manjaro (AUR)
+     * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest release
+     * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
+* Fedora (28+)
+     * `ckb-next` - based on latest release
+* Void Linux (maintained by [@steinex](https://github.com/steinex)):
+     * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
 * Solus
      * `ckb` - based on the latest release
-## Unofficial
-* Gentoo [overlay](https://github.com/orangeturtle739/panther) (maintained by [@orangeturtle739](https://github.com/orangeturtle739)):
-    * [`app-misc/ckb-next-0.X.Y`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the latest GitHub release
-    * [`app-misc/ckb-next-9999`](https://github.com/orangeturtle739/panther/tree/master/app-misc/ckb-next) - based on the `master` branch
+* Gentoo
+     * [`ckb`](https://packages.gentoo.org/packages/app-misc/ckb) - based on the latest release
 
 # Build from source
 
