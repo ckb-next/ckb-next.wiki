@@ -79,3 +79,10 @@ It is normal for some errors (no such file or directory) to show up.
 sudo rm -r /usr/bin/ckb /usr/lib/systemd/system/ckb-daemon.service /etc/init/ckb-daemon.conf /etc/init.d/ckb-daemon /usr/bin/ckb-daemon /usr/bin/ckb-animations /usr/lib/animations /usr/share/applications/ckb.desktop /usr/local/share/applications/ckb.desktop /usr/share/icons/hicolor/512x512/apps/ckb.png /usr/local/share/icons/hicolor/512x512/apps/ckb.png
 ```
 
+# Rebuild AUR package
+
+## Manjaro Add/Remove Software (Pamac)
+
+## Yay
+
+## makepkg
