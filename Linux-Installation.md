@@ -83,6 +83,6 @@ sudo rm -r /usr/bin/ckb /usr/lib/systemd/system/ckb-daemon.service /etc/init/ckb
 
 ## Manjaro Add/Remove Software (Pamac)
 
-## Yay
+## yay
 
 ## makepkg
