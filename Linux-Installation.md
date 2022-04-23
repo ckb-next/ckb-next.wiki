@@ -86,3 +86,7 @@ sudo rm -r /usr/bin/ckb /usr/lib/systemd/system/ckb-daemon.service /etc/init/ckb
 ## yay
 
 ## makepkg
+
+If you haven't deleted the cloned repository directory (ckb-next, ckb-next-git), then you can simply cd into it and run `makepkg -f -i` to rebuild and reinstall the package.
+
+If the original directory has been deleted, then you can clone and re-run makepkg as usual.
