@@ -2,7 +2,7 @@
 
 # Packages
 ## Recommended packages
-* Ubuntu (18.04, 20.04, 21.04, 21.10) or equivalent (Linux Mint 19+, Pop!_OS)
+* Ubuntu (18.04, 20.04, 21.10, 22.04) or equivalent (Linux Mint 19+, Pop!_OS)
      * [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
      * [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
 * Arch Linux / Manjaro (AUR)
