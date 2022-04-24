@@ -83,12 +83,29 @@ sudo rm -r /usr/bin/ckb /usr/lib/systemd/system/ckb-daemon.service /etc/init/ckb
 
 ## Manjaro Add/Remove Software (Pamac)
 
+First, search for the installed package and click on it. In this case it's `ckb-next-git`.
+
 ![pamac0](https://user-images.githubusercontent.com/6003656/164988479-c32c5377-3cef-4728-b5b7-a6cd5eaf8135.png)
+
+Then, click on the `Build` button.
+
 ![pamac1](https://user-images.githubusercontent.com/6003656/164988481-f15ffa70-f8e0-4b76-9678-3e44559a9e2e.png)
+
+On the bottom right of the window, click on `Apply`.
+
 ![pamac2](https://user-images.githubusercontent.com/6003656/164988484-345b3773-3590-41ab-8af4-bd8d4af39d0d.png)
+
+Finally, click on `Apply` again in the new window that popped up.
+
 ![pamac3](https://user-images.githubusercontent.com/6003656/164989956-b11830af-23c3-4d17-9c26-6d1e8796d4ad.png)
 
 ## yay
+
+You can run:
+```
+yay --rebuildall -S ckb-next-git
+```
+A clean build is usually not required.
 
 ## makepkg
 
