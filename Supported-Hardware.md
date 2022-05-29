@@ -3,7 +3,14 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
 ### Keyboards
 
 * K55\*
-* K63 (wired only version)
+* K57 RGB Wireless\* **(experimental)**
+* K60:
+    * Pro RGB*
+    * Pro RGB Low Profile*
+    * Pro RGB SE*
+* K63:
+    * Wired
+    * Wireless\* **(experimental)**
 * K65:
     * RGB
     * non-RGB
@@ -28,7 +35,8 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
 * K95:
     * RGB
     * non-RGB\*
-    * Platinum\* (**not the K95 Platinum XT**)
+    * Platinum\*
+    * Platinum XT\*
 * Strafe:
     * RGB
     * non-RGB
@@ -36,24 +44,37 @@ If your device isn't on this list, it isn't currently supported by ckb-next. Pul
 
 ### Mice
 
+* M55 RGB Pro*
 * M65:
     * RGB
     * PRO RGB
-    * Elite RGB*
+    * Elite RGB\*
 * Sabre:
     * Optical RGB
     * Laser RGB
 * Scimitar:
     * RGB
-    * PRO RGB*
-    * Elite RGB*
+    * PRO RGB\*
+    * Elite RGB\*
 * Harpoon:
     * RGB
     * Pro RGB
-* Glaive*
+    * RGB Wireless\* **(experimental)**
+* Glaive
+    * RGB\*
+    * Pro RGB\*
 * Katar
-* Ironclaw RGB
+    * (original)
+    * Pro\*
+    * Pro XT\*
+* Ironclaw:
+    * RGB\*
+    * RGB Wireless\* **(experimental)**
 * Nightsword RGB
+* Dark Core:
+    * RGB\* **(experimental)**
+    * RGB SE\* **(experimental)**
+    * RGB Pro SE\* **(experimental)**
 
 \* = hardware playback not supported. Settings will be saved to software only.
 
