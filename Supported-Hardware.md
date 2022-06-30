@@ -7,8 +7,9 @@ Please open a bug report if you find one of these variants incompatible or an En
 
 | FAMILY   | MODEL                      | Status            | DEVICE ID   |
 |----------|----------------------------|-------------------|-------------|
-|**K55**   | PRO                        | Requested #838    | 1ba4        |
-|          | PRO LITE                   |                    |             |
+|**K55**   | RGB                        | *Supported        | 1b3d        |
+|          | PRO                        | Requested #838    | 1ba4        |
+|          | PRO LITE                   |                   |             |
 |          | PRO XT                     | Requested #775    | 1ba1        |
 |**K57**   | Wireless                   | *Experimental     |             |
 |**K60**   | PRO Low Profile            | *Supported        | 1bad        |
