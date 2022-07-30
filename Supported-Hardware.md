@@ -15,7 +15,7 @@ Please open a bug report if you find one of these variants incompatible or an En
 |**K60**   | RGB PRO Low Profile        | *Supported        | 1bad        |
 |          | RGB PRO SE                 | *Supported        | 1b8d        |
 |          | RGB PRO                    | *Supported        | 1ba0        |
-|          | RGB (Monochrome)           | *Supported        | 1b83        |
+|          | PRO (Monochrome)           | *Supported        | 1b83        |
 |          | VENGEANCE                  |                   |             |
 |**K63**   | Compact                    | Supported         | 1b40        |
 |          | Wireless                   | *Experimental     |             |
