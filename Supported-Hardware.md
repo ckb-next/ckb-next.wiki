@@ -8,13 +8,14 @@ Please open a bug report if you find one of these variants incompatible or an En
 | FAMILY   | MODEL                      | Status            | DEVICE ID   |
 |----------|----------------------------|-------------------|-------------|
 |**K55**   | RGB                        | *Supported        | 1b3d        |
-|          | PRO                        | Requested #838    | 1ba4        |
-|          | PRO LITE                   |                   |             |
-|          | PRO XT                     | Requested #775    | 1ba1        |
+|          | RGB PRO                    | Requested #838    | 1ba4        |
+|          | RGB PRO LITE               |                   |             |
+|          | RGB PRO XT                 | Requested #775    | 1ba1        |
 |**K57**   | Wireless                   | *Experimental     |             |
-|**K60**   | PRO Low Profile            | *Supported        | 1bad        |
-|          | PRO SE                     | *Supported        | 1b8d        |
-|          | PRO                        | *Supported        | 1ba0        |
+|**K60**   | RGB PRO Low Profile        | *Supported        | 1bad        |
+|          | RGB PRO SE                 | *Supported        | 1b8d        |
+|          | RGB PRO                    | *Supported        | 1ba0        |
+|          | RGB (Monochrome)           | *Supported        | 1b83        |
 |          | VENGEANCE                  |                   |             |
 |**K63**   | Compact                    | Supported         | 1b40        |
 |          | Wireless                   | *Experimental     |             |
