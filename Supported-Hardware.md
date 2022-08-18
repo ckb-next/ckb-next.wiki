@@ -8,9 +8,9 @@ Please open a bug report if you find one of these variants incompatible or an En
 | FAMILY   | MODEL                      | Status            | DEVICE ID   |
 |----------|----------------------------|-------------------|-------------|
 |**K55**   | RGB                        | *Supported        | 1b3d        |
-|          | RGB PRO                    | Requested #838    | 1ba4        |
+|          | RGB PRO                    | *Supported        | 1ba4        |
 |          | RGB PRO LITE               |                   |             |
-|          | RGB PRO XT                 | Requested #775    | 1ba1        |
+|          | RGB PRO XT                 | *Supported        | 1ba1        |
 |**K57**   | Wireless                   | *Experimental     |             |
 |**K60**   | RGB PRO Low Profile        | *Supported        | 1bad        |
 |          | RGB PRO SE                 | *Supported        | 1b8d        |
