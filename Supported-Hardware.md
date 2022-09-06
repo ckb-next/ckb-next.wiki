@@ -2,7 +2,7 @@
 
 If your device isn't on this list, it isn't currently supported by ckb-next. Pull requests welcome.
 
-If your device is listed as *Experimental*, this means that support for it is not enabled by default, and most likely incomplete, or possibly even broken. If you wish to proceed, you can read [here](https://github.com/ckb-next/ckb-next/wiki/Linux-Installation#enabling-support-for-experimental-devices) on how to enable support for it.
+If your device is listed as *Experimental*, this means that support for it is not enabled by default, and is  incomplete, or possibly even broken. If you wish to proceed, you can read [here](https://github.com/ckb-next/ckb-next/wiki/Linux-Installation#enabling-support-for-experimental-devices) on how to enable support for it.
 
 Please open a bug report if you find one of these variants incompatible or an Enhancement issue if your variants is compatible. 
 ## Keyboards
