@@ -112,3 +112,69 @@ A clean build is usually not required.
 If you haven't deleted the cloned repository directory (ckb-next, ckb-next-git), then you can simply cd into it and run `makepkg -f -i` to rebuild and reinstall the package.
 
 If the original directory has been deleted, then you can clone and re-run makepkg as usual.
+
+# Enabling support for experimental devices
+
+> NOTE: This guide assumes your system uses systemd. If you do not know what this means, you can proceed as most major Linux distributions use it.
+
+## Testing experimental devices temporarily
+
+Before making any changes, it is important to test the level of support for the experimental devices. Although unlikely, your device can misbehave, or even become completely non functional while `ckb-next-daemon` is running due to incomplete experimental support.
+
+To test it temporarily, stop the `ckb-next-daemon` service by running in a terminal:
+```console
+sudo systemctl stop ckb-next-daemon
+```
+and then start `ckb-next-daemon` manually with experimental support enabled:
+```console
+sudo ckb-next-daemon --enable-experimental
+```
+
+You can now test the functionality of the device.
+
+If the level of support provided is satisfactory for daily use, these changes can be applied permanently, as shown in the [next section](#enabling-experimental-support-on-boot).
+
+Otherwise, you can press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop `ckb-next-daemon` and then re-start it using systemd:
+```console
+sudo systemctl start ckb-next-daemon
+```
+
+Your devices should now function as before.
+
+If your experimentally supported device is a keyboard and it stopped functioning while experimental support was enabled, you will need to plug in a different keyboard to stop `ckb-next-daemon` in order to regain control. An unplug/replug might also be necessary afterwards.
+
+## Enabling experimental support on boot
+
+If everything went well and you wish to enable experimental support for every boot, in a terminal run:
+```console
+sudo EDITOR=nano systemctl edit ckb-next-daemon
+```
+
+In there, paste the following:
+```
+[Service]
+ExecStart=
+ExecStart=/usr/bin/ckb-next-daemon --enable-experimental
+```
+
+**WARNING:** if ckb-next was manually installed from source (e.g. `./quickinstall`, `make install`) then the path above should be `/usr/local/bin/ckb-next-daemon`.
+
+Finally, press <kbd>Ctrl</kbd> + <kbd>X</kbd>, then <kbd>Y</kbd> and lastly <kbd>Enter</kbd>.
+You can then restart the service to apply the changes for the current boot:
+```console
+sudo systemctl restart ckb-next-daemon
+```
+
+## Disabling experimental support on boot
+
+If you wish to revert the changes done in the previous section, in a terminal run:
+```console
+sudo EDITOR=nano systemctl edit ckb-next-daemon
+```
+Then, hold down the <kbd>Delete</kbd> key until all the text is deleted.
+Finally, press <kbd>Ctrl</kbd> + <kbd>X</kbd>, then <kbd>Y</kbd> and lastly <kbd>Enter</kbd>.
+
+You can then restart the service to apply the changes for the current boot:
+```console
+sudo systemctl restart ckb-next-daemon
+```
