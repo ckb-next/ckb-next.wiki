@@ -169,10 +169,8 @@ sudo systemctl restart ckb-next-daemon
 
 If you wish to revert the changes done in the previous section, in a terminal run:
 ```console
-sudo EDITOR=nano systemctl edit ckb-next-daemon
+sudo systemctl revert ckb-next-daemon
 ```
-Then, hold down the <kbd>Delete</kbd> key until all the text is deleted.
-Finally, press <kbd>Ctrl</kbd> + <kbd>X</kbd>, then <kbd>Y</kbd> and lastly <kbd>Enter</kbd>.
 
 You can then restart the service to apply the changes for the current boot:
 ```console
