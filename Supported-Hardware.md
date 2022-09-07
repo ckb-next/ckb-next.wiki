@@ -47,7 +47,7 @@ Please open a bug report if you find one of these variants incompatible or an En
 |          | PLATINUM XT                | *Supported        | 1b89        |
 |          | RGB                        | Supported         | 1b11        |
 |K100      | RGB Optical-Mechanical     | Requested #839    | 1b7c        |
-|          | RGB RGB Mechanical         |                   | 1b7d        |
+|          | RGB Mechanical             |                   | 1b7d        |
 |**STRAFE**| NonRGB1                    | Supported         | 1b15        |
 |          | NonRGB2                    | Supported         | 1b44        |
 |          | RGB                        | Supported         | 1b20        |
