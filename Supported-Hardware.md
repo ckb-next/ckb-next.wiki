@@ -61,9 +61,12 @@ Please open a bug report if you find one of these variants incompatible or an En
 |              | PRO                     | Supported           | 1b2e         |
 |              | ELITE                   | *Supported          | 1b5a         |
 | M95          | VENGEANCE               | Supported           | 1b06         |
-| Sabre        | RGB                     | Supported           |1b14,1b19,1b2f|
-|              | PRO CHAMP Ultra-Light   | Supported           |              |
-|              | PRO CHAMP               | Supported           |              |
+| Sabre        | RGB LASER               | Supported           | 1b19         |
+|              | RGB OPTICAL             | Supported           | 1b14         |
+|              | RGB OPTICAL             | Supported           | 1b32         |
+|              | RGB                     | Supported           | 1b2f         |
+|              | PRO CHAMP Ultra-Light   | Requested #709      |              |
+|              | PRO CHAMP               | Requested #709      |              |
 | Scimitar     | RGB                     | Supported           | 1b1e         |
 |              | ELITE                   | *Supported          | 1b8b         |
 |              | PRO                     | *Supported          | 1b3e         |
