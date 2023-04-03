@@ -1,15 +1,18 @@
-# Introduction
-"Please note that version listed below is absolute minimum required. It is not the recommended version for your device."
 ## Device Request
 If your device isn't on this list, it isn't currently supported by ckb-next. Pull requests welcome.
 
-**Open an [Issue](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/new/choose) to Request a Device**
+**Open an [Issue](https://github.com/ckb-next/ckb-next/issues/new/choose) to Request a Device**
 ## *Experimental
 
-If your device is listed as , this means that support for it is not enabled by default, and is  incomplete, or possibly even broken. If you wish to proceed, you can read [here](https://0.5.1 (git)hub.com/ckb-next/ckb-next/wiki/Linux-Installation#enabling-support-for-experimental-devices) on how to enable support for it.
+If your device is listed as , this means that support for it is not enabled by default, and is  incomplete, or possibly even broken. If you wish to proceed, you can read [here](https://github.com/ckb-next/ckb-next/wiki/Linux-Installation#enabling-support-for-experimental-devices) on how to enable support for it.
 
 ## Issues
-Open an [Issue](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/new/choose) if you find one of these variants incompatible
+Open an [Issue](https://github.com/ckb-next/ckb-next/issues/new/choose) if you find one of these variants incompatible
+
+## Since Version
+Please note that version listed below is the absolute minimum required. It is not the recommended version for your device.
+
+
 
 # Keyboards
 
@@ -37,8 +40,8 @@ Open an [Issue](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/new/choose) 
 |**K68**   | RGB                        | Supported                                                          | 1b4f        | ≤3.0
 |          | RAPIDFIRE                  | Supported                                                          | 1b3f        | ≤3.0
 |**K70**   | RGB                        | Supported                                                          | 1b13        | ≤3.0
-|          | TKL CHAMPION SERIES        | [Requested #745](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/745)  | 1b73        |
-|          | RGB PRO                    | [Requested #865](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/865)  | 1bb3        |
+|          | TKL CHAMPION SERIES        | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)  | 1b73        |
+|          | RGB PRO                    | [Requested #865](https://github.com/ckb-next/ckb-next/issues/865)  | 1bb3        |
 |          | MK.2 Low Profile           | *Supported                                                         | 1b55        | 4.0
 |          | MK.2 Low Profile RAPIDFIRE | *Supported                                                         | 1b55        | 4.0
 |          | MK.2                       | *Supported                                                         | 1b49        | 3.1
@@ -52,9 +55,9 @@ Open an [Issue](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/new/choose) 
 |          | PLATINUM SE                |                                                                    |             |
 |          | PLATINUM XT                | *Supported                                                         | 1b89        | 5.0
 |          | RGB                        | Supported                                                          | 1b11        | ≤3.0
-|**K100**  | RGB Optical-Mechanical     | [Requested #933](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/933)  | 1b7c        |
+|**K100**  | RGB Optical-Mechanical     | [Requested #933](https://github.com/ckb-next/ckb-next/issues/933)  | 1b7c        |
 |          | RGB Mechanical             |                                                                    | 1b7d        |
-|          | RGB AIR WIRELESS Ultra-Thin| [Requested #907](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/907)  | 1bab        | 
+|          | RGB AIR WIRELESS Ultra-Thin| [Requested #907](https://github.com/ckb-next/ckb-next/issues/907)  | 1bab        | 
 |**STRAFE**| NonRGB1                    | Supported                                                          | 1b15        | ≤3.0
 |          | NonRGB2                    | Supported                                                          | 1b44        | ≤3.0
 |          | RGB                        | Supported                                                          | 1b20        | ≤3.0
@@ -66,15 +69,15 @@ Open an [Issue](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/new/choose) 
 | M55          | PRO                     | *Supported                                                        | 1b70         |
 | M65          | RGB                     | Supported                                                         | 1b12         |
 |              | PRO                     | Supported                                                         | 1b2e         |
-|              | ULTRA                   | [Requested #912](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/912) | 1b9e         |
+|              | ULTRA                   | [Requested #912](https://github.com/ckb-next/ckb-next/issues/912) | 1b9e         |
 |              | ELITE                   | *Supported                                                        | 1b5a         |
 | M95          | VENGEANCE               | Supported                                                         | 1b06         |
 | Sabre        | RGB LASER               | Supported                                                         | 1b19         |
 |              | RGB OPTICAL             | Supported                                                         | 1b14         |
 |              | RGB OPTICAL             | Supported                                                         | 1b32         |
 |              | RGB                     | Supported                                                         | 1b2f         |
-|              | PRO CHAMP Ultra-Light   | [Requested #709](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/709) |              |
-|              | PRO CHAMP               | [Requested #709](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/709) |              |
+|              | PRO CHAMP Ultra-Light   | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709) |              |
+|              | PRO CHAMP               | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709) |              |
 | Scimitar     | RGB                     | Supported                                                         | 1b1e         |
 |              | ELITE                   | *Supported                                                        | 1b8b         |
 |              | PRO                     | *Supported                                                        | 1b3e         |
@@ -86,7 +89,7 @@ Open an [Issue](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/new/choose) 
 | KATAR        | RGB                     | Supported                                                         | 1b22         |
 |              | PRO XT Ultra-Light      | Supported                                                         | 1bac         |
 |              | PRO Ultra-Light         | Supported                                                         | 1b93         |
-|              | PRO Wireless            | [Requested #658](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/658) | 1b94         |
+|              | PRO Wireless            | [Requested #658](https://github.com/ckb-next/ckb-next/issues/658) | 1b94         |
 | IRONCLAW     | RGB                     | *Supported                                                        | 1b5d         |
 |              | Wireless                | *Experimental                                                     | 1b4c & 1b66  |
 | NIGHTSWORD   | RGB                     | Supported                                                         | 1b5c         |         
@@ -98,16 +101,16 @@ Open an [Issue](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/new/choose) 
 | FAMILY  | MODEL         | Purpose         | STATUS                                                            | Device ID   |
 |---------|---------------|-----------------|-------------------------------------------------------------------|-------------|
 |ST100    |Premium        |Headphone Stand  | Supported                                                         | 0a34        |
-|LT100    |               |Ambient Lighting | [Requested #664](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/664) | 0c23        |
-|MM700    |POLARIS        |Mousepad         | [Requested #842](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/842) | 1b9b        |
+|LT100    |               |Ambient Lighting | [Requested #664](https://github.com/ckb-next/ckb-next/issues/664) | 0c23        |
+|MM700    |POLARIS        |Mousepad         | [Requested #842](https://github.com/ckb-next/ckb-next/issues/842) | 1b9b        |
 |MM800    |POLARIS        |Mousepad         | *Experimental                                                     | 1b3b        |
 |H150i    |Elite Capellix |AIO Cooler       | See Commander Core                                                |             |
-|VIRTUOSO |RGB WIRELESS SE|Headset          | [Requested #785](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/785) | 0a3e        |
-|VOID     |PRO RGB        |Headset          | [Requested #735](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/735) | 0a14        |
-|VOID     |ELITE          |Headset          | [Requested #900](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/900) | 0a50        |
-|         |Slipstream     |Wireless Reciever| [Requested #785](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/785) | 0a3e        |
-|         |Commander Core |Controller Hub   | [Requested #833](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/833) | 0c1c        |
-|         |Commander PRO  |Controller Hub   | [Requested #689](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/689) | 0c10        |
-|         |NEXUS          |Touch Screen     | [Requested #906](https://0.5.1 (git)hub.com/ckb-next/ckb-next/issues/906) | 1B8E        |
+|VIRTUOSO |RGB WIRELESS SE|Headset          | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
+|VOID     |PRO RGB        |Headset          | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735) | 0a14        |
+|VOID     |ELITE          |Headset          | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900) | 0a50        |
+|         |Slipstream     |Wireless Reciever| [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
+|         |Commander Core |Controller Hub   | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c        |
+|         |Commander PRO  |Controller Hub   | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10        |
+|         |NEXUS          |Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1B8E        |
 
 \* = hardware playback not supported. Settings will be saved to software only.
