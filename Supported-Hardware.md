@@ -70,6 +70,7 @@ Please note that version listed below is the absolute minimum required. It is no
 | M65          | RGB                     | Supported                                                         | 1b12         |
 |              | PRO                     | Supported                                                         | 1b2e         |
 |              | ULTRA                   | [Requested #912](https://github.com/ckb-next/ckb-next/issues/912) | 1b9e         |
+|              | ULTRA Wireless          | [Requested #950](https://github.com/ckb-next/ckb-next/issues/950) |              |
 |              | ELITE                   | *Supported                                                        | 1b5a         |
 | M95          | VENGEANCE               | Supported                                                         | 1b06         |
 | Sabre        | RGB LASER               | Supported                                                         | 1b19         |
