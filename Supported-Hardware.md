@@ -107,9 +107,10 @@ Please note that version listed below is the absolute minimum required. It is no
 |MM800    |POLARIS        |Mousepad         | *Experimental                                                     | 1b3b        |
 |H150i    |Elite Capellix |AIO Cooler       | See Commander Core                                                |             |
 |VIRTUOSO |RGB WIRELESS SE|Headset          | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
+|VOID     |Wired RGB      |Headset          | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)   | 1b2a        |
 |VOID     |PRO RGB        |Headset          | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735) | 0a14        |
 |VOID     |ELITE          |Headset          | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900) | 0a50        |
-|         |Slipstream     |Wireless Reciever| [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
+|         |Slipstream     |Wireless Receiver| [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
 |         |Commander Core |Controller Hub   | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c        |
 |         |Commander PRO  |Controller Hub   | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10        |
 |         |NEXUS          |Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1B8E        |
