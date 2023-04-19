@@ -55,7 +55,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |          | PLATINUM SE                |                                                                    |             |
 |          | PLATINUM XT                | *Supported                                                         | 1b89        | 5.0
 |          | RGB                        | Supported                                                          | 1b11        | ≤3.0
-|**K100**  | RGB Optical-Mechanical     | [Requested #933](https://github.com/ckb-next/ckb-next/issues/933)  | 1b7c        |
+|**K100**  | RGB Optical-Mechanical     | [Requested #651](https://github.com/ckb-next/ckb-next/issues/651)  | 1b7c        |
 |          | RGB Mechanical             |                                                                    | 1b7d        |
 |          | RGB AIR WIRELESS Ultra-Thin| [Requested #907](https://github.com/ckb-next/ckb-next/issues/907)  | 1bab        | 
 |**STRAFE**| NonRGB1                    | Supported                                                          | 1b15        | ≤3.0
