@@ -114,5 +114,6 @@ Please note that version listed below is the absolute minimum required. It is no
 |         |Commander Core |Controller Hub   | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c        |
 |         |Commander PRO  |Controller Hub   | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10        |
 |         |NEXUS          |Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1B8E        |
+|         |               |RGB RAM (All)    | [Requested #316](https://github.com/ckb-next/ckb-next/issues/316) |             |
 
 \* = hardware playback not supported. Settings will be saved to software only.
