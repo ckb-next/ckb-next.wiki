@@ -17,7 +17,7 @@ Please note that version listed below is the absolute minimum required. It is no
 # Keyboards
 
 | FAMILY   | MODEL                      |  STATUS                                                            | Device ID   | SINCE VERSION |
-|----------|----------------------------|--------------------------------------------------------------------|-------------|--------------|
+|----------|----------------------------|--------------------------------------------------------------------|-------------|---------------|
 |**K55**   | RGB                        | *Supported                                                         | 1b3d        | ≤3.0
 |          | RGB PRO                    | *Supported                                                         | 1ba4        | 0.5.1 (git)
 |          | RGB PRO LITE               |                                                                    |             | 
@@ -98,6 +98,24 @@ Please note that version listed below is the absolute minimum required. It is no
 |              | SE                      | *Experimental                                                     | 1b4b & 1b51  |
 |              | PRO SE                  | *Experimental                                                     | 1b7e & 1b7f  |
 \* = hardware playback not supported. Settings will be saved to software only.
+
+# AIOs Fans RGB Controllers
+| FAMILY  | MODEL         | Purpose         | STATUS                                                            | Device ID   |
+|---------|---------------|-----------------|-------------------------------------------------------------------|-------------|
+|H115i    |Platinum       |AIO Cooler       | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638) | 0c17        |
+|H150i    |Elite Capellix |AIO Cooler       | See Commander Core                                                |             |
+|         |Commander Core |Controller Hub   | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c        |
+|         |Commander PRO  |Controller Hub   | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10        |
+| |Lighting Node Core / Pro|RGB Controller  | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639) | 0c1a        |
+
+# Headsets
+| FAMILY  | MODEL         | Purpose         | STATUS                                                            | Device ID   |
+|---------|---------------|-----------------|-------------------------------------------------------------------|-------------|
+|VIRTUOSO |RGB WIRELESS SE|Headset          | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
+|VOID     |Wired RGB      |Headset          | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)   | 1b2a        |
+|VOID     |PRO RGB        |Headset          | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735) | 0a14        |
+|VOID     |ELITE          |Headset          | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900) | 0a50        |
+|         |Slipstream     |Wireless Receiver| [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
 # Other Devices
 | FAMILY  | MODEL         | Purpose         | STATUS                                                            | Device ID   |
 |---------|---------------|-----------------|-------------------------------------------------------------------|-------------|
@@ -105,15 +123,9 @@ Please note that version listed below is the absolute minimum required. It is no
 |LT100    |               |Ambient Lighting | [Requested #664](https://github.com/ckb-next/ckb-next/issues/664) | 0c23        |
 |MM700    |POLARIS        |Mousepad         | [Requested #842](https://github.com/ckb-next/ckb-next/issues/842) | 1b9b        |
 |MM800    |POLARIS        |Mousepad         | *Experimental                                                     | 1b3b        |
-|H150i    |Elite Capellix |AIO Cooler       | See Commander Core                                                |             |
-|VIRTUOSO |RGB WIRELESS SE|Headset          | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
-|VOID     |Wired RGB      |Headset          | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)   | 1b2a        |
-|VOID     |PRO RGB        |Headset          | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735) | 0a14        |
-|VOID     |ELITE          |Headset          | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900) | 0a50        |
-|         |Slipstream     |Wireless Receiver| [Requested #785](https://github.com/ckb-next/ckb-next/issues/785) | 0a3e        |
-|         |Commander Core |Controller Hub   | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c        |
-|         |Commander PRO  |Controller Hub   | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10        |
 |         |NEXUS          |Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1B8E        |
-|         |               |RGB RAM (All)    | [Requested #316](https://github.com/ckb-next/ckb-next/issues/316) |             |
+|         |               |RAM (Generic)    | [Requested #316](https://github.com/ckb-next/ckb-next/issues/316) |             |
+|         |Vengeance      |RAM              | [Requested #589](https://github.com/ckb-next/ckb-next/issues/589) |             |
+
 
 \* = hardware playback not supported. Settings will be saved to software only.

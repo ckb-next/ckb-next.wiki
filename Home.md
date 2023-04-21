@@ -1,23 +1,31 @@
 Welcome to the ckb-next wiki!
 
-# Pages for users:
-  * [Supported Hardware](Supported-Hardware)
+# User Documentation
+## Supported Hardware
+  * [Keyboards](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#keyboards)
+  * [Mice](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#mice)
+  * [AIOs Fans RGB Controllers](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#aios-fans-rgb-controllers)
+  * [Headsets](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#headsets)
+  * [Other Devices](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#other-devices)
+
+## Guides
   * [Linux Installation](Linux-Installation)
+  * [Enable Experimental Devices](https://github.com/ckb-next/ckb-next/wiki/Linux-Installation#enabling-support-for-experimental-devices)
   * [Troubleshooting](Troubleshooting)
   * [Known Issues](Known-Issues)
   * [ckb-next-daemon Manual](CKB-Daemon-Manual)
   * [Animations Manual](Animations)
   * [Community Pipe Animation Scripts](Community-Pipe-Scripts)
 
-# Pages for developers:
+# Developer Documentation
   * [Contributing](Contributing)
   * [Maintainer's README](Maintainers-README)
 
-# Depreciated:
+## Depreciated:
   * [macOS Installation](macOS-Installation)
   * [macOS Packaging](macOS-Packaging)
 
-# Other pages:
+## Other pages:
   * [CMake Options](CMake-Options)
   * [Corsair Protocol](Corsair-Protocol)
   * [Roadmap](Roadmap)
