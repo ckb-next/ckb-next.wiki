@@ -5,10 +5,34 @@ If you want to work on something big or what is not yet on the issue tracker, pl
 ## Contribute to this Wiki
 To make changes, you'll need to make your changes and put them in a patch. Once you have the patch, you'll submit it in an issue as well as a changelog.
 
-- Make your edits
-- Create the patch file with:
+1. Make your edits
+2. Stage your changes
 
 ```
-git diff < wiki_edits.patch
+$ git add filename.md
 ```
-- Submit the patch via an [enhancement issue](https://github.com/ckb-next/ckb-next/issues/new?assignees=&labels=enhancement&template=feature-request.yml) along with a changelog.
+3. make sure your changes have been changed
+```
+$ git status 
+```
+```
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   Home.md
+
+```
+4. commit your changes
+```
+git commit -m "This is my commit message"  
+```
+5. Create the patch from the last commit
+```
+git format-patch -1 HEAD
+```
+```
+0001-This-is-my-commit-message.patch
+```
+6. Submit the patch via an [enhancement issue](https://github.com/ckb-next/ckb-next/issues/new?assignees=&labels=enhancement&template=feature-request.yml) along with a changelog.
