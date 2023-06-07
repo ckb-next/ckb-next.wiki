@@ -157,6 +157,8 @@ ExecStart=
 ExecStart=/usr/bin/ckb-next-daemon --enable-experimental
 ```
 
+**NOTE:** Make sure it is pasted above `### Lines below this comment will be discarded` (_if it exists_).
+
 **WARNING:** if ckb-next was manually installed from source (e.g. `./quickinstall`, `make install`) then the path above should be `/usr/local/bin/ckb-next-daemon`.
 
 Finally, press <kbd>Ctrl</kbd> + <kbd>X</kbd>, then <kbd>Y</kbd> and lastly <kbd>Enter</kbd>.
