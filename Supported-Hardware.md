@@ -42,6 +42,8 @@ Please note that version listed below is the absolute minimum required. It is no
 |**K70**   | RGB                        | Supported                                                          | 1b13        | ≤3.0          |
 |          | TKL CHAMPION SERIES        | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)  | 1b73        |               |
 |          | RGB PRO                    | [Requested #865](https://github.com/ckb-next/ckb-next/issues/865)  | 1bb3        |               |
+|          | RGB PRO Optical-Mechanical | [Requested #990](https://github.com/ckb-next/ckb-next/issues/990)  | 1bc6        |               |
+|          | RGB PRO Optical-Mechanical |                                                                    | 1bd4        |               |
 |          | MK.2 Low Profile           | *Supported                                                         | 1b55        | 4.0           |
 |          | MK.2 Low Profile RAPIDFIRE | *Supported                                                         | 1b55        | 4.0           |
 |          | MK.2                       | *Supported                                                         | 1b49        | 3.1           |
@@ -50,7 +52,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |          | LUX RGB                    | Supported                                                          | 1b33        | ≤3.0          |
 |          | RGB RAPIDFIRE              | Supported                                                          | 1b38        | ≤3.0          |
 |          | RAPIDFIRE                  | Supported                                                          | 1b3a        | ≤3.0          |
-|          | Pro Mini Wireless          | [Requested #970](https://github.com/ckb-next/ckb-next/issues/970)  |             |               |
+|          | Pro Mini Wireless          | [Requested #970](https://github.com/ckb-next/ckb-next/issues/970)  | 1bb6        |               |
 |**K83**   | Wireless Entertainment     | [Requested #958](https://github.com/ckb-next/ckb-next/issues/958)  |             |               |
 |**K90**   | VENGEANCE                  | Supported                                                          | 1b02        | ≤3.0          |
 |**K95**   | PLATINUM                   | *Supported                                                         | 1b2d        | ≤3.0          |
@@ -106,15 +108,16 @@ Please note that version listed below is the absolute minimum required. It is no
 Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # AIOs Fans RGB Controllers
-| FAMILY       | MODEL         | Purpose         | STATUS                                                                               | Device ID   | SINCE VERSION |
-|--------------|---------------|-----------------|--------------------------------------------------------------------------------------|-------------|---------------|
-|H100i         |Elite Capellix |AIO Cooler       | [Requested #992](https://github.com/ckb-next/ckb-next/issues/992)                    |             |               |
-|H115i         |Platinum       |AIO Cooler       | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638) See Commander Core | 0c17        |               |
-|H150i         |Elite Capellix |AIO Cooler       | See Commander Core                                                                   |             |               |
-|              |Commander Core |Controller Hub   | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833)                    | 0c1c        |               |
-|              |Commander PRO  |Controller Hub   | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689)                    | 0c10        |               |
-|Lighting Node |Core           |RGB Controller   | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639)                    | 0c1a        |               |
-|              |Pro            |RGB Controller   |                                                                                      | 0c0b        |               |
+| FAMILY       | MODEL         | Purpose         | STATUS                                                                                   | Device ID   | SINCE VERSION |
+|--------------|---------------|-----------------|------------------------------------------------------------------------------------------|-------------|---------------|
+|H100i         |Capellix       |AIO Cooler       | [Requested #992](https://github.com/ckb-next/ckb-next/issues/992) See Commander Core     |             |               |
+|H115i         |Platinum       |AIO Cooler       | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638) See Lighting Node CORE | 0c17        |               |
+|H150i         |Capellix       |AIO Cooler       | See Commander Core                                                                       |             |               |
+|H170i         |Capellix       |AIO Cooler       | [Requested #995](https://github.com/ckb-next/ckb-next/issues/995) See Commander Core     |             |               |
+|              |Commander Core |Controller Hub   | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833)                        | 0c1c        |               |
+|              |Commander PRO  |Controller Hub   | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689)                        | 0c10        |               |
+|Lighting Node |Core           |RGB Controller   | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639)                        | 0c1a        |               |
+|              |Pro            |RGB Controller   |                                                                                          | 0c0b        |               |
 
 # Headsets
 | FAMILY  | MODEL         | Purpose         | STATUS                                                            | Device ID   | SINCE VERSION |
