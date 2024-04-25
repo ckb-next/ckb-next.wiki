@@ -44,7 +44,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |          | TKL CHAMPION SERIES        | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)  | 1b73        |               |
 |          | RGB PRO                    | [Requested #865](https://github.com/ckb-next/ckb-next/issues/865)  | 1bb3        |               |
 |          | RGB PRO Optical-Mechanical | [Requested #990](https://github.com/ckb-next/ckb-next/issues/990)  | 1bc6        |               |
-|          | RGB PRO Optical-Mechanical |                                                                    | 1bd4        |               |
+|          | RGB PRO Optical-Mechanical | [Requested #996](https://github.com/ckb-next/ckb-next/issues/996)  | 1bd4        |               |
 |          | MK.2 Low Profile           | *Supported                                                         | 1b55        | 4.0           |
 |          | MK.2 Low Profile RAPIDFIRE | *Supported                                                         | 1b55        | 4.0           |
 |          | MK.2                       | *Supported                                                         | 1b49        | 3.1           |
