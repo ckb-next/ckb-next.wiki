@@ -40,6 +40,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |**K68**   | RGB                        | Supported                                                          | 1b4f        | ≤3.0          |
 |          | RAPIDFIRE                  | Supported                                                          | 1b3f        | ≤3.0          |
 |**K70**   | CORE RGB                   | [Requested #1053](https://github.com/ckb-next/ckb-next/issues/1053)| 1bfd        |               |
+|          | Core RGB                   | [Requested #1010](https://github.com/ckb-next/ckb-next/issues/1010)| 1bff        |               |
 |          | RGB                        | Supported                                                          | 1b13        | ≤3.0          |
 |          | TKL CHAMPION SERIES        | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)  | 1b73        |               |
 |          | TKL CHAMPION SERIES Optical| [Requested #1003](https://github.com/ckb-next/ckb-next/issues/1003)| 1bb9        |               |
