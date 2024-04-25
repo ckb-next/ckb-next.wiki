@@ -39,9 +39,10 @@ Please note that version listed below is the absolute minimum required. It is no
 |**K66**   | RGB                        | Supported                                                          | 1b41        | 3.2           |
 |**K68**   | RGB                        | Supported                                                          | 1b4f        | ≤3.0          |
 |          | RAPIDFIRE                  | Supported                                                          | 1b3f        | ≤3.0          |
-| **K70**  | CORE RGB                   | [Requested #1053](https://github.com/ckb-next/ckb-next/issues/1053)| 1bfd        |               |
+|**K70**   | CORE RGB                   | [Requested #1053](https://github.com/ckb-next/ckb-next/issues/1053)| 1bfd        |               |
 |          | RGB                        | Supported                                                          | 1b13        | ≤3.0          |
 |          | TKL CHAMPION SERIES        | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)  | 1b73        |               |
+|          | TKL CHAMPION SERIES Optical| [Requested #1003](https://github.com/ckb-next/ckb-next/issues/1003)| 1bb9        |               |
 |          | RGB PRO                    | [Requested #865](https://github.com/ckb-next/ckb-next/issues/865)  | 1bb3        |               |
 |          | RGB PRO Optical-Mechanical | [Requested #990](https://github.com/ckb-next/ckb-next/issues/990)  | 1bc6        |               |
 |          | RGB PRO Optical-Mechanical | [Requested #996](https://github.com/ckb-next/ckb-next/issues/996)  | 1bd4        |               |
