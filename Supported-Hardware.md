@@ -131,15 +131,16 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # Headsets
 
-| FAMILY   | MODEL           | Purpose           | STATUS                                                              | Device ID | SINCE VERSION |
-| -------- | --------------- | ----------------- | ------------------------------------------------------------------- | --------- | ------------- |
-| VIRTUOSO | RGB WIRELESS SE | Headset           | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a3e      |               |
-| VIRTUOSO | RGB WIRELESS XT | Headset           | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a3e      |               |
-| VOID     | Wired RGB       | Headset           | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a      |               |
-| VOID     | PRO RGB         | Headset           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14      |               |
-| VOID     | ELITE           | Headset           | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50      |               |
-| HS80     | RGB WIRELESS    | Headset           | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b      |               |
-|          | Slipstream      | Wireless Receiver | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   |           |               |
+| FAMILY   | MODEL             | Purpose           | STATUS                                                              | Device ID | SINCE VERSION |
+| -------- | ----------------- | ----------------- | ------------------------------------------------------------------- | --------- | ------------- |
+| VIRTUOSO | RGB WIRELESS SE   | Headset           | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a3e      |               |
+| VIRTUOSO | RGB WIRELESS XT   | Headset           | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a3e      |               |
+| VOID     | Wired RGB         | Headset           | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a      |               |
+| VOID     | PRO RGB           | Headset           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14      |               |
+| VOID     | ELITE             | Headset           | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50      |               |
+| HS80     | RGB WIRELESS (DE) | Headset           | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b      |               |
+| HS80     | RGB WIRELESS (EU) | Headset           | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97      |               |
+|          | Slipstream        | Wireless Receiver | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   |           |               |
 
 # Other Devices
 
