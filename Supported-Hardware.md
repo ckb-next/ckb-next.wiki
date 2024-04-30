@@ -18,65 +18,65 @@ Please note that version listed below is the absolute minimum required. It is no
 
 # Keyboards
 
-| FAMILY     | MODEL                       | STATUS                                                                       | Device ID | SINCE VERSION |
-| ---------- | --------------------------- | ---------------------------------------------------------------------------- | --------- | ------------- |
-| **K40**    | Raptor (UK)                 | [Requested #1018](https://github.com/ckb-next/ckb-next/issues/1018)          | 1b0e      |               |
-| **K55**    | RGB                         | \*Supported                                                                  | 1b3d      | ≤3.0          |
-|            | RGB PRO                     | \*Supported                                                                  | 1ba4      | 0.5.1 (git)   |
-|            | RGB PRO LITE                |                                                                              |           |               |
-|            | RGB PRO XT                  | \*Supported                                                                  | 1ba1      | 0.5.1 (git)   |
-| **K57**    | Wireless                    | Supported[^1][^2][^3][#505](https://github.com/ckb-next/ckb-next/issues/505) | 1b62      |               |
-| **K60**    | RGB PRO Low Profile         | \*Supported                                                                  | 1bad      | 5.0           |
-|            | RGB PRO SE                  | \*Supported                                                                  | 1b8d      | 5.0           |
-|            | RGB PRO                     | \*Supported                                                                  | 1ba0      | 5.0           |
-|            | PRO (Monochrome)            | \*Supported                                                                  | 1b83      | 0.5.1 (git)   |
-|            | VENGEANCE                   |                                                                              |           |               |
-| **K63**    | Compact                     | Supported                                                                    | 1b40      | ≤3.0          |
-|            | Wireless                    | \*Experimental                                                               |           | 5.0           |
-|            | Wireless Special Edition    | \*Experimental                                                               |           | 5.0           |
-| **K65**    | Mini                        | [Requested #721](https://github.com/ckb-next/ckb-next/issues/721)            | 1baf      |               |
-|            | LUX                         | Supported                                                                    | 1b37      | ≤3.0          |
-|            | RapidFire                   | Supported                                                                    | 1b39      | ≤3.0          |
-|            | Compact                     |                                                                              |           |               |
-|            | VENGEANCE                   |                                                                              |           |               |
-| **K66**    | RGB                         | Supported                                                                    | 1b41      | 3.2           |
-| **K68**    | RGB                         | Supported                                                                    | 1b4f      | ≤3.0          |
-|            | RAPIDFIRE                   | Supported                                                                    | 1b3f      | ≤3.0          |
-| **K70**    | CORE RGB (DE) (UK)          | [Requested #1019](https://github.com/ckb-next/ckb-next/issues/1019)          | 1bfd      |               |
-|            | Core RGB                    | [Requested #1010](https://github.com/ckb-next/ckb-next/issues/1010)          | 1bff      |               |
-|            | RGB                         | Supported                                                                    | 1b13      | ≤3.0          |
-|            | TKL CHAMPION SERIES         | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)            | 1b73      |               |
-|            | TKL CHAMPION SERIES Optical | [Requested #1003](https://github.com/ckb-next/ckb-next/issues/1003)          | 1bb9      |               |
-|            | RGB PRO                     | [Requested #865](https://github.com/ckb-next/ckb-next/issues/865)            | 1bb3      |               |
-|            | RGB PRO Optical-Mechanical  | [Requested #990](https://github.com/ckb-next/ckb-next/issues/990)            | 1bc6      |               |
-|            | RGB PRO Optical-Mechanical  | [Requested #996](https://github.com/ckb-next/ckb-next/issues/996)            | 1bd4      |               |
-|            | MK.2 Low Profile            | \*Supported                                                                  | 1b55      | 4.0           |
-|            | MK.2 Low Profile RAPIDFIRE  | \*Supported                                                                  | 1b55      | 4.0           |
-|            | MK.2                        | \*Supported                                                                  | 1b49      | 3.1           |
-|            | MK.2 SE                     | \*Supported                                                                  | 1b6b      | 3.1           |
-|            | LUX                         | Supported                                                                    | 1b36      | 3.1           |
-|            | LUX RGB                     | Supported                                                                    | 1b33      | ≤3.0          |
-|            | RGB RAPIDFIRE               | Supported                                                                    | 1b38      | ≤3.0          |
-|            | RAPIDFIRE                   | Supported                                                                    | 1b3a      | ≤3.0          |
-|            | Pro Mini Wireless           | [Requested #970](https://github.com/ckb-next/ckb-next/issues/970)            | 1bb6      |               |
-| **K83**    | Wireless Entertainment      | [Requested #958](https://github.com/ckb-next/ckb-next/issues/958)            |           |               |
-| **K90**    | VENGEANCE                   | Supported                                                                    | 1b02      | ≤3.0          |
-| **K95**    | PLATINUM                    | \*Supported                                                                  | 1b2d      | ≤3.0          |
-|            | PLATINUM SE                 | [Requested #1027](https://github.com/ckb-next/ckb-next/issues/1027)          | 1b82      |               |
-|            | PLATINUM XT                 | \*Supported                                                                  | 1b89      | 5.0           |
-|            | RGB                         | Supported                                                                    | 1b11      | ≤3.0          |
-| **K100**   | RGB Optical-Mechanical      | [Requested #651](https://github.com/ckb-next/ckb-next/issues/651)            | 1b7c      |               |
-|            | RGB Mechanical              |                                                                              | 1b7d      |               |
-|            | RGB AIR WIRELESS Ultra-Thin | [Requested #907](https://github.com/ckb-next/ckb-next/issues/907)            | 1bab      |               |
-| **STRAFE** | NonRGB1                     | Supported                                                                    | 1b15      | ≤3.0          |
-|            | NonRGB2                     | Supported                                                                    | 1b44      | ≤3.0          |
-|            | RGB                         | Supported                                                                    | 1b20      | ≤3.0          |
-|            | MK.2                        | Supported                                                                    |           | ≤3.0?         |
+| FAMILY     | MODEL                       | STATUS                                                                | Device ID | SINCE VERSION |
+| ---------- | --------------------------- | --------------------------------------------------------------------- | --------- | ------------- |
+| **K40**    | Raptor (UK)                 | [Requested #1018](https://github.com/ckb-next/ckb-next/issues/1018)   | 1b0e      |               |
+| **K55**    | RGB                         | \*Supported                                                           | 1b3d      | ≤3.0          |
+|            | RGB PRO                     | \*Supported                                                           | 1ba4      | 0.5.1 (git)   |
+|            | RGB PRO LITE                |                                                                       |           |               |
+|            | RGB PRO XT                  | \*Supported                                                           | 1ba1      | 0.5.1 (git)   |
+| **K57**    | Wireless                    | Supported[^1] [#505](https://github.com/ckb-next/ckb-next/issues/505) |           |               |
+| **K60**    | RGB PRO Low Profile         | \*Supported                                                           | 1bad      | 5.0           |
+|            | RGB PRO SE                  | \*Supported                                                           | 1b8d      | 5.0           |
+|            | RGB PRO                     | \*Supported                                                           | 1ba0      | 5.0           |
+|            | PRO (Monochrome)            | \*Supported                                                           | 1b83      | 0.5.1 (git)   |
+|            | VENGEANCE                   |                                                                       |           |               |
+| **K63**    | Compact                     | Supported                                                             | 1b40      | ≤3.0          |
+|            | Wireless                    | \*Experimental                                                        |           | 5.0           |
+|            | Wireless Special Edition    | \*Experimental                                                        |           | 5.0           |
+| **K65**    | Mini                        | [Requested #721](https://github.com/ckb-next/ckb-next/issues/721)     | 1baf      |               |
+|            | LUX                         | Supported                                                             | 1b37      | ≤3.0          |
+|            | RapidFire                   | Supported                                                             | 1b39      | ≤3.0          |
+|            | Compact                     |                                                                       |           |               |
+|            | VENGEANCE                   |                                                                       |           |               |
+| **K66**    | RGB                         | Supported                                                             | 1b41      | 3.2           |
+| **K68**    | RGB                         | Supported                                                             | 1b4f      | ≤3.0          |
+|            | RAPIDFIRE                   | Supported                                                             | 1b3f      | ≤3.0          |
+| **K70**    | CORE RGB (DE) (UK)          | [Requested #1019](https://github.com/ckb-next/ckb-next/issues/1019)   | 1bfd      |               |
+|            | Core RGB                    | [Requested #1010](https://github.com/ckb-next/ckb-next/issues/1010)   | 1bff      |               |
+|            | RGB                         | Supported                                                             | 1b13      | ≤3.0          |
+|            | TKL CHAMPION SERIES         | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)     | 1b73      |               |
+|            | TKL CHAMPION SERIES Optical | [Requested #1003](https://github.com/ckb-next/ckb-next/issues/1003)   | 1bb9      |               |
+|            | RGB PRO                     | [Requested #865](https://github.com/ckb-next/ckb-next/issues/865)     | 1bb3      |               |
+|            | RGB PRO Optical-Mechanical  | [Requested #990](https://github.com/ckb-next/ckb-next/issues/990)     | 1bc6      |               |
+|            | RGB PRO Optical-Mechanical  | [Requested #996](https://github.com/ckb-next/ckb-next/issues/996)     | 1bd4      |               |
+|            | MK.2 Low Profile            | \*Supported                                                           | 1b55      | 4.0           |
+|            | MK.2 Low Profile RAPIDFIRE  | \*Supported                                                           | 1b55      | 4.0           |
+|            | MK.2                        | \*Supported                                                           | 1b49      | 3.1           |
+|            | MK.2 SE                     | \*Supported                                                           | 1b6b      | 3.1           |
+|            | LUX                         | Supported                                                             | 1b36      | 3.1           |
+|            | LUX RGB                     | Supported                                                             | 1b33      | ≤3.0          |
+|            | RGB RAPIDFIRE               | Supported                                                             | 1b38      | ≤3.0          |
+|            | RAPIDFIRE                   | Supported                                                             | 1b3a      | ≤3.0          |
+|            | Pro Mini Wireless           | [Requested #970](https://github.com/ckb-next/ckb-next/issues/970)     | 1bb6      |               |
+| **K83**    | Wireless Entertainment      | [Requested #958](https://github.com/ckb-next/ckb-next/issues/958)     |           |               |
+| **K90**    | VENGEANCE                   | Supported                                                             | 1b02      | ≤3.0          |
+| **K95**    | PLATINUM                    | \*Supported                                                           | 1b2d      | ≤3.0          |
+|            | PLATINUM SE                 | [Requested #1027](https://github.com/ckb-next/ckb-next/issues/1027)   | 1b82      |               |
+|            | PLATINUM XT                 | \*Supported                                                           | 1b89      | 5.0           |
+|            | RGB                         | Supported                                                             | 1b11      | ≤3.0          |
+| **K100**   | RGB Optical-Mechanical      | [Requested #651](https://github.com/ckb-next/ckb-next/issues/651)     | 1b7c      |               |
+|            | RGB Mechanical              |                                                                       | 1b7d      |               |
+|            | RGB AIR WIRELESS Ultra-Thin | [Requested #907](https://github.com/ckb-next/ckb-next/issues/907)     | 1bab      |               |
+| **STRAFE** | NonRGB1                     | Supported                                                             | 1b15      | ≤3.0          |
+|            | NonRGB2                     | Supported                                                             | 1b44      | ≤3.0          |
+|            | RGB                         | Supported                                                             | 1b20      | ≤3.0          |
+|            | MK.2                        | Supported                                                             |           | ≤3.0?         |
 
 \* = hardware playback not supported. Settings will be saved to software only.
 [^1]: hardware playback not supported. Settings will be saved to software only.
-[^2]: Expiremental Support. See [Enabling support for experimental devices](https://github.com/ckb-next/ckb-next/wiki/Linux-Installation#enabling-support-for-experimental-devices).
-[^3]: Wired Support Only.
+[^2]: Expiremental Support. See [Enabling support for experimental devices](https://github.com/ckb-next/ckb-next/wiki/Linux-Installation#enabling-support-for-experimental-devices)
+[^3]: Wired Support
 
 # Mice
 
