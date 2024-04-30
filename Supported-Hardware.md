@@ -62,7 +62,7 @@ Please note that version listed below is the absolute minimum required. It is no
 | **K83**    | Wireless Entertainment      | [Requested #958](https://github.com/ckb-next/ckb-next/issues/958)   |           |               |
 | **K90**    | VENGEANCE                   | Supported                                                           | 1b02      | ≤3.0          |
 | **K95**    | PLATINUM                    | \*Supported                                                         | 1b2d      | ≤3.0          |
-|            | PLATINUM SE                 |                                                                     |           |               |
+|            | PLATINUM SE                 | [Requested #1027](https://github.com/ckb-next/ckb-next/issues/1027) | 1b82      |               |
 |            | PLATINUM XT                 | \*Supported                                                         | 1b89      | 5.0           |
 |            | RGB                         | Supported                                                           | 1b11      | ≤3.0          |
 | **K100**   | RGB Optical-Mechanical      | [Requested #651](https://github.com/ckb-next/ckb-next/issues/651)   | 1b7c      |               |
