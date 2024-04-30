@@ -123,6 +123,7 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 | H115i         | Platinum       | AIO Cooler     | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638) See Lighting Node CORE | 0c17      |               |
 | H150i         | Capellix       | AIO Cooler     | See Commander Core                                                                       |           |               |
 | H150i         | ELITE CAPELLIX | AIO Cooler     | [Requested #1002](https://github.com/ckb-next/ckb-next/issues/1002) See Commander Core   | 0c37      |               |
+| H150i         | RGB ELITE      | AIO Cooler     | See H150i ELITE Capellix                                                                 | 0c37      |               |
 | H170i         | Capellix       | AIO Cooler     | [Requested #995](https://github.com/ckb-next/ckb-next/issues/995) See Commander Core     |           |               |
 |               | Commander Core | Controller Hub | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833)                        | 0c1c      |               |
 |               | Commander PRO  | Controller Hub | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689)                        | 0c10      |               |
