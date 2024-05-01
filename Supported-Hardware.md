@@ -148,9 +148,10 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # Laptops
 
-| FAMILY  | MODEL | Purpose           | STATUS                                                              | Device ID | SINCE VERSION |
-| ------- | ----- | ----------------- | ------------------------------------------------------------------- | --------- | ------------- |
-| VOYAGER | a1600 | built-in keyboard | [Requested #1046](https://github.com/ckb-next/ckb-next/issues/1046) | 1bd0      |               |
+| MAKE    | FAMILY  | MODEL | Purpose           | STATUS                                                              | Device ID | Vendor ID |
+| ------- | ------- | ----- | ----------------- | ------------------------------------------------------------------- | --------- | --------- |
+| Corsair | VOYAGER | a1600 | built-in keyboard | [Requested #1046](https://github.com/ckb-next/ckb-next/issues/1046) | 1bd0      |           |
+| Lenovo  | Legion  | Y730  | built-in keyboard | [Requested #330](https://github.com/ckb-next/ckb-next/issues/330)   | c935      | 048d      |
 
 # Other Devices
 
