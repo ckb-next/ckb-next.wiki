@@ -22,6 +22,7 @@ Please note that version listed below is the absolute minimum required. It is no
 | ---------- | --------------------------- | ------------------------------------------------------------------- | --------- | ------------- |
 | **K40**    | Raptor (UK)                 | [Requested #1018](https://github.com/ckb-next/ckb-next/issues/1018) | 1b0e      |               |
 | **K55**    | RGB                         | \*Supported                                                         | 1b3d      | ≤3.0          |
+|            | RGB CORE                    | [Requested #1049](https://github.com/ckb-next/ckb-next/issues/1049) | 1bfe      |               |
 |            | RGB PRO                     | \*Supported                                                         | 1ba4      | 0.5.1 (git)   |
 |            | RGB PRO LITE                |                                                                     |           |               |
 |            | RGB PRO XT                  | \*Supported                                                         | 1ba1      | 0.5.1 (git)   |
