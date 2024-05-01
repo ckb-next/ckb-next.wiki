@@ -148,11 +148,12 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # Laptops
 
-| MAKE    | FAMILY  | MODEL | Purpose             | STATUS                                                              |
-| ------- | ------- | ----- | ------------------- | ------------------------------------------------------------------- |
-| Corsair | VOYAGER | a1600 | built-in keyboard   | [Requested #1046](https://github.com/ckb-next/ckb-next/issues/1046) |
-| Lenovo  | Legion  | Y730  | \*built-in keyboard | [Requested #330](https://github.com/ckb-next/ckb-next/issues/330)   |
-| Lenovo  | Legion  | Y740  | \*built-in keyboard | [Requested #540](https://github.com/ckb-next/ckb-next/issues/540)   |
+| MAKE    | FAMILY  | MODEL | Purpose          | STATUS                                                              |
+| ------- | ------- | ----- | ---------------- | ------------------------------------------------------------------- |
+| Corsair | VOYAGER | a1600 | keyboard         | [Requested #1046](https://github.com/ckb-next/ckb-next/issues/1046) |
+| Lenovo  | Legion  | Y730  | \*keyboard       | [Requested #330](https://github.com/ckb-next/ckb-next/issues/330)   |
+| Lenovo  | Legion  | Y740  | \*keyboard, fans | [Requested #540](https://github.com/ckb-next/ckb-next/issues/540)   |
+| Lenovo  | Legion  | 7i    | \*keyboard       | [Requested #635](https://github.com/ckb-next/ckb-next/issues/635)   |
 
 \* = Device claims to be a K95 Platinum XT
 
