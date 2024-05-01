@@ -145,6 +145,12 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 | HS80     | RGB WIRELESS (EU) | Headset           | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97      |               |
 |          | Slipstream        | Wireless Receiver | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   |           |               |
 
+# Laptops
+
+| FAMILY  | MODEL | Purpose           | STATUS                                                              | Device ID | SINCE VERSION |
+| ------- | ----- | ----------------- | ------------------------------------------------------------------- | --------- | ------------- |
+| VOYAGER | a1600 | built-in keyboard | [Requested #1046](https://github.com/ckb-next/ckb-next/issues/1046) | 1bd0      |               |
+
 # Other Devices
 
 | FAMILY | MODEL     | Purpose          | STATUS                                                            | Device ID | SINCE VERSION |
