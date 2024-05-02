@@ -120,7 +120,7 @@ Please note that version listed below is the absolute minimum required. It is no
 \* = hardware playback not supported. Settings will be saved to software only.
 Devices with two IDs indicate a wired and wireless ID, in that order.
 
-# AIOs
+# AIO Coolers
 
 | FAMILY    | MODEL                   | STATUS                                                            | Device ID | Controller         |
 | --------- | ----------------------- | ----------------------------------------------------------------- | --------- | ------------------ |
