@@ -1,39 +1,87 @@
-> __NOTE__: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`. If you don't know what this means, you can safely ignore this.
+> **NOTE**: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`. If you don't know what this means, you can safely ignore this.
 
-# Packages
+# Package Installation
+
 ## Recommended packages
-* Ubuntu (18.04, 20.04, 22.04, 23.04) or equivalent (Linux Mint 19+, Pop!_OS)
-     * [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
-     * [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
-* Arch Linux / Manjaro (AUR)
-     * [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest release
-     * [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
-* Fedora (28+)
-     * `ckb-next` - based on latest release
-* Void Linux (maintained by [@steinex](https://github.com/steinex)):
-     * [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
-* Solus
-     * `ckb` - based on the latest release
-* Gentoo
-     * [`ckb`](https://packages.gentoo.org/packages/app-misc/ckb) - based on the latest release
+
+### Ubuntu (18.04, 20.04, 22.04, 23.04) or equivalent (Linux Mint 19+, Pop!\_OS)
+
+- [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
+- [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
+
+### Arch Linux / Manjaro (AUR)
+
+- [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest release
+- [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
+
+### Fedora (28+)
+
+- `ckb-next` - based on latest release
+
+### Void Linux (maintained by [@steinex](https://github.com/steinex)):
+
+- [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
+
+### Solus
+
+- `ckb` - based on the latest release
+
+### Gentoo
+
+- [`ckb`](https://packages.gentoo.org/packages/app-misc/ckb) - based on the latest release
+
+### Alpine Linux
+
+- Add testing/ tree to the apk repository list (if not already)
+- Install the package
+
+```
+apk add ckb-next ckb-next-daemon
+```
+
+- start and enable the openrc service
+
+```
+rc-service ckb-next-daemon start && \
+rc-update add ckb-next-daemon
+```
 
 # Build from source
 
-Install the required packages:
+## Install the required packages:
 
-* Arch Linux: `sudo pacman -S base-devel cmake libsystemd qt5-base zlib libdbusmenu-qt5 quazip libpulse qt5-tools libxcb xcb-util-wm qt5-x11extras git`
+### Arch Linux:
 
-* Debian/Ubuntu (18.04+): `sudo apt install build-essential cmake libudev-dev qtbase5-dev zlib1g-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev git libdbusmenu-qt5-dev`
-<!-- * Ubuntu (16.04): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev-tools git libdbusmenu-qt5-dev` -->
-<!-- * Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev qttools5-dev-tools` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch) -->
-* Fedora: `sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel systemd-devel pulseaudio-libs-devel qt5-linguist qt5-qtx11extras-devel xcb-util-wm-devel xcb-util-devel libxcb-devel git dbusmenu-qt5-devel`
+```
+sudo pacman -S base-devel cmake libsystemd qt5-base zlib libdbusmenu-qt5 quazip libpulse qt5-tools libxcb xcb-util-wm qt5-x11extras git
+```
 
-   If the above returns `nothing provides pkgconfig`, make sure `exclude=xorg-x11*` is commented or removed in `/etc/dnf/dnf.conf`
-* OpenSUSE: `sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel systemd-devel libpulse-devel quazip-qt5-devel libudev-devel libqt5-linguist-devel git libdbusmenu-qt5-devel libxcb-devel xcb-util-wm-devel libqt5-qtx11extras-devel`
+### Debian/Ubuntu (18.04+):
 
+```
+sudo apt install build-essential cmake libudev-dev qtbase5-dev zlib1g-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev git libdbusmenu-qt5-dev
+```
 
-And then run the following to download, compile, and install ckb-next:
-```console
+  <!-- * Ubuntu (16.04): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev-tools git libdbusmenu-qt5-dev` -->
+  <!-- * Ubuntu (14.04): `sudo apt-get install build-essential cmake3 libudev-dev qt5-default zlib1g-dev libappindicator-dev libpulse-dev qttools5-dev-tools` (quazip5 is available through `WITH_SHIPPED_QUAZIP` CMake switch) -->
+
+### Fedora:
+
+```
+sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel systemd-devel pulseaudio-libs-devel qt5-linguist qt5-qtx11extras-devel xcb-util-wm-devel xcb-util-devel libxcb-devel git dbusmenu-qt5-devel
+```
+
+If the above returns `nothing provides pkgconfig`, make sure `exclude=xorg-x11*` is commented or removed in `/etc/dnf/dnf.conf`
+
+### OpenSUSE:
+
+```
+sudo zypper install gcc gcc-c++ make cmake linux-glibc-devel zlib-devel libqt5-qtbase-devel systemd-devel libpulse-devel quazip-qt5-devel libudev-devel libqt5-linguist-devel git libdbusmenu-qt5-devel libxcb-devel xcb-util-wm-devel libqt5-qtx11extras-devel
+```
+
+## Download, compile, and install ckb-next:
+
+```
 git clone https://github.com/ckb-next/ckb-next.git
 cd ckb-next
 ./quickinstall
@@ -44,6 +92,7 @@ cd ckb-next
 If using a package (PPA/AUR/…), uninstall ckb-next using the system package manager (apt/pacman/…).
 
 ## Uninstallation from source
+
 ### ckb-next v0.3.0 or newer
 
 If you built ckb-next from source using quickinstall, and haven't deleted the previous ckb-next folder, you can use
@@ -102,9 +151,11 @@ Finally, click on `Apply` again in the new window that popped up.
 ## yay
 
 You can run:
+
 ```
 yay --rebuildall -S ckb-next-git
 ```
+
 A clean build is usually not required.
 
 ## makepkg
@@ -122,10 +173,13 @@ If the original directory has been deleted, then you can clone and re-run makepk
 Before making any changes, it is important to test the level of support for the experimental devices. Although unlikely, your device can misbehave, or even become completely non functional while `ckb-next-daemon` is running due to incomplete experimental support.
 
 To test it temporarily, stop the `ckb-next-daemon` service by running in a terminal:
+
 ```console
 sudo systemctl stop ckb-next-daemon
 ```
+
 and then start `ckb-next-daemon` manually with experimental support enabled:
+
 ```console
 sudo ckb-next-daemon --enable-experimental
 ```
@@ -135,6 +189,7 @@ You can now test the functionality of the device.
 If the level of support provided is satisfactory for daily use, these changes can be applied permanently, as shown in the [next section](#enabling-experimental-support-on-boot).
 
 Otherwise, you can press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop `ckb-next-daemon` and then re-start it using systemd:
+
 ```console
 sudo systemctl start ckb-next-daemon
 ```
@@ -146,11 +201,13 @@ If your experimentally supported device is a keyboard and it stopped functioning
 ## Enabling experimental support on boot
 
 If everything went well and you wish to enable experimental support for every boot, in a terminal run:
+
 ```console
 sudo EDITOR=nano systemctl edit ckb-next-daemon
 ```
 
 In there, paste the following:
+
 ```
 [Service]
 ExecStart=
@@ -163,6 +220,7 @@ ExecStart=/usr/bin/ckb-next-daemon --enable-experimental
 
 Finally, press <kbd>Ctrl</kbd> + <kbd>X</kbd>, then <kbd>Y</kbd> and lastly <kbd>Enter</kbd>.
 You can then restart the service to apply the changes for the current boot:
+
 ```console
 sudo systemctl restart ckb-next-daemon
 ```
@@ -170,11 +228,13 @@ sudo systemctl restart ckb-next-daemon
 ## Disabling experimental support on boot
 
 If you wish to revert the changes done in the previous section, in a terminal run:
+
 ```console
 sudo systemctl revert ckb-next-daemon
 ```
 
 You can then restart the service to apply the changes for the current boot:
+
 ```console
 sudo systemctl restart ckb-next-daemon
 ```
