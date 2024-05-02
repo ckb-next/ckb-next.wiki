@@ -143,8 +143,9 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 | FAMILY       | MODEL             | Purpose           | STATUS                                                              | Device ID | SINCE VERSION |
 | ------------ | ----------------- | ----------------- | ------------------------------------------------------------------- | --------- | ------------- |
-| **VIRTUOSO** | RGB WIRELESS SE   | Headset           | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a3e      |               |
-|              | RGB WIRELESS XT   | Headset           | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a3e      |               |
+| **VIRTUOSO** | RGB WIRELESS      | Headset           | [Requested #1059](https://github.com/ckb-next/ckb-next/issues/1059) | 0a3d      |               |
+|              | RGB WIRELESS SE   | Headset           | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a46      |               |
+|              | RGB WIRELESS XT   | Headset           | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a64      |               |
 | **VOID**     | Wired RGB         | Headset           | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a      |               |
 |              | PRO RGB           | Headset           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14      |               |
 |              | ELITE             | Headset           | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50      |               |
