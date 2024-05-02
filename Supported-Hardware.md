@@ -118,20 +118,24 @@ Please note that version listed below is the absolute minimum required. It is no
 \* = hardware playback not supported. Settings will be saved to software only.
 Devices with two IDs indicate a wired and wireless ID, in that order.
 
-# AIOs Fans RGB Controllers
+# AIOs
 
-| FAMILY        | MODEL          | Purpose        | STATUS                                                                                   | Device ID | SINCE VERSION |
-| ------------- | -------------- | -------------- | ---------------------------------------------------------------------------------------- | --------- | ------------- |
-| H100i         | Capellix       | AIO Cooler     | [Requested #992](https://github.com/ckb-next/ckb-next/issues/992) See Commander Core     |           |               |
-| H115i         | Platinum       | AIO Cooler     | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638) See Lighting Node CORE | 0c17      |               |
-| H150i         | Capellix       | AIO Cooler     | See Commander Core                                                                       |           |               |
-| H150i         | ELITE CAPELLIX | AIO Cooler     | [Requested #1002](https://github.com/ckb-next/ckb-next/issues/1002) See Commander Core   | 0c37      |               |
-| H150i         | RGB ELITE      | AIO Cooler     | See H150i ELITE Capellix                                                                 | 0c37      |               |
-| H170i         | Capellix       | AIO Cooler     | [Requested #995](https://github.com/ckb-next/ckb-next/issues/995) See Commander Core     |           |               |
-|               | Commander Core | Controller Hub | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833)                        | 0c1c      |               |
-|               | Commander PRO  | Controller Hub | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689)                        | 0c10      |               |
-| Lighting Node | Core           | RGB Controller | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639)                        | 0c1a      |               |
-|               | Pro            | RGB Controller |                                                                                          | 0c0b      |               |
+| FAMILY    | MODEL                   | STATUS                                                            | Device ID | Controller         |
+| --------- | ----------------------- | ----------------------------------------------------------------- | --------- | ------------------ |
+| **H100i** | Capellix                | [Requested #992](https://github.com/ckb-next/ckb-next/issues/992) |           | Commander Core     |
+| **H115i** | Platinum                | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638) | 0c17      | Lighting Node CORE |
+| **H150i** | CAPELLIX                |                                                                   |           | Commander Core     |
+|           | ELITE CAPELLIX          | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) |           | Commander Core     |
+| **H170i** | Elite ELITE CAPELLIX XT | [Requested #995](https://github.com/ckb-next/ckb-next/issues/995) |           | Commander Core     |
+
+# Peripheral Controllers
+
+| FAMILY        | MODEL | Purpose        | STATUS                                                            | Device ID | SINCE VERSION |
+| ------------- | ----- | -------------- | ----------------------------------------------------------------- | --------- | ------------- |
+| Commander     | Core  | Controller Hub | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c      |               |
+|               | PRO   | Controller Hub | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10      |               |
+| Lighting Node | Core  | RGB Controller | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639) | 0c1a      |               |
+|               | Pro   | RGB Controller |                                                                   | 0c0b      |               |
 
 # Headsets
 
