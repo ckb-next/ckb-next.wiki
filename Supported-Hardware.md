@@ -169,7 +169,6 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 | MM700  | POLARIS   | Mousepad         | [Requested #842](https://github.com/ckb-next/ckb-next/issues/842) | 1b9b      |               |
 | MM800  | POLARIS   | Mousepad         | \*Experimental                                                    | 1b3b      |               |
 |        | NEXUS     | Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1B8E      |               |
-|        |           | RAM (Generic)    | [Requested #316](https://github.com/ckb-next/ckb-next/issues/316) |           |               |
 |        | Vengeance | RAM              | [Requested #589](https://github.com/ckb-next/ckb-next/issues/589) |           |               |
 
 \* = hardware playback not supported. Settings will be saved to software only.
