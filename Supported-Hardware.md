@@ -1,4 +1,6 @@
-## Device Request
+# Introduction
+
+## Device Requests
 
 If your device isn't on this list, it isn't currently supported by ckb-next. Pull requests welcome.
 
