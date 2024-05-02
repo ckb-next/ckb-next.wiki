@@ -61,7 +61,6 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | RGB RAPIDFIRE               | Supported                                                           | 1b38      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                           | 1b3a      | ≤3.0          |         |
 |            | Pro Mini Wireless           | [Requested #970](https://github.com/ckb-next/ckb-next/issues/970)   | 1bb6      |               |         |
-| **K83**    | Wireless Entertainment      | [Requested #958](https://github.com/ckb-next/ckb-next/issues/958)   |           |               |         |
 | **K90**    | VENGEANCE                   | Supported                                                           | 1b02      | ≤3.0          |         |
 | **K95**    | PLATINUM                    | \*Supported                                                         | 1b2d      | ≤3.0          |         |
 |            | PLATINUM SE                 | [Requested #1027](https://github.com/ckb-next/ckb-next/issues/1027) | 1b82      |               |         |
