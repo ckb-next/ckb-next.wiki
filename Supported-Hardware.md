@@ -79,42 +79,43 @@ Please note that version listed below is the absolute minimum required. It is no
 
 # Mice
 
-| Family     | MODEL                 | STATUS                                                                 | Device ID   | SINCE VERSION |
-| ---------- | --------------------- | ---------------------------------------------------------------------- | ----------- | ------------- |
-| M55        | PRO                   | \*Supported                                                            | 1b70        |               |
-| M65        | RGB                   | Supported                                                              | 1b12        |               |
-|            | PRO                   | Supported                                                              | 1b2e        |               |
-|            | ULTRA                 | [Requested #912](https://github.com/ckb-next/ckb-next/issues/912)      | 1b9e        |               |
-|            | ULTRA Wireless        | [Requested #950](https://github.com/ckb-next/ckb-next/issues/950)      | 1bb5        |               |
-|            | ELITE                 | \*Supported [#347](https://github.com/ckb-next/ckb-next/issues/347)    | 1b5a        | 3fce42e       |
-| M95        | VENGEANCE             | Supported                                                              | 1b06        |               |
-| Sabre      | RGB LASER             | Supported                                                              | 1b19        |               |
-|            | RGB OPTICAL           | Supported                                                              | 1b14        |               |
-|            | RGB OPTICAL           | Supported                                                              | 1b32        |               |
-|            | RGB                   | Supported                                                              | 1b2f        |               |
-|            | RGB PRO               | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709)      | 1b79        |               |
-| Scimitar   | RGB                   | Supported                                                              | 1b1e        |               |
-|            | ELITE                 | \*Supported                                                            | 1b8b        |               |
-|            | ELITE Wireless        | [Requested #993](https://github.com/ckb-next/ckb-next/issues/993)      | 1bdb & 1b?? |               |
-|            | PRO                   | \*Supported                                                            | 1b3e        |               |
-| HARPOON    | RGB                   | Supported                                                              | 1b3c        |               |
-|            | PRO                   | Supported                                                              | 1b75        |               |
-|            | Wireless              | \*Experimental                                                         | 1b5e & 1b65 |               |
-| GLAIVE     | RGB                   | \*Supported                                                            | 1b34        |               |
-|            | PRO                   | \*Supported                                                            | 1b74        |               |
-| KATAR      | RGB                   | Supported                                                              | 1b22        |               |
-|            | PRO XT Ultra-Light    | Supported                                                              | 1bac        |               |
-|            | PRO Ultra-Light       | Supported                                                              | 1b93        |               |
-|            | PRO Wireless          | [Requested #658](https://github.com/ckb-next/ckb-next/issues/658)      | 1b94        |               |
-| IRONCLAW   | RGB                   | \*Supported                                                            | 1b5d        |               |
-|            | Wireless              | \*Experimental                                                         | 1b4c & 1b66 |               |
-| NIGHTSWORD | RGB                   | Supported                                                              | 1b5c        |               |
-| DARK CORE  | RGB                   | \*Experimental [#101](https://github.com/ckb-next/ckb-next/issues/101) | 1b35        |               |
-|            | RGB - USB Receiver    | See above                                                              | 1b64        | ^             |
-|            | SE                    | \*Experimental                                                         | 1b4b & 1b51 |               |
-|            | PRO SE                | \*Experimental #575                                                    | 1b7e        | 9b59ae5       |
-|            | PRO SE - USB Receiver | See above                                                              | 1b7f        | ^             |
-|            | RGB PRO (EU)          | [Requested #1035](https://github.com/ckb-next/ckb-next/issues/1035)    | 1b80        |               |
+| Family     | MODEL                       | STATUS                                                                 | Device ID   | SINCE VERSION |
+| ---------- | --------------------------- | ---------------------------------------------------------------------- | ----------- | ------------- |
+| M55        | PRO                         | \*Supported                                                            | 1b70        |               |
+| M65        | RGB                         | Supported                                                              | 1b12        |               |
+|            | PRO                         | Supported                                                              | 1b2e        |               |
+|            | ULTRA                       | [Requested #912](https://github.com/ckb-next/ckb-next/issues/912)      | 1b9e        |               |
+|            | ULTRA Wireless              | [Requested #950](https://github.com/ckb-next/ckb-next/issues/950)      | 1bb5        |               |
+|            | ELITE                       | \*Supported [#347](https://github.com/ckb-next/ckb-next/issues/347)    | 1b5a        | 3fce42e       |
+| M95        | VENGEANCE                   | Supported                                                              | 1b06        |               |
+| Sabre      | RGB LASER                   | Supported                                                              | 1b19        |               |
+|            | RGB OPTICAL                 | Supported                                                              | 1b14        |               |
+|            | RGB OPTICAL                 | Supported                                                              | 1b32        |               |
+|            | RGB                         | Supported                                                              | 1b2f        |               |
+|            | RGB PRO                     | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709)      | 1b79        |               |
+| Scimitar   | RGB                         | Supported                                                              | 1b1e        |               |
+|            | ELITE                       | \*Supported                                                            | 1b8b        |               |
+|            | ELITE Wireless              | [Requested #993](https://github.com/ckb-next/ckb-next/issues/993)      | 1bdb & 1b?? |               |
+|            | PRO                         | \*Supported                                                            | 1b3e        |               |
+| HARPOON    | RGB                         | Supported                                                              | 1b3c        |               |
+|            | PRO                         | Supported                                                              | 1b75        |               |
+|            | Wireless                    | \*Experimental                                                         | 1b5e & 1b65 |               |
+| GLAIVE     | RGB                         | \*Supported                                                            | 1b34        |               |
+|            | PRO                         | \*Supported                                                            | 1b74        |               |
+| KATAR      | RGB                         | Supported                                                              | 1b22        |               |
+|            | PRO XT Ultra-Light          | Supported                                                              | 1bac        |               |
+|            | PRO Ultra-Light             | Supported                                                              | 1b93        |               |
+|            | PRO Wireless                | [Requested #658](https://github.com/ckb-next/ckb-next/issues/658)      | 1b94        |               |
+| IRONCLAW   | RGB                         | \*Supported                                                            | 1b5d        |               |
+|            | RGB Wireless                | \*Experimental [#558](https://github.com/ckb-next/ckb-next/issues/558) | 1b4c        | adc2406       |
+|            | RGB Wireless - USB Receiver | ^                                                                      | 1b66        | ^             |
+| NIGHTSWORD | RGB                         | Supported                                                              | 1b5c        |               |
+| DARK CORE  | RGB                         | \*Experimental [#101](https://github.com/ckb-next/ckb-next/issues/101) | 1b35        |               |
+|            | RGB - USB Receiver          | See above                                                              | 1b64        | ^             |
+|            | SE                          | \*Experimental                                                         | 1b4b & 1b51 |               |
+|            | PRO SE                      | \*Experimental #575                                                    | 1b7e        | 9b59ae5       |
+|            | PRO SE - USB Receiver       | See above                                                              | 1b7f        | ^             |
+|            | RGB PRO (EU)                | [Requested #1035](https://github.com/ckb-next/ckb-next/issues/1035)    | 1b80        |               |
 
 \* = hardware playback not supported. Settings will be saved to software only.
 Devices with two IDs indicate a wired and wireless ID, in that order.
@@ -131,12 +132,12 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # Peripheral Controllers
 
-| FAMILY        | MODEL | Purpose        | STATUS                                                            | Device ID | SINCE VERSION |
-| ------------- | ----- | -------------- | ----------------------------------------------------------------- | --------- | ------------- |
-| Commander     | Core  | Controller Hub | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c      |               |
-|               | PRO   | Controller Hub | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10      |               |
-| Lighting Node | Core  | RGB Controller | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639) | 0c1a      |               |
-|               | Pro   | RGB Controller |                                                                   | 0c0b      |               |
+| FAMILY            | MODEL | Purpose        | STATUS                                                            | Device ID | SINCE VERSION |
+| ----------------- | ----- | -------------- | ----------------------------------------------------------------- | --------- | ------------- |
+| **Commander**     | Core  | Controller Hub | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c      |               |
+|                   | PRO   | Controller Hub | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10      |               |
+| **Lighting Node** | Core  | RGB Controller | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639) | 0c1a      |               |
+|                   | Pro   | RGB Controller |                                                                   | 0c0b      |               |
 
 # Headsets
 
@@ -169,6 +170,7 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 | ------ | --------- | ---------------- | ----------------------------------------------------------------- | --------- | ------------- |
 | ST100  | Premium   | Headphone Stand  | Supported                                                         | 0a34      |               |
 | LT100  |           | Ambient Lighting | [Requested #664](https://github.com/ckb-next/ckb-next/issues/664) | 0c23      |               |
+| LS100  |           | Ambient Lighting | [Requested #647](https://github.com/ckb-next/ckb-next/issues/647) | 0c1e      |               |
 | MM700  | POLARIS   | Mousepad         | [Requested #842](https://github.com/ckb-next/ckb-next/issues/842) | 1b9b      |               |
 | MM800  | POLARIS   | Mousepad         | \*Experimental                                                    | 1b3b      |               |
 |        | NEXUS     | Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1b8E      |               |
