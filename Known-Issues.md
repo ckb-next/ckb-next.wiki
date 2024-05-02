@@ -3,3 +3,4 @@
 - When starting the driver manually, the Terminal window sometimes gets spammed with enter keys. You can stop it by unplugging and replugging the keyboard or by moving the poll rate switch.
 - When stopping the driver manually, the keyboard sometimes stops working completely. You can reconnect it by moving the poll rate switch.
 - On newer versions of macOS (i.e. 10.12 and up) CMD/Shift+select does not work, yet. Stopping the daemon and GUI for `ckb` will fix this issue temporarily.
+- In Fedora, the Katar Pro XT (wired) may become non-responsive on some systems after installing ckb-next and require a reboot to function again. After rebooting, ckb-next will not detect the mouse again. This is a firmware related issue and a firmware downgrade seems to be a workaround. See issue [#959](https://github.com/ckb-next/ckb-next/issues/959) for details.
