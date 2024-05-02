@@ -1,6 +1,7 @@
 # USB Capture Setup
 
-The official guide can be found here: [Wireshark USB Capture Setup](https://wiki.wireshark.org/CaptureSetup/USB#Linux)
+The official guide can be found here: [Wireshark USB Capture Setup](https://wiki.wireshark.org/CaptureSetup/USB#Linux) \
+some of their instructions have been copied here.
 
 This page requires revision and verification. If you are interested in contributing, please [submit a patch.](https://github.com/ckb-next/ckb-next/wiki/Contributing#contribute-to-this-wiki)
 
@@ -9,7 +10,7 @@ Context on using usbmon and Wireshark to capture USB traffic on Linux can be fou
 [#543 K95 RGB Platinum XT / New Protocol](https://github.com/ckb-next/ckb-next/issues/543#issuecomment-831499597) \
 [#81 Void headset support](https://github.com/ckb-next/ckb-next/issues/81#issuecomment-526918909)
 
-The most exhaustive example can be found in [Nightsword RGB support #656](https://github.com/ckb-next/ckb-next/pull/656#issuecomment-729265011). It has been reformmated and included below.
+The most exhaustive example can be found in [Nightsword RGB support #656](https://github.com/ckb-next/ckb-next/pull/656#issuecomment-729265011). It has been improved upon and explained here.
 
 # USB Capture Setup Example
 
@@ -17,20 +18,36 @@ To collect a raw text trace, execute following steps.
 
 ## 1. Prepare
 
-Mount debugfs (it has to be enabled in your kernel configuration), and load the `usbmon` module (if built as module). The second step is skipped if `usbmon` is built into the kernel.
+- Install `wireshark` through your package manager.
+- Add youself to the `wireshark` group.
+
+```
+sudo usermod -aG wireshark $USER
+```
+
+- Load the `usbmon` module if it is not already loaded.
+
+```
+sudo modprobe usbmon
+```
+
+- give regular users privileges
+  > On some Linux distributions (Arch Linux, Debian, Ubuntu, possibly others), the command below may not be necessary if you already belong to the wireshark group.
+
+```
+sudo setfacl -m u:$USER:r /dev/usbmon*
+```
+
+- Linux kernels prior to 2.6.23 need to run:
 
 ```
 mount -t debugfs none_debugs /sys/kernel/debug
 ```
 
-```
-modprobe usbmon
-```
-
 Verify that bus sockets are present.
 
 ```
-ls /sys/kernel/debug/usb/usbmon
+sudo ls /sys/kernel/debug/usb/usbmon
 ```
 
 Example output:
