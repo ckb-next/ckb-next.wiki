@@ -30,15 +30,15 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | RGB PRO XT                  | \*Supported                                                         | 1ba1      | 0.5.1 (git)   |         |
 | **K57**    | Wireless                    | \*Experimental (Wired Only)                                         | 1b62      |               |         |
 |            | Wireless (EU)               | [Requested #1034](https://github.com/ckb-next/ckb-next/issues/1034) | 1b6e      |               |         |
-| **K60**    | RGB PRO Low Profile         | \*Supported                                                         | 1bad      | 5.0           |         |
-|            | RGB PRO SE                  | \*Supported                                                         | 1b8d      | 5.0           |         |
-|            | RGB PRO                     | \*Supported                                                         | 1ba0      | 5.0           |         |
+| **K60**    | RGB PRO Low Profile         | \*Supported                                                         | 1bad      | 5.0           | 48173f1 |
+|            | RGB PRO SE                  | \*Supported                                                         | 1b8d      | 5.0           | a5c5c4f |
+|            | RGB PRO                     | \*Supported                                                         | 1ba0      | 5.0           | af7ecdf |
 |            | PRO (Monochrome)            | \*Supported                                                         | 1b83      | 0.5.1 (git)   |         |
 |            | PRO TKL RGB                 | [Requested #947](https://github.com/ckb-next/ckb-next/issues/947)   | 1bc7      |               |         |
 | **K63**    | Compact                     | Supported                                                           | 1b40      | < 0.2.7       | adf8dea |
 |            | Wireless                    | \*Experimental #74                                                  | 1b45      | 6.0           | 3278cc9 |
 |            | Wireless - USB Receiver     | See above                                                           | 1b50      | ^             | ^       |
-| **K65**    | Mini                        | [Requested #721](https://github.com/ckb-next/ckb-next/issues/721)   | 1baf      |               |         |
+| **K65**    | RGB MINI 60%                | [Requested #721](https://github.com/ckb-next/ckb-next/issues/721)   | 1baf      |               |         |
 |            | LUX                         | Supported                                                           | 1b37      | ≤3.0          |         |
 |            | RapidFire                   | Supported                                                           | 1b39      | ≤3.0          |         |
 |            | Compact                     |                                                                     |           |               |         |
@@ -92,8 +92,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | RGB OPTICAL           | Supported                                                              | 1b14        |               |
 |            | RGB OPTICAL           | Supported                                                              | 1b32        |               |
 |            | RGB                   | Supported                                                              | 1b2f        |               |
-|            | PRO CHAMP Ultra-Light | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709)      |             |               |
-|            | PRO CHAMP             | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709)      |             |               |
+|            | RGB PRO               | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709)      | 1b79        |               |
 | Scimitar   | RGB                   | Supported                                                              | 1b1e        |               |
 |            | ELITE                 | \*Supported                                                            | 1b8b        |               |
 |            | ELITE Wireless        | [Requested #993](https://github.com/ckb-next/ckb-next/issues/993)      | 1bdb & 1b?? |               |
@@ -141,16 +140,16 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # Headsets
 
-| FAMILY   | MODEL             | Purpose           | STATUS                                                              | Device ID | SINCE VERSION |
-| -------- | ----------------- | ----------------- | ------------------------------------------------------------------- | --------- | ------------- |
-| VIRTUOSO | RGB WIRELESS SE   | Headset           | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a3e      |               |
-| VIRTUOSO | RGB WIRELESS XT   | Headset           | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a3e      |               |
-| VOID     | Wired RGB         | Headset           | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a      |               |
-| VOID     | PRO RGB           | Headset           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14      |               |
-| VOID     | ELITE             | Headset           | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50      |               |
-| HS80     | RGB WIRELESS (DE) | Headset           | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b      |               |
-| HS80     | RGB WIRELESS (EU) | Headset           | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97      |               |
-|          | Slipstream        | Wireless Receiver | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   |           |               |
+| FAMILY       | MODEL             | Purpose           | STATUS                                                              | Device ID | SINCE VERSION |
+| ------------ | ----------------- | ----------------- | ------------------------------------------------------------------- | --------- | ------------- |
+| **VIRTUOSO** | RGB WIRELESS SE   | Headset           | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a3e      |               |
+|              | RGB WIRELESS XT   | Headset           | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a3e      |               |
+| **VOID**     | Wired RGB         | Headset           | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a      |               |
+|              | PRO RGB           | Headset           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14      |               |
+|              | ELITE             | Headset           | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50      |               |
+| **HS80**     | RGB WIRELESS (DE) | Headset           | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b      |               |
+|              | RGB WIRELESS (EU) | Headset           | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97      |               |
+|              | Slipstream        | Wireless Receiver | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   |           |               |
 
 # Laptops
 
