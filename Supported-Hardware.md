@@ -32,7 +32,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | RGB PRO SE                  | \*Supported                                                         | 1b8d      | 5.0           |         |
 |            | RGB PRO                     | \*Supported                                                         | 1ba0      | 5.0           |         |
 |            | PRO (Monochrome)            | \*Supported                                                         | 1b83      | 0.5.1 (git)   |         |
-|            | VENGEANCE                   |                                                                     |           |               |         |
+|            | PRO TKL RGB                 | [Requested #947](https://github.com/ckb-next/ckb-next/issues/947)   | 1bc7      |               |         |
 | **K63**    | Compact                     | Supported                                                           | 1b40      | < 0.2.7       | adf8dea |
 |            | Wireless                    | \*Experimental #74                                                  | 1b45      | 6.0           | 3278cc9 |
 |            | Wireless - USB Receiver     | See above                                                           | 1b50      | ^             | ^       |
@@ -40,7 +40,6 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | LUX                         | Supported                                                           | 1b37      | ≤3.0          |         |
 |            | RapidFire                   | Supported                                                           | 1b39      | ≤3.0          |         |
 |            | Compact                     |                                                                     |           |               |         |
-|            | VENGEANCE                   |                                                                     |           |               |         |
 | **K66**    | RGB                         | Supported                                                           | 1b41      | 3.2           |         |
 | **K68**    | RGB                         | Supported                                                           | 1b4f      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                           | 1b3f      | ≤3.0          |         |
