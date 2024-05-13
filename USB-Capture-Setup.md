@@ -41,7 +41,7 @@ sudo setfacl -m u:$USER:r /dev/usbmon*
 - Linux kernels prior to 2.6.23 need to run:
 
 ```
-mount -t debugfs none_debugs /sys/kernel/debug
+sudo mount -t debugfs none_debugs /sys/kernel/debug
 ```
 
 Verify that bus sockets are present.
