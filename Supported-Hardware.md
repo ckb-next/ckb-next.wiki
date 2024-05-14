@@ -41,7 +41,7 @@ Please note that version listed below is the absolute minimum required. It is no
 | **K65**    | RGB MINI 60%                | [Requested #721](https://github.com/ckb-next/ckb-next/issues/721)   | 1baf      |               |         |
 |            | LUX                         | Supported                                                           | 1b37      | ≤3.0          |         |
 |            | RapidFire                   | Supported                                                           | 1b39      | ≤3.0          |         |
-|            | Compact                     |                                                                     |           |               |         |
+|            | PLUS WIRELESS               | [Requested #1060](https://github.com/ckb-next/ckb-next/issues/1060) | 2b10      |               |         |
 | **K66**    | RGB                         | Supported                                                           | 1b41      | 3.2           |         |
 | **K68**    | RGB                         | Supported                                                           | 1b4f      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                           | 1b3f      | ≤3.0          |         |
@@ -61,7 +61,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | LUX RGB                     | Supported                                                           | 1b33      | ≤3.0          |         |
 |            | RGB RAPIDFIRE               | Supported                                                           | 1b38      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                           | 1b3a      | ≤3.0          |         |
-|            | Pro Mini Wireless           |    | 1bb6      |               |         |
+|            | Pro Mini Wireless           |                                                                     | 1bb6      |               |         |
 | **K90**    | VENGEANCE                   | Supported                                                           | 1b02      | ≤3.0          |         |
 | **K95**    | PLATINUM                    | \*Supported                                                         | 1b2d      | ≤3.0          |         |
 |            | PLATINUM SE                 | [Requested #1027](https://github.com/ckb-next/ckb-next/issues/1027) | 1b82      |               |         |
