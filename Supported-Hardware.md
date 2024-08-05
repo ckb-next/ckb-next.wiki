@@ -62,7 +62,6 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | LUX RGB                     | Supported                                                           | 1b33      | ≤3.0          |         |
 |            | RGB RAPIDFIRE               | Supported                                                           | 1b38      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                           | 1b3a      | ≤3.0          |         |
-|            | Pro Mini Wireless           |                                                                     | 1bb6      |               |         |
 | **K90**    | VENGEANCE                   | Supported                                                           | 1b02      | ≤3.0          |         |
 | **K95**    | PLATINUM                    | \*Supported                                                         | 1b2d      | ≤3.0          |         |
 |            | PLATINUM SE                 | [Requested #1027](https://github.com/ckb-next/ckb-next/issues/1027) | 1b82      |               |         |
@@ -117,6 +116,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | PRO SE                      | \*Experimental #575                                                    | 1b7e        | 9b59ae5       |
 |            | PRO SE - USB Receiver       | See above                                                              | 1b7f        | ^             |
 |            | RGB PRO (EU)                | [Requested #1035](https://github.com/ckb-next/ckb-next/issues/1035)    | 1b80        |               |
+| DARKSTAR   | RGB WIRELESS                | [Requested #1078](https://github.com/ckb-next/ckb-next/issues/1078)    | 1bb2        |               |
 
 \* = hardware playback not supported. Settings will be saved to software only.
 Devices with two IDs indicate a wired and wireless ID, in that order.
