@@ -100,6 +100,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | ELITE                       | \*Supported                                                            | 1b8b        |               |
 |            | ELITE Wireless              | [Requested #993](https://github.com/ckb-next/ckb-next/issues/993)      | 1bdb & 1b?? |               |
 |            | PRO                         | \*Supported                                                            | 1b3e        |               |
+|            | RGB ELITE                   | [Requested #1094](https://github.com/ckb-next/ckb-next/issues/1094)    | 1be3        |               |
 | HARPOON    | RGB                         | Supported                                                              | 1b3c        |               |
 |            | PRO                         | Supported                                                              | 1b75        |               |
 |            | Wireless                    | \*Experimental                                                         | 1b5e & 1b65 |               |
