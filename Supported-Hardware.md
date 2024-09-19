@@ -125,22 +125,24 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # AIO Coolers
 
-| FAMILY    | MODEL                   | STATUS                                                            | Device ID | Controller         |
-| --------- | ----------------------- | ----------------------------------------------------------------- | --------- | ------------------ |
-| **H100i** | Capellix                | [Requested #992](https://github.com/ckb-next/ckb-next/issues/992) |           | Commander Core     |
-| **H115i** | Platinum                | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638) | 0c17      | Lighting Node CORE |
-| **H150i** | CAPELLIX                |                                                                   |           | Commander Core     |
-|           | ELITE CAPELLIX          | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) |           | Commander Core     |
-| **H170i** | Elite ELITE CAPELLIX XT | [Requested #995](https://github.com/ckb-next/ckb-next/issues/995) |           | Commander Core     |
+| FAMILY    | MODEL                   | STATUS                                                              | Device ID | Controller         |
+| --------- | ----------------------- | ------------------------------------------------------------------- | --------- | ------------------ |
+| **H100i** | Capellix                | [Requested #992](https://github.com/ckb-next/ckb-next/issues/992)   |           | Commander Core     |
+| **H115i** | Platinum                | [Requested #638](https://github.com/ckb-next/ckb-next/issues/638)   | 0c17      | Lighting Node CORE |
+| **H150i** | CAPELLIX                |                                                                     |           | Commander Core     |
+|           | ELITE CAPELLIX          | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833)   |           | Commander Core     |
+|           | RGB                     | [Requested #1087](https://github.com/ckb-next/ckb-next/issues/1087) |           | iCUE LINK          |
+| **H170i** | Elite ELITE CAPELLIX XT | [Requested #995](https://github.com/ckb-next/ckb-next/issues/995)   |           | Commander Core     |
 
 # Peripheral Controllers
 
-| FAMILY            | MODEL | Purpose        | STATUS                                                            | Device ID | SINCE VERSION |
-| ----------------- | ----- | -------------- | ----------------------------------------------------------------- | --------- | ------------- |
-| **Commander**     | Core  | Controller Hub | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833) | 0c1c      |               |
-|                   | PRO   | Controller Hub | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689) | 0c10      |               |
-| **Lighting Node** | Core  | RGB Controller | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639) | 0c1a      |               |
-|                   | Pro   | RGB Controller |                                                                   | 0c0b      |               |
+| FAMILY            | MODEL | Purpose        | STATUS                                                              | Device ID | SINCE VERSION |
+| ----------------- | ----- | -------------- | ------------------------------------------------------------------- | --------- | ------------- |
+| **Commander**     | Core  | Controller Hub | [Requested #833](https://github.com/ckb-next/ckb-next/issues/833)   | 0c1c      |               |
+|                   | PRO   | Controller Hub | [Requested #689](https://github.com/ckb-next/ckb-next/issues/689)   | 0c10      |               |
+| **Lighting Node** | Core  | RGB Controller | [Requested #639](https://github.com/ckb-next/ckb-next/issues/639)   | 0c1a      |               |
+|                   | Pro   | RGB Controller |                                                                     | 0c0b      |               |
+| **iCUE LINK**     |       | Controller Hub | [Requested #1096](https://github.com/ckb-next/ckb-next/issues/1096) | 0c3f      |               |
 
 # Headsets
 
