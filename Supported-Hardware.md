@@ -55,6 +55,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | RGB PRO Optical-Mechanical  | [Requested #1062](https://github.com/ckb-next/ckb-next/issues/1062)  | 1bc4      |               |         |
 |            | RGB PRO Optical-Mechanical  | [Requested #990](https://github.com/ckb-next/ckb-next/issues/990)    | 1bc6      |               |         |
 |            | RGB PRO Optical-Mechanical  | [Requested #996](https://github.com/ckb-next/ckb-next/issues/996)    | 1bd4      |               |         |
+|            | MAX RGB Magnetic-Mechanical | [Requested #1090](https://github.com/ckb-next/ckb-next/issues/1090)  | 1bc0      |               |         |
 |            | MK.2 Low Profile            | \*Supported                                                          | 1b55      | 4.0           |         |
 |            | MK.2 Low Profile RAPIDFIRE  | \*Supported                                                          | 1b55      | 4.0           |         |
 |            | MK.2                        | \*Supported                                                          | 1b49      | 3.1           |         |
