@@ -158,7 +158,7 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 |              | ELITE             | Headset           | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50        |               |
 | **HS80**     | RGB WIRELESS (DE) | Headset           | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b        |               |
 |              | RGB WIRELESS (EU) | Headset           | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97        |               |
-|              | RGB WIRELESS (EU) | Headset           | [Requested #1100](https://github.com/ckb-next/ckb-next/issues/1100) | 1b1c        |               |
+|              | RGB WIRELESS (EU) | Headset           | [Requested #1100](https://github.com/ckb-next/ckb-next/issues/1100) | 0a71        |               |
 |              | Slipstream        | Wireless Receiver | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   |             |               |
 
 # Laptops
