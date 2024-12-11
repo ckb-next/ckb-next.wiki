@@ -1,6 +1,4 @@
-Welcome to the ckb-next wiki!
-
-#### Supported Hardware
+# Supported Hardware
 
 - ⌨️ [Keyboards](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#keyboards)
 - 🖱️ [Mice](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#mice)
@@ -8,14 +6,14 @@ Welcome to the ckb-next wiki!
 - 🎧 [Headsets](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#headsets)
 - 🥄 [Other Devices](https://github.com/ckb-next/ckb-next/wiki/Supported-Hardware#other-devices)
 
-#### Guides
+# Guides
 
 - [Installation](Linux-Installation)
-- [Enable Experimental Devices](Supported-Hardware#experimental-devices)
+- [Enable Experimental Devices](https://github.com/ckb-next/ckb-next/wiki/Troubleshooting#enabling-support-for-experimental-devices)
+- [Generate a Report](https://github.com/ckb-next/ckb-next/wiki/Troubleshooting#generate-a-report)
 - [Troubleshooting](Troubleshooting)
--
 
-#### Advanced
+# Advanced
 
 - [USB Capture Setup](https://github.com/ckb-next/ckb-next/wiki/USB-Capture-Setup)
 - [Known Issues](Known-Issues)
@@ -23,7 +21,7 @@ Welcome to the ckb-next wiki!
 - [Animations Manual](Animations)
 - [Community Pipe Animation Scripts](Community-Pipe-Scripts)
 
-#### Developer Documentation
+# Developer Documentation
 
 - [Contributing](Contributing)
 - [Maintainer's README](Maintainers-README)
