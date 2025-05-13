@@ -180,7 +180,7 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 | ST100  | Premium   | Headphone Stand  | Supported                                                         | 0a34      |               |
 | LT100  |           | Ambient Lighting | [Requested #664](https://github.com/ckb-next/ckb-next/issues/664) | 0c23      |               |
 | LS100  |           | Ambient Lighting | [Requested #647](https://github.com/ckb-next/ckb-next/issues/647) | 0c1e      |               |
-| MM700  | POLARIS   | Mousepad         | [Requested #842](https://github.com/ckb-next/ckb-next/issues/842) | 1b9b      |               |
+| MM700  | POLARIS   | Mousepad         | Supported                                                         | 1b9b      | v0.6.2        |
 | MM800  | POLARIS   | Mousepad         | \*Experimental                                                    | 1b3b      |               |
 |        | NEXUS     | Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1b8E      |               |
 |        | Vengeance | RAM              | [Requested #589](https://github.com/ckb-next/ckb-next/issues/589) |           |               |
