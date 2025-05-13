@@ -95,6 +95,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | ULTRA Wireless              | [Requested #950](https://github.com/ckb-next/ckb-next/issues/950)      | 1bb5        |               |
 |            | ELITE                       | \*Supported [#347](https://github.com/ckb-next/ckb-next/issues/347)    | 1b5a        | 3fce42e       |
 | M75        | Air                         | [Requested #1112](https://github.com/ckb-next/ckb-next/issues/1112)    | 1bdc        |               |
+|            | WIRELESS                    | [Requested #1125](https://github.com/ckb-next/ckb-next/issues/1125)    | 1bf1        |               |
 | M95        | VENGEANCE                   | Supported                                                              | 1b06        |               |
 | Sabre      | RGB LASER                   | Supported                                                              | 1b19        |               |
 |            | RGB OPTICAL                 | Supported                                                              | 1b14        |               |
