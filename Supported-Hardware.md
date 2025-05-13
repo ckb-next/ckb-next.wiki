@@ -144,6 +144,14 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 |           | RGB                     | [Requested #1087](https://github.com/ckb-next/ckb-next/issues/1087) |           | iCUE LINK          |
 | **H170i** | Elite ELITE CAPELLIX XT | [Requested #995](https://github.com/ckb-next/ckb-next/issues/995)   |           | Commander Core     |
 
+# Ambient Lighting
+
+| FAMILY | STATUS                                                              | Device ID | Controller     |
+| ------ | ------------------------------------------------------------------- | --------- | -------------- |
+| LC100  | [Requested #1149](https://github.com/ckb-next/ckb-next/issues/1149) |           | Commander Core |
+| LT100  | [Requested #664](https://github.com/ckb-next/ckb-next/issues/664)   | 0c23      |                |
+| LS100  | [Requested #647](https://github.com/ckb-next/ckb-next/issues/647)   | 0c1e      |                |
+
 # Peripheral Controllers
 
 | FAMILY            | MODEL | Purpose        | STATUS                                                              | Device ID | SINCE VERSION |
@@ -183,7 +191,6 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 # Wireless Support
 
 Wireless is not currently supported for any device (mouse, keyboard, headphones, etc.) that has a USB receiver.
-
 See all issues with the [Slipstream Wireless label](https://github.com/ckb-next/ckb-next/labels/Slipstream%20Wireless)
 
 | Device ID | Asociated Issue                                           |
@@ -192,15 +199,12 @@ See all issues with the [Slipstream Wireless label](https://github.com/ckb-next/
 
 # Other Devices
 
-| FAMILY | MODEL     | Purpose          | STATUS                                                              | Device ID | SINCE VERSION |
-| ------ | --------- | ---------------- | ------------------------------------------------------------------- | --------- | ------------- |
-| ST100  | Premium   | Headphone Stand  | Supported                                                           | 0a34      |               |
-| LC100  |           | Ambient Lighting | [Requested #1149](https://github.com/ckb-next/ckb-next/issues/1149) | 0c1e      |               |
-| LT100  |           | Ambient Lighting | [Requested #664](https://github.com/ckb-next/ckb-next/issues/664)   | 0c23      |               |
-| LS100  |           | Ambient Lighting | [Requested #647](https://github.com/ckb-next/ckb-next/issues/647)   | 0c1e      |               |
-| MM700  | POLARIS   | Mousepad         | Supported                                                           | 1b9b      | v0.6.2        |
-| MM800  | POLARIS   | Mousepad         | \*Experimental                                                      | 1b3b      |               |
-|        | NEXUS     | Touch Screen     | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906)   | 1b8E      |               |
-|        | Vengeance | RAM              | [Requested #589](https://github.com/ckb-next/ckb-next/issues/589)   |           |               |
+| FAMILY | MODEL     | Purpose         | STATUS                                                            | Device ID | SINCE VERSION |
+| ------ | --------- | --------------- | ----------------------------------------------------------------- | --------- | ------------- |
+| ST100  | Premium   | Headphone Stand | Supported                                                         | 0a34      |               |
+| MM700  | POLARIS   | Mousepad        | Supported                                                         | 1b9b      | v0.6.2        |
+| MM800  | POLARIS   | Mousepad        | \*Experimental                                                    | 1b3b      |               |
+|        | NEXUS     | Touch Screen    | [Requested #906](https://github.com/ckb-next/ckb-next/issues/906) | 1b8E      |               |
+|        | Vengeance | RAM             | [Requested #589](https://github.com/ckb-next/ckb-next/issues/589) |           |               |
 
 \* = hardware playback not supported. Settings will be saved to software only.
