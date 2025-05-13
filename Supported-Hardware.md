@@ -38,7 +38,7 @@ Please note that version listed below is the absolute minimum required. It is no
 | **K63**    | Compact                     | Supported                                                            | 1b40      | < 0.2.7       | adf8dea |
 |            | Wireless                    | \*Experimental #74                                                   | 1b45      | 6.0           | 3278cc9 |
 |            | Wireless - USB Receiver     | See above                                                            | 1b50      | ^             | ^       |
-| **K65**    | RGB MINI 60%                | [Requested #721](https://github.com/ckb-next/ckb-next/issues/721)    | 1baf      |               |         |
+| **K65**    | RGB MINI 60%                | Supported                                                            | 1baf      | 0.6.1         |         |
 |            | LUX                         | Supported                                                            | 1b37      | ≤3.0          |         |
 |            | RapidFire                   | Supported                                                            | 1b39      | ≤3.0          |         |
 |            | PLUS WIRELESS               | [Requested #1060](https://github.com/ckb-next/ckb-next/issues/1060)  | 2b10      |               |         |
