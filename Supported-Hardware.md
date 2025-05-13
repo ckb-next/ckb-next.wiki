@@ -46,6 +46,7 @@ Please note that version listed below is the absolute minimum required. It is no
 | **K68**    | RGB                         | Supported                                                            | 1b4f      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                            | 1b3f      | ≤3.0          |         |
 | **K70**    | Core RGB                    | [Requested #1010](https://github.com/ckb-next/ckb-next/issues/1010)  | 1bff      |               |         |
+|            | CORE RGB Mechanical         | [Requested #1109](https://github.com/ckb-next/ckb-next/issues/1109)  | 2b0a      |               |         |
 |            | CORE RGB (DE) (UK)          | [Requested #1019](https://github.com/ckb-next/ckb-next/issues/1019)  | 1bfd      |               |         |
 |            | CORE SE RGB                 | [Requested #1083](https://github.com/ckb-next/ckb-next/issues/1083)  | 2b09      |               |         |
 |            | RGB                         | Supported                                                            | 1b13      | ≤3.0          |         |
