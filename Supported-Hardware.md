@@ -156,18 +156,17 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # Headsets
 
-| FAMILY       | MODEL             | Purpose           | STATUS                                                              | Device ID   | SINCE VERSION |
-| ------------ | ----------------- | ----------------- | ------------------------------------------------------------------- | ----------- | ------------- |
-| **VIRTUOSO** | RGB WIRELESS      | Headset           | [Requested #1059](https://github.com/ckb-next/ckb-next/issues/1059) | 0a3d        |               |
-|              | RGB WIRELESS SE   | Headset           | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a46        |               |
-|              | RGB WIRELESS XT   | Headset           | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a64 & 0a62 |               |
-| **VOID**     | Wired RGB         | Headset           | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a        |               |
-|              | PRO RGB           | Headset           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14        |               |
-|              | ELITE             | Headset           | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50        |               |
-| **HS80**     | RGB WIRELESS (DE) | Headset           | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b        |               |
-|              | RGB WIRELESS (EU) | Headset           | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97        |               |
-|              | RGB WIRELESS (EU) | Headset           | [Requested #1100](https://github.com/ckb-next/ckb-next/issues/1100) | 0a71        |               |
-|              | Slipstream        | Wireless Receiver | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   |             |               |
+| FAMILY       | MODEL             | Purpose | STATUS                                                              | Device ID   | SINCE VERSION |
+| ------------ | ----------------- | ------- | ------------------------------------------------------------------- | ----------- | ------------- |
+| **VIRTUOSO** | RGB WIRELESS      | Headset | [Requested #1059](https://github.com/ckb-next/ckb-next/issues/1059) | 0a3d        |               |
+|              | RGB WIRELESS SE   | Headset | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a46        |               |
+|              | RGB WIRELESS XT   | Headset | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a64 & 0a62 |               |
+| **VOID**     | Wired RGB         | Headset | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a        |               |
+|              | PRO RGB           | Headset | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14        |               |
+|              | ELITE             | Headset | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50        |               |
+| **HS80**     | RGB WIRELESS (DE) | Headset | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b        |               |
+|              | RGB WIRELESS (EU) | Headset | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97        |               |
+|              | RGB WIRELESS (EU) | Headset | [Requested #1100](https://github.com/ckb-next/ckb-next/issues/1100) | 0a71        |               |
 
 # Laptops
 
@@ -194,3 +193,11 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 |        | Vengeance | RAM              | [Requested #589](https://github.com/ckb-next/ckb-next/issues/589) |           |               |
 
 \* = hardware playback not supported. Settings will be saved to software only.
+
+# Slipstream Wireless
+
+See all issues with the [Slipstream Wireless label](https://github.com/ckb-next/ckb-next/labels/Slipstream%20Wireless)
+
+| Device ID | Asociated Issue                                           |
+| --------- | --------------------------------------------------------- |
+| 1ba6      | [#1147](https://github.com/ckb-next/ckb-next/issues/1147) |
