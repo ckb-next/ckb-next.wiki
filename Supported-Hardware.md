@@ -96,7 +96,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | ULTRA Wireless              | [Requested #950](https://github.com/ckb-next/ckb-next/issues/950)      | 1bb5        |               |
 |            | ULTRA Wireless              | [Requested #1126](https://github.com/ckb-next/ckb-next/issues/1126)    | 1ba6        |               |
 |            | ELITE                       | \*Supported [#347](https://github.com/ckb-next/ckb-next/issues/347)    | 1b5a        | 3fce42e       |
-| M75        | Air                         | [Requested #1112](https://github.com/ckb-next/ckb-next/issues/1112)    | 1bdc        |               |
+| M75        | Air                         | [Requested #1112](https://github.com/ckb-next/ckb-next/issues/1112)    | Slipstream  |               |
 |            | WIRELESS                    | [Requested #1125](https://github.com/ckb-next/ckb-next/issues/1125)    | 1bf1        |               |
 | M95        | VENGEANCE                   | Supported                                                              | 1b06        |               |
 | Sabre      | RGB LASER                   | Supported                                                              | 1b19        |               |
@@ -191,12 +191,13 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 
 # Wireless Support
 
-Wireless is not currently supported for any device (mouse, keyboard, headphones, etc.) that has a USB receiver.
+Wireless is not currently supported for any device (mouse, keyboard, headphones, etc.) that has a USB receiver unless specifically denoted in a table above.
 See all issues with the [Slipstream Wireless label](https://github.com/ckb-next/ckb-next/labels/Slipstream%20Wireless)
 
-| Device ID | Asociated Issue                                           |
-| --------- | --------------------------------------------------------- |
-| 1ba6      | [#1147](https://github.com/ckb-next/ckb-next/issues/1147) |
+| Product                          | Asociated Issue                                           | Device ID |
+| -------------------------------- | --------------------------------------------------------- | --------- |
+| M75 Air                          | [#1112](https://github.com/ckb-next/ckb-next/issues/1112) | 1bdc      |
+| SLIPSTREAM WIRELESS USB Receiver | [#1147](https://github.com/ckb-next/ckb-next/issues/1147) | 1ba6      |
 
 # Other Devices
 
