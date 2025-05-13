@@ -93,6 +93,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | PRO                         | Supported                                                              | 1b2e        |               |
 |            | ULTRA                       | [Requested #912](https://github.com/ckb-next/ckb-next/issues/912)      | 1b9e        |               |
 |            | ULTRA Wireless              | [Requested #950](https://github.com/ckb-next/ckb-next/issues/950)      | 1bb5        |               |
+|            | ULTRA Wireless              | [Requested #1126](https://github.com/ckb-next/ckb-next/issues/1126)    | 1ba6        |               |
 |            | ELITE                       | \*Supported [#347](https://github.com/ckb-next/ckb-next/issues/347)    | 1b5a        | 3fce42e       |
 | M75        | Air                         | [Requested #1112](https://github.com/ckb-next/ckb-next/issues/1112)    | 1bdc        |               |
 |            | WIRELESS                    | [Requested #1125](https://github.com/ckb-next/ckb-next/issues/1125)    | 1bf1        |               |
