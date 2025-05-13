@@ -51,7 +51,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | RGB                         | Supported                                                            | 1b13      | ≤3.0          |         |
 |            | TKL CHAMPION SERIES         | [Requested #745](https://github.com/ckb-next/ckb-next/issues/745)    | 1b73      |               |         |
 |            | TKL CHAMPION SERIES Optical | [Requested #1003](https://github.com/ckb-next/ckb-next/issues/1003)  | 1bb9      |               |         |
-|            | RGB PRO                     | [Requested #865](https://github.com/ckb-next/ckb-next/issues/865)    | 1bb3      |               |         |
+|            | RGB PRO                     | Supported                                                            | 1bb3      | v0.6.2        |         |
 |            | RGB PRO Optical-Mechanical  | [Requested #1062](https://github.com/ckb-next/ckb-next/issues/1062)  | 1bc4      |               |         |
 |            | RGB PRO Optical-Mechanical  | [Requested #990](https://github.com/ckb-next/ckb-next/issues/990)    | 1bc6      |               |         |
 |            | RGB PRO Optical-Mechanical  | [Requested #996](https://github.com/ckb-next/ckb-next/issues/996)    | 1bd4      |               |         |
