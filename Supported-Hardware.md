@@ -34,8 +34,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | RGB PRO SE                  | \*Supported                                                          | 1b8d      | 5.0           | a5c5c4f |
 |            | RGB PRO                     | \*Supported                                                          | 1ba0      | 5.0           | af7ecdf |
 |            | PRO (Monochrome)            | \*Supported                                                          | 1b83      | 0.5.1 (git)   |         |
-|            | PRO TKL RGB                 | Supported                                                            | 1bc7      | 0.6.0         |
-|            |
+|            | PRO TKL RGB                 | Supported                                                            | 1bc7      | 0.6.0         | e8864f8 |
 | **K63**    | Compact                     | Supported                                                            | 1b40      | < 0.2.7       | adf8dea |
 |            | Wireless                    | \*Experimental #74                                                   | 1b45      | 6.0           | 3278cc9 |
 |            | Wireless - USB Receiver     | See above                                                            | 1b50      | ^             | ^       |
