@@ -42,6 +42,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | LUX                         | Supported                                                            | 1b37      | ≤3.0          |         |
 |            | RapidFire                   | Supported                                                            | 1b39      | ≤3.0          |         |
 |            | PLUS WIRELESS               | [Requested #1060](https://github.com/ckb-next/ckb-next/issues/1060)  | 2b10      |               |         |
+|            | PRO MINI RGB 65% Optical    | [Requested #1111](https://github.com/ckb-next/ckb-next/issues/1111)  | 1bd7      |               |         |
 | **K66**    | RGB                         | Supported                                                            | 1b41      | 3.2           |         |
 | **K68**    | RGB                         | Supported                                                            | 1b4f      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                            | 1b3f      | ≤3.0          |         |
