@@ -53,7 +53,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | CORE SE RGB                 | [Requested #1083](https://github.com/ckb-next/ckb-next/issues/1083)  | 2b09      |               |         |
 |            | RGB                         | Supported                                                            | 1b13      | ≤3.0          |         |
 |            | TKL CHAMPION SERIES         | Supported                                                            | 1b73      | 0.6.1         |         |
-|            | TKL CHAMPION SERIES Optical | [Requested #1003](https://github.com/ckb-next/ckb-next/issues/1003)  | 1bb9      |               |         |
+|            | TKL CHAMPION SERIES Optical | Supported                                                            | 1bb9      | >0.6.2        | c54a82b |
 |            | PRO RGB TKL Magnetic        | [Requested #1119](https://github.com/ckb-next/ckb-next/issues/1119)  | 2b14      |               |         |
 |            | RGB PRO                     | Supported                                                            | 1bb3      | 0.6.2         |         |
 |            | RGB PRO Optical-Mechanical  | [Requested #1062](https://github.com/ckb-next/ckb-next/issues/1062)  | 1bc4      |               |         |
