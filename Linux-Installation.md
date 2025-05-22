@@ -53,13 +53,19 @@ rc-update add ckb-next-daemon
 Arch Linux:
 
 ```bash
-sudo pacman -S base-devel cmake libsystemd qt5-base zlib libdbusmenu-qt5 quazip libpulse qt5-tools libxcb xcb-util-wm qt5-x11extras git
+sudo pacman -S base-devel cmake libsystemd zlib libpulse libxcb xcb-util-wm qt6-base quazip-qt6 qt6-tools qt6-wayland git
 ```
 
-Debian/Ubuntu (18.04+):
+Debian/Ubuntu (24.04+):
 
 ```bash
 sudo apt install build-essential cmake libudev-dev qtbase5-dev zlib1g-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev git libdbusmenu-qt5-dev
+```
+
+Debian/Ubuntu (20.04, 22.04):
+
+```bash
+sudo apt install build-essential cmake qt6-base-dev libudev-dev zlib1g-dev libpulse-dev libquazip1-qt6-dev qt6-tools-dev qt6-wayland-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev
 ```
 
   <!-- * Ubuntu (16.04): `sudo apt install build-essential cmake libudev-dev qt5-default zlib1g-dev libpulse-dev libquazip5-dev libqt5x11extras5-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev qttools5-dev-tools git libdbusmenu-qt5-dev` -->
