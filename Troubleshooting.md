@@ -78,6 +78,8 @@ ExecStart=/usr/bin/ckb-next-daemon --enable-experimental
 
 **WARNING:** The path might not always be `/usr/bin/ckb-next-daemon`. When running the `sudo systemctl edit ckb-next-daemon` command, there should be an `ExecStart=` line in blue near the bottom. You can simply copy the path from that one and use it instead of `/usr/bin/ckb-next-daemon` in the pasted text.
 
+Finally, to save the changes and close the text editor, press <kbd>Ctrl</kbd> + <kbd>X</kbd>, then <kbd>Y</kbd> and lastly <kbd>Enter</kbd>.
+
 Then, restart the daemon:
 
 ```bash
