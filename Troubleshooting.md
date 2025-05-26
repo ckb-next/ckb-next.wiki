@@ -94,17 +94,18 @@ __NV_DISABLE_EXPLICIT_SYNC=1 ckb-next
 QT_QPA_PLATFORM=xcb ckb-next
 ```
 
-Try install from source, and if that doesn't work try building against QT6
+Try install from source, and if that doesn't work try building against Qt6
 
 This [issue](https://github.com/ckb-next/ckb-next/issues/1097#issuecomment-2379504228) provides further reading
 
 To persist these changes, and you used a DE to autostart ckb-next, you can edit the desktop file to include the variable.
 
 ```bash
-sudo nano /usr/share/applications/ckb-next.desktop
+cp /usr/share/applications/ckb-next.desktop ~/.local/share/applications/
+nano ~/.local/share/applications/ckb-next.desktop
 ```
 
-and add `env VARIABLE=VALUE` before the command.
+and add `env VARIABLE=VALUE` before the `ckb-next` command, right after `Exec=`.
 
 Example:
 
