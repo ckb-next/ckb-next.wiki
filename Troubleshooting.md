@@ -46,6 +46,8 @@ sudo ckb-next-daemon --enable-experimental
 
 You can now test the functionality of the device.
 
+**NOTE:** If the above command returns `sudo: ckb-next-daemon: command not found`, then it's possible your Linux distribution has placed the daemon somewhere else. You can run `systemctl cat ckb-next-daemon` and then look at the `ExecStart=` line to get the path. For example, it may show `ExecStart=/usr/libexec/ckb-next-daemon`. In this case, you will need to run `sudo /usr/libexec/ckb-next-daemon --enable-experimental`.
+
 If the level of support provided is satisfactory for daily use, these changes can be applied permanently, as shown in the [next section](#enabling-experimental-support-on-boot).
 
 Otherwise, you can press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop `ckb-next-daemon` and then re-start it using systemd:
@@ -63,24 +65,30 @@ If your experimentally supported device is a keyboard and it stopped functioning
 If everything went well and you wish to enable experimental support for every boot, in a terminal run:
 
 ```bash
-sudo nano /usr/lib/systemd/system/ckb-next-daemon.service
+sudo EDITOR=nano systemctl edit ckb-next-daemon
 ```
 
-In there, add the flag
+In there, paste the following:
 
 ```
 [Service]
+ExecStart=
 ExecStart=/usr/bin/ckb-next-daemon --enable-experimental
 ```
 
-**WARNING:** if ckb-next was manually installed from source (e.g. `./quickinstall`, `make install`) then the path above should be `/usr/local/bin/ckb-next-daemon`.
+**WARNING:** The path might not always be `/usr/bin/ckb-next-daemon`. When running the `sudo systemctl edit ckb-next-daemon` command, there should be an `ExecStart=` line in blue near the bottom. You can simply copy the path from that one and use it instead of `/usr/bin/ckb-next-daemon` in the pasted text.
+
+Then, restart the daemon:
 
 ```bash
-sudo systemctl daemon-reload # or reboot
 sudo systemctl restart ckb-next-daemon
 ```
 
-To revert the changes, simply remove the `--enable-experimental` flag from the `ExecStart` line in the service file. and reload the daemon/reboot.
+To revert the changes, simply run
+```bash
+sudo systemctl revert ckb-next-daemon
+sudo systemctl restart ckb-next-daemon
+```
 
 ## Crash on Wayland with NVIDIA GPUs
 
