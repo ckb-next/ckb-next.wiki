@@ -110,7 +110,7 @@ Try install from source, and if that doesn't work try building against Qt6
 
 This [issue](https://github.com/ckb-next/ckb-next/issues/1097#issuecomment-2379504228) provides further reading
 
-To persist these changes, and you used a DE to autostart ckb-next, you can edit the desktop file to include the variable.
+To persist these changes, you can edit the desktop files. First for the application in the system menu/dash:
 
 ```bash
 cp /usr/share/applications/ckb-next.desktop ~/.local/share/applications/
@@ -125,6 +125,13 @@ Example:
 # Exec=/usr/bin/ckb-next
 Exec=env __NV_DISABLE_EXPLICIT_SYNC=1 /usr/bin/ckb-next
 ```
+
+Then, if you have autostart enabled in ckb-next's settings, first copy the autostart file and edit the copy in the same way as before:
+```
+cp ~/.config/autostart/ckb-next.autostart.desktop ~/.config/autostart/ckb-next.custom.desktop
+nano ~/.config/autostart/ckb-next.custom.desktop
+```
+Then, make sure to *disable autostart from ckb-next's settings*.
 
 ## USBHID Quirks
 
