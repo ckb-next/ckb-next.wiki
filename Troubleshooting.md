@@ -86,6 +86,8 @@ Then, restart the daemon:
 sudo systemctl restart ckb-next-daemon
 ```
 
+### Disabling experimental support on boot
+
 To revert the changes, simply run
 ```bash
 sudo systemctl revert ckb-next-daemon
