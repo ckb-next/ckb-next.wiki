@@ -58,7 +58,7 @@ sudo systemctl start ckb-next-daemon
 
 Your devices should now function as before.
 
-If your experimentally supported device is a keyboard and it stopped functioning while experimental support was enabled, you will need to plug in a different keyboard to stop `ckb-next-daemon` in order to regain control. An unplug/replug might also be necessary afterwards.
+If your experimentally supported device is a keyboard and it stopped functioning while experimental support was enabled, you will need to plug in a different keyboard to stop `ckb-next-daemon` in order to regain control. It might be possible to press X on the terminal that ckb-next-daemon is running using the mouse to avoid a reboot. A device unplug/replug will also be necessary afterwards.
 
 ### Enabling experimental support on boot
 
