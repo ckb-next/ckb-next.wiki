@@ -68,7 +68,7 @@ If everything went well and you wish to enable experimental support for every bo
 sudo EDITOR=nano systemctl edit ckb-next-daemon
 ```
 
-In there, paste the following:
+In there, paste the following **at the beginning of the file**:
 
 ```
 [Service]
