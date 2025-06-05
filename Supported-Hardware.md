@@ -69,7 +69,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | LUX RGB                     | Supported                                                            | 1b33      | ≤3.0          |         |
 |            | RGB RAPIDFIRE               | Supported                                                            | 1b38      | ≤3.0          |         |
 |            | RAPIDFIRE                   | Supported                                                            | 1b3a      | ≤3.0          |         |
-| **K90**    | VENGEANCE                   | Supported                                                            | 1b02      | ≤3.0          |         |
+| **K90**    | VENGEANCE                   | Supported                                                            | 1b02      | 0.6.3         |         |
 | **K95**    | PLATINUM                    | \*Supported                                                          | 1b2d      | ≤3.0          |         |
 |            | PLATINUM SE                 | [Requested #1027](https://github.com/ckb-next/ckb-next/issues/1027)  | 1b82      |               |         |
 |            | PLATINUM XT                 | \*Supported                                                          | 1b89      | 5.0           | 289192d |
