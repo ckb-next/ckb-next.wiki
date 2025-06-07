@@ -33,7 +33,7 @@ The following steps need to be followed after every system boot to perform a cap
 
 5. Double click on the correct usbmonX option in Wireshark, where X is the bus number
     * In the above example, it would be usbmon1
-    * **WARNING:** All devices reported by `lsusb` on the same bus will be captured. If `lsusb` reports USB headphones/headset, a webcam, or other sensitive device on the bus that will be captured, unplug it or make sure it is not running at the time of the capture. Make sure to not type any passwords while capturing.
+    * **WARNING:⚠️** All devices reported by `lsusb` on the same bus will be captured. If `lsusb` reports USB headphones/headset, a webcam, or other sensitive device on the bus that will be captured, unplug it or make sure it is not running at the time of the capture. Make sure to not type any passwords while capturing.
 
 6. Perform the requested or necessary actions on the USB device that need to be captured
 
@@ -62,7 +62,7 @@ To collect a raw text trace, execute following steps.
 
 5. Run `cat` on the correct `Xu` path, where X is the bus number from step #3, and pipe to a file
     * Example for Bus 001: `sudo cat /sys/kernel/debug/usb/usbmon/1u > /tmp/usbmon.out`
-    * **WARNING:** All devices reported by `lsusb` on the same bus will be captured. If `lsusb` reports USB headphones/headset, a webcam, or other sensitive device on the bus that will be captured, unplug it or make sure it is not running at the time of the capture. Make sure to not type any passwords while capturing.
+    * **WARNING:⚠️** All devices reported by `lsusb` on the same bus will be captured. If `lsusb` reports USB headphones/headset, a webcam, or other sensitive device on the bus that will be captured, unplug it or make sure it is not running at the time of the capture. Make sure to not type any passwords while capturing.
 
 6. Perform the requested or necessary actions on the USB device that need to be captured
 
