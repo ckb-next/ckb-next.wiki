@@ -39,7 +39,8 @@ The following steps need to be followed after every system boot to perform a cap
 
 7. Click on the stop button in Wireshark
 
-8. Save and share the capture.
+8. Save and share the capture
+    * Enable "Compress with gzip" in the save dialogue if you intend to attach the file on GitHub issues.
 
 9. Recommended: Ensure Wireshark is not running and unload the `usbmon` module
     * `sudo modprobe -r usbmon`
