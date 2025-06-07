@@ -7,7 +7,7 @@ These instructions work both for native packet captures with ckb-next-daemon, an
 ## Wireshark USB Capture
 
 ### First time setup
-The following steps need to be followed only once.
+The following three steps need to be followed only once.
 
 1. Install Wireshark through your package manager.
     * On Debian/Ubuntu based distributions: `sudo apt install wireshark`
