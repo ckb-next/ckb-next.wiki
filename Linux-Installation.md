@@ -2,9 +2,7 @@
 
 ## Recommended packages
 
-### Ubuntu / Linux Mint / Pop!\_OS
-
-Ubuntu (18.04, 20.04, 22.04, 23.04) or equivalent (Linux Mint 19+, Pop!\_OS)
+### Ubuntu / Linux Mint / Pop!_OS
 
 - [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
 - [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
