@@ -72,7 +72,7 @@ sudo apt install build-essential cmake libudev-dev qtbase5-dev zlib1g-dev libpul
 Fedora:
 
 ```bash
-sudo dnf install gcc gcc-c++ make cmake glibc zlib-devel qt5-qtbase-devel quazip-qt5-devel systemd-devel pulseaudio-libs-devel qt5-linguist qt5-qtx11extras-devel xcb-util-wm-devel xcb-util-devel libxcb-devel git dbusmenu-qt5-devel
+sudo dnf install gcc gcc-c++ make cmake git glibc libxcb-devel make pulseaudio-libs-devel qt6-linguist qt6-qttools-devel qt6-qtbase-devel quazip-qt6-devel qt6-qtwayland-devel systemd-devel xcb-util-devel xcb-util-wm-devel zlib-devel
 ```
 
 If the above returns `nothing provides pkgconfig`, make sure `exclude=xorg-x11*` is commented or removed in `/etc/dnf/dnf.conf`
