@@ -168,7 +168,7 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 |              | RGB WIRELESS SE   | [Requested #785](https://github.com/ckb-next/ckb-next/issues/785)   | 0a46        |               |
 |              | RGB WIRELESS XT   | [Requested #1024](https://github.com/ckb-next/ckb-next/issues/1024) | 0a64 & 0a62 |               |
 |              | Wireless          | [Requested #1152](https://github.com/ckb-next/ckb-next/issues/1152) | 0a42        |               |
-|              | MAX WIRELESS      | [Requested #1166](https://github.com/ckb-next/ckb-next/issues/1166) | 2a02        |               |
+|              | MAX WIRELESS      | [Requested #1166](https://github.com/ckb-next/ckb-next/issues/1166) | 2a00 & 2a02 |               |
 | **VOID**     | Wired RGB         | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a        |               |
 |              | PRO RGB           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14        |               |
 |              | ELITE             | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50        |               |
