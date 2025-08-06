@@ -125,7 +125,7 @@ Please note that version listed below is the absolute minimum required. It is no
 | NIGHTSWORD | RGB                | Supported                                                              | 1b5c        |         |         |
 | DARK CORE  | RGB                | \*Experimental [#101](https://github.com/ckb-next/ckb-next/issues/101) | 1b35 & 1b64 |         |         |
 |            | SE                 | \*Experimental                                                         | 1b4b & 1b51 |         |         |
-|            | PRO SE             | \*Experimental #575                                                    | 1b7e & 1b7f |         | 9b59ae5 |
+|            | PRO SE             | Supported                                                              | 1b7e & 1b7f |         | e5751c1 |
 |            | RGB PRO (EU)       | [Requested #1035](https://github.com/ckb-next/ckb-next/issues/1035)    | 1b80        |         |         |
 | DARKSTAR   | RGB WIRELESS       | [Requested #1078](https://github.com/ckb-next/ckb-next/issues/1078)    | 1bb2        |         |         |
 
