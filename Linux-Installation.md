@@ -57,7 +57,7 @@ sudo pacman -S base-devel cmake libsystemd zlib libpulse libxcb xcb-util-wm qt6-
 Debian/Ubuntu (24.04+):
 
 ```bash
-sudo apt install build-essential cmake qt6-base-dev libudev-dev zlib1g-dev libpulse-dev libquazip1-qt6-dev qt6-tools-dev qt6-wayland-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev
+sudo apt install build-essential cmake qt6-base-dev libudev-dev zlib1g-dev libpulse-dev libquazip1-qt6-dev qt6-tools-dev qt6-wayland-dev libxcb-screensaver0-dev libxcb-ewmh-dev libxcb1-dev wayland-protocols
 ```
 
 Debian/Ubuntu (20.04, 22.04):
