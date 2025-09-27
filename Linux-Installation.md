@@ -1,4 +1,4 @@
-> **NOTE**: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. If you don't know what this means, you can safely ignore this. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`.
+> **NOTE**: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. **If you don't know what this means, you can safely ignore this.** It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`.
 
 ## Recommended packages
 
