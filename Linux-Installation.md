@@ -1,24 +1,26 @@
-> **NOTE**: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`. If you don't know what this means, you can safely ignore this.
+> **NOTE**: If you build your own kernels, ckb-next requires the `uinput` flag to be enabled. If you don't know what this means, you can safely ignore this. It is located under `Device Drivers -> Input Device Support -> Miscellaneous devices -> User level driver support`.
 
 ## Recommended packages
 
-### Ubuntu / Linux Mint / Pop!_OS
+The packages below that aren't clickable can be installed by simply searching for them in your preferred "Software Centre" / "App Store" or by using your package manager (e.g. apt, pacman, dnf) from the terminal.
+
+### Ubuntu / Linux Mint / Pop!_OS / Derivatives:
 
 - [`tatokis/ckb-next`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next) - based on the latest release
 - [`tatokis/ckb-next-git`](https://launchpad.net/~tatokis/+archive/ubuntu/ckb-next-git) - based on the `master` branch
 
-### Arch Linux / Manjaro (AUR)
+### Arch Linux / Manjaro / Derivatives:
 
-- [`aur/ckb-next`](https://aur.archlinux.org/packages/ckb-next) - based on the latest release
+- ckb-next - based on latest release
 - [`aur/ckb-next-git`](https://aur.archlinux.org/packages/ckb-next-git) - based on the `master` branch
 
-### Fedora (28+)
+### Fedora / Derivatives:
 
 - `ckb-next` - based on latest release
 
-### Void Linux (maintained by [@steinex](https://github.com/steinex)):
+### Void Linux:
 
-- [`ckb-next`](https://github.com/void-linux/void-packages/tree/master/srcpkgs/ckb-next) - based on the latest release
+- `ckb-next` - based on the latest release
 
 ### Solus
 
@@ -26,7 +28,7 @@
 
 ### Gentoo
 
-- [`ckb`](https://packages.gentoo.org/packages/app-misc/ckb) - based on the latest release
+- `ckb` - based on the latest release
 
 ### Alpine Linux
 
