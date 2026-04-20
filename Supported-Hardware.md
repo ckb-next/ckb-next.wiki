@@ -50,7 +50,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | CORE RGB Mechanical         | Supported #1109                                                      | 2b0a        |             | 234ade8 |
 |            | CORE RGB TKL                | [Requested #1133](https://github.com/ckb-next/ckb-next/issues/1133)  | 2b01        |             |         |
 |            | CORE RGB TKL Wireless       | [Requested #1176](https://github.com/ckb-next/ckb-next/issues/1176)  | 2b02 & 2b00 |             |         |
-|            | CORE RGB (DE) (UK)          | [Requested #1019](https://github.com/ckb-next/ckb-next/issues/1019)  | 1bfd        |             |         |
+|            | CORE RGB (DE) (UK)          | Supported                                                            | 1bfd        |             | e78f03e |
 |            | CORE SE RGB                 | [Requested #1083](https://github.com/ckb-next/ckb-next/issues/1083)  | 2b09        |             |         |
 |            | RGB                         | Supported                                                            | 1b13        | ≤3.0        |         |
 |            | TKL CHAMPION SERIES         | Supported                                                            | 1b73        | 0.6.1       |         |
