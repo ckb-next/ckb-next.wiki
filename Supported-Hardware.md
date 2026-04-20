@@ -120,6 +120,7 @@ Please note that version listed below is the absolute minimum required. It is no
 |            | PRO XT Ultra-Light | Supported                                                              | 1bac        |         |         |
 |            | PRO Ultra-Light    | Supported                                                              | 1b93        |         |         |
 |            | PRO Wireless       | [Requested #658](https://github.com/ckb-next/ckb-next/issues/658)      | 1b94        |         |         |
+|            | ELITE Wireless     | [Requested #1193](https://github.com/ckb-next/ckb-next/issues/1193)    | 1bba        |         |         |
 | IRONCLAW   | RGB                | \*Supported                                                            | 1b5d        |         |         |
 |            | RGB Wireless       | \*Experimental [#558](https://github.com/ckb-next/ckb-next/issues/558) | 1b4c & 1b66 |         | adc2406 |
 | NIGHTSWORD | RGB                | Supported                                                              | 1b5c        |         |         |
