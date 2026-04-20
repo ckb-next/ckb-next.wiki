@@ -173,6 +173,7 @@ Devices with two IDs indicate a wired and wireless ID, in that order.
 | **VOID**     | Wired RGB         | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a        |               |
 |              | PRO RGB           | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14        |               |
 |              | ELITE             | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50        |               |
+|              | WIRELESS v2       | [Requested #1300](https://github.com/ckb-next/ckb-next/issues/1300) | 2a08        |               |
 | **HS80**     | RGB WIRELESS (DE) | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b        |               |
 |              | RGB WIRELESS (EU) | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97        |               |
 |              | RGB WIRELESS (EU) | [Requested #1100](https://github.com/ckb-next/ckb-next/issues/1100) | 0a71        |               |
