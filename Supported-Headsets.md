@@ -8,6 +8,7 @@
 |          | Wireless                             | [Requested #1152](https://github.com/ckb-next/ckb-next/issues/1152) | 0a42        |          |         |        |
 |          | MAX WIRELESS                         | [Requested #1166](https://github.com/ckb-next/ckb-next/issues/1166) | 2a00 & 2a02 |          |         |        |
 |          | MAX WIRELESS FOR XBOX Gaming Headset | [Requested #1230](https://github.com/ckb-next/ckb-next/issues/1230) | 2a01 & 2a03 | ✓        |         |        |
+|          | SE                                   | [Requested #1257](https://github.com/ckb-next/ckb-next/issues/1257) | 0a47 & 0a48 |          |         |        |
 | VOID     | Wired RGB                            | [Requested #81](https://github.com/ckb-next/ckb-next/issues/81)     | 1b2a        |          |         |        |
 |          | PRO RGB                              | [Requested #735](https://github.com/ckb-next/ckb-next/issues/735)   | 0a14        |          |         |        |
 |          | ELITE                                | [Requested #900](https://github.com/ckb-next/ckb-next/issues/900)   | 0a50        |          |         |        |
