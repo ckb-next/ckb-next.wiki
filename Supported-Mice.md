@@ -20,6 +20,7 @@
 |            | RGB                                    | Supported                                                           | 1b2f        |          | v0.3.0-pre | 29f68dde |
 |            | RGB PRO                                | [Requested #709](https://github.com/ckb-next/ckb-next/issues/709)   | 1b79        |          |            |          |
 |            | Sabre v2 Pro Ultralight Wireless Mouse | [Requested #1252](https://github.com/ckb-next/ckb-next/issues/1252) | 2b28        | ✓        |            |          |
+|            | RGB PRO WIRELESS                       | [Requested #1261](https://github.com/ckb-next/ckb-next/issues/1261) | 1b98        | ✓        |            |          |
 | Scimitar   | RGB                                    | Supported                                                           | 1b1e        |          | v0.3.0-pre | 29f68dde |
 |            | ELITE                                  | \*Supported                                                         | 1b8b        |          | v0.4.3     | 4ada3691 |
 |            | ELITE Wireless                         | [Requested #993](https://github.com/ckb-next/ckb-next/issues/993)   | 1bdb        |          |            |          |
