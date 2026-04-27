@@ -45,6 +45,7 @@
 |            | PRO SE                                 | Supported #575                                                      | 1b7e & 1b7f |          | v0.5.0     | 8b153615 |
 |            | RGB PRO (EU)                           | \*Experimental #1035                                                | 1b80 & 1b81 |          | v0.5.0     | 8b153615 |
 | DARKSTAR   | RGB WIRELESS                           | [Requested #1078](https://github.com/ckb-next/ckb-next/issues/1078) | 1bb2        |          |            |          |
+| NIGHTSABRE | CORSAIR NIGHTSABRE WIRELESS            | [Requested #1254](https://github.com/ckb-next/ckb-next/issues/1254) | Slipstream  | ✓        |            |          |
 
 \* = hardware playback not supported. Settings will be saved to software only.
 
