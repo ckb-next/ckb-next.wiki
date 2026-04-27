@@ -16,24 +16,25 @@ Changelogs are generated using [GitHub Changelog Generator](https://github.com/s
 
 Changelogs are generated before tagging, since you will supply release notes as a tag's annotation. Therefore `--future-release` is used in the note below.
 
-_Note: do __not__ just run `github-changelog-generator`. Firstly, it will automatically rewrite `CHANGELOG`. Instead, you will want to append the changelog manually after editing it. Secondly, it'll give you a lot of unneded information. Make sure to familiarize yourself with program's options. Minimal example: `github_changelog_generator --since-tag v0.2.7 --future-release v0.2.8 --release-branch master`_.
+_Note: do **not** just run `github-changelog-generator`. Firstly, it will automatically rewrite `CHANGELOG`. Instead, you will want to append the changelog manually after editing it. Secondly, it'll give you a lot of unneded information. Make sure to familiarize yourself with program's options. Minimal example: `github_changelog_generator --since-tag v0.2.7 --future-release v0.2.8 --release-branch master`_.
 
 # Tags
 
 Tags are done on any branch.
 
-__Annotated and GPG-signed tags__ (see `git-tag(1)`) are used. They are in form `vA.B.C`, where `A`,`B`,`C` are numbers 0-99 (example: `v0.2.7`).
+**Annotated and GPG-signed tags** (see `git-tag(1)`) are used. They are in form `vA.B.C`, where `A`,`B`,`C` are numbers 0-99 (example: `v0.2.7`).
 
 Tags follow [semver](http://semver.org/) in general, but there are no strict rules. Listen to your heart.
+
 <!-- TODO: Roadmap -->
 
 Every tag contains a changelog as its annotation. See [Changelogs](#changelogs) and [Releases](#releases) for the details (example: `git tag -l -n99 v0.2.8`).
 
-_Note: while pushing new tags, remember __not__ to do `git push --tags` as it pushes all tags. Always push only the newest tag (example: `git push v0.2.8`)._
+_Note: while pushing new tags, remember **not** to do `git push --tags` as it pushes all tags. Always push only the newest tag (example: `git push v0.2.8`)._
 
 # Releases
 
-Releases are done __only__ on `master` branch.
+Releases are done **only** on `master` branch.
 
 When we are ready to release the next iteration, the commit that bumps the `VERSION` file is tagged (example: `git show v0.2.8`).
 

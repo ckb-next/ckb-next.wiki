@@ -6,7 +6,7 @@
 
 If bytes are omitted from the response, it means that we don't think they matter.
 
-If we aren't sure what a command does, we'll put the dubious command in *italics*.
+If we aren't sure what a command does, we'll put the dubious command in _italics_.
 
 ## What we know so far
 
@@ -29,7 +29,7 @@ The protocol uses USB URB interrupts - URB control packets work on most devices,
 
 ### `07 02 00` - Medium reset
 
-So named because it takes an amount of time in between the fast reset and the slow reset. 
+So named because it takes an amount of time in between the fast reset and the slow reset.
 
 ### `07 02 01` - Fast reset
 
@@ -53,13 +53,13 @@ On mice, this makes the physical DPI and sniper buttons control the DPI settings
 
 On mice, this makes the physical DPI and sniper buttons generate events, but the mouse will do nothing about them by itself. On keyboards, this generates driver events for the M-keys. This is the default in Corsair mode.
 
-### *`07 05`* - Lighting control
+### _`07 05`_ - Lighting control
 
-### *`07 05 01`* - Switch to hardware lighting control
+### _`07 05 01`_ - Switch to hardware lighting control
 
 The ckb code says this is meant to enable hardware lighting control, like when the device comes out of reset. However, I can't get anything from it. Perhaps it requires you to set a colour and then switch it into hardware mode?
 
-### *`07 05 02 00 0X`* - Switch to software lighting control
+### _`07 05 02 00 0X`_ - Switch to software lighting control
 
 **This should be your second packet.**
 
@@ -71,21 +71,21 @@ The ckb code says this is meant to enable software lighting control, like when t
 
 `RR`, `GG` and `BB` are the red, green and blue bytes. Note that it does not change the lighting colour, that has to be done with a `07 22` packet.
 
-### *`07 22 ZZ 01`* - Submit mouse colour change
+### _`07 22 ZZ 01`_ - Submit mouse colour change
 
 Packet payload is a stream of `NN RR GG BB` bytes for each lighting zone - `NN` is the lighting zone number, and `RR`, `GG` and `BB` are the red, green and blue bytes respectively. `ZZ` is the number of lighting zones.
 
-### *`07 27 00 00 NN`* - Submit keyboard colour change - 9 bit colour
+### _`07 27 00 00 NN`_ - Submit keyboard colour change - 9 bit colour
 
-Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-next/wiki/Corsair-Protocol#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of red values per key (one byte, least significant three bits of colour), followed by green (same format), followed by blue (same format). The bytes must be contiguous - the green bytes must start at the end of the red bytes, even if this is in the middle of a packet.
+Must be preceded by a stream of [`7f` packets](#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of red values per key (one byte, least significant three bits of colour), followed by green (same format), followed by blue (same format). The bytes must be contiguous - the green bytes must start at the end of the red bytes, even if this is in the middle of a packet.
 
 `NN` indicates the number of bytes in the `7f` packet stream payloads (60 byte payload per packet) - must be a multiple of 3 (for red, green and blue).
 
-### *`07 28 0C 0N 0F`* - Submit keyboard colour change - 24 bit colour
+### _`07 28 0C 0N 0F`_ - Submit keyboard colour change - 24 bit colour
 
-Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-next/wiki/Corsair-Protocol#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of:
+Must be preceded by a stream of [`7f` packets](#7f-nn-ss-00---write-multiple-packet-stream), in the sequence of:
 
-`C` is the colour type, `N` is the number of packets (not bytes!) for this colour, `F` is a finish marker - `1` if not finished, `2` if finished. If setting the keyboard to a single static colour, for example blue, it is not necessary to send packets for red and green (this is actually how the corsair protocol behaves) and `F` is set to `2`; that said, sending subsequent red and green packets would result in layering regardless. Below is an example of a layered RGB colour change. 
+`C` is the colour type, `N` is the number of packets (not bytes!) for this colour, `F` is a finish marker - `1` if not finished, `2` if finished. If setting the keyboard to a single static colour, for example blue, it is not necessary to send packets for red and green (this is actually how the corsair protocol behaves) and `F` is set to `2`; that said, sending subsequent red and green packets would result in layering regardless. Below is an example of a layered RGB colour change.
 
 - Red values per key (one byte of colour) in 3 `7f` packets.
 - `07 28 01 03 01` - `C` for red is `1`, `0N` is number of packets for this colour - `3`, `0F` is `1` - packets are not finished.
@@ -103,6 +103,7 @@ Must be preceded by a stream of [`7f` packets](https://github.com/mattanger/ckb-
 ckb-next only parses from the first 16 bytes. This packet seems to have two forms, which diverge at the 21st byte according to whether the device is a keyboard or mouse.
 
 Example response (common):
+
 ```
 0e [Read command]
 01 [Firmware information]
@@ -128,9 +129,10 @@ Example response (common):
 ```
 
 Continuation from a keyboard:
+
 ```
 c0 [??? - keyboard identification byte?]
-ff [???] 
+ff [???]
 40 [???]
 00 [???]
 03 [???]
@@ -144,6 +146,7 @@ ff [???]
 ```
 
 Continuation from a mouse:
+
 ```
 c1 [??? - mouse identification byte?]
 ff [???]
@@ -179,21 +182,23 @@ dc
 ```
 
 Continuation from a mousepad:
+
 ```
 c2 [??? - mousepad identification byte?]
-ff [???] 
-40 
+ff [???]
+40
 00
 00
 00
 ...
 ```
 
-### *`0e 0e`* - ???
+### _`0e 0e`_ - ???
 
 This is a bool.
 
 Example response:
+
 ```
 0e [Read command]
 0e [???]
@@ -204,11 +209,12 @@ Example response:
 
 ### `0e 13` - Mouse-related functions (we think)
 
-### *`0e 13 01 00`*, *`0e 13 01 01`* - ???
+### _`0e 13 01 00`_, _`0e 13 01 01`_ - ???
 
 This seems to be multiple booleans.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -225,6 +231,7 @@ There are six mouse DPI modes - sniper mode at 0, and 5 user-selectable modes fr
 ### `0e 13 02 00` - Mouse DPI indicator mode - note this is not the same as the DPI mode.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -236,6 +243,7 @@ Example response:
 ### `0e 13 02 01` - Mouse DPI mode.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -244,11 +252,12 @@ Example response:
 02 [User mode 2]
 ```
 
-### *`0e 13 03 00`*, `0e 13 03 01` - Mouse lift height.
+### _`0e 13 03 00`_, `0e 13 03 01` - Mouse lift height.
 
 There are 4 lift height modes, from Low at 1 to High at 5. Anything outside this range should be accepted, but assumed to be Low.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -257,11 +266,12 @@ Example response:
 02 [Medium lift height]
 ```
 
-### *`0e 13 04 00`*, `0e 13 04 01` - Mouse angle snap.
+### _`0e 13 04 00`_, `0e 13 04 01` - Mouse angle snap.
 
 Mouse angle snap is either off (0) or on (1).
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -270,11 +280,12 @@ Example response:
 00 [Angle snap is off]
 ```
 
-### *`0e 13 05 00`*, `0e 13 05 01` - DPI enabled bitmask.
+### _`0e 13 05 00`_, `0e 13 05 01` - DPI enabled bitmask.
 
 Returns a bit mask of all enabled DPI settings, where the Nth bit is set if the Nth DPI setting is enabled.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -283,11 +294,12 @@ Example response:
 3f [All six DPI modes are enabled]
 ```
 
-### *`0e 13 06 00`*, *`0e 13 06 01`* - ???
+### _`0e 13 06 00`_, _`0e 13 06 01`_ - ???
 
 This might return a percentage? But of what?
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -296,11 +308,12 @@ Example response:
 64 [100 - I think this is a percentage, but of what?]
 ```
 
-### *`0e 13 07 00`*, *`0e 13 07 01`* - ???
+### _`0e 13 07 00`_, _`0e 13 07 01`_ - ???
 
 This seems to be a boolean.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -309,11 +322,12 @@ Example response:
 01 [I think this is a bool, but I need to dig more.]
 ```
 
-### *`0e 13 0a 00`*, *`0e 13 0a 01`* - ???
+### _`0e 13 0a 00`_, _`0e 13 0a 01`_ - ???
 
 This could be a boolean? Or a int.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -322,11 +336,12 @@ Example response:
 00 [??? - Helpful, I know, but it *does* return something]
 ```
 
-### *`0e 13 0b 00`*, *`0e 13 0b 01`* - ???
+### _`0e 13 0b 00`_, _`0e 13 0b 01`_ - ???
 
 This is a bool. It's set with `... 01` but clear with `... 00`.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -335,11 +350,12 @@ Example response:
 01 [A bool, I think.]
 ```
 
-### *`0e 13 0c 00`*, *`0e 13 0c 01`* - ???
+### _`0e 13 0c 00`_, _`0e 13 0c 01`_ - ???
 
 This is an int of some form, I think. It gives an int with `... 01`, but zeroes with `... 00`.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -354,6 +370,7 @@ ff [??? - 0xff0a (converting endian) is 65,290. Any ideas?]
 Returns the current colour of the Xth zone. It responds to zone 0 and 1 on my mouse.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -364,11 +381,12 @@ ff [Colour green channel]
 00 [Colour blue channel]
 ```
 
-### *`0e 13 dX 00`*, `0e 13 dX 01` - Query Xth DPI zone info.
+### _`0e 13 dX 00`_, `0e 13 dX 01` - Query Xth DPI zone info.
 
 This returns the X and Y DPI, as well as the DPI light RGB info.
 
 Example response:
+
 ```
 0e [Read command]
 13 [Mouse]
@@ -392,6 +410,7 @@ This returns a 16-byte GUID, plus a 4-byte "modified" flag for the Xth mode.
 With the exception of the K95, most keyboards and mice have only one mode.
 
 Example response:
+
 ```
 0e [Read command]
 15 [Mode ID]
@@ -408,6 +427,7 @@ Example response:
 This returns a null-terminated 16 character UTF-16LE string.
 
 Example response:
+
 ```
 0e [Read command]
 16 [Mode name]
@@ -415,9 +435,9 @@ Example response:
 01 [Query 1st mode name]
 48
 00 [U+0048 'H']
-77 
+77
 00 [U+0077 'w']
-4d 
+4d
 00 [U+004d 'M']
 <etc for another 26 bytes>
 ```

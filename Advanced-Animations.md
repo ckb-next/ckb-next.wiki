@@ -9,11 +9,12 @@ After adding the mviz animation, you will need to use the PulseAudio Volume Cont
 Once `pavucontrol` is open, switch to the `Recording` tab. There you will see the ckb-next music visualizer listed.
 ![pavucontrol](assets/animations/mviz/3f43ceb533f8.png)
 
-Click on the dropdown located to the right, and select the device you want to use the visualizer on. Usually that will 
+Click on the dropdown located to the right, and select the device you want to use the visualizer on. Usually that will
 be one of the `monitor` ones, but you can also use it on microphones and line in.
 ![pavucontrol dropdown](assets/animations/mviz/57223d677d41.png)
 
 ### on macOS or Linux with PortAudio:
+
 <u>macOS only:</u> You need to install software that creates an input device that lets you record system audio. Such software is [SoundFlower](https://github.com/mattingalls/Soundflower/releases).
 
 By default, the music visualiser will capture audio from the default device, most likely the microphone.
@@ -28,10 +29,12 @@ This animation lets you control color assignments via external programs.
 ### Usage
 
 Example:
+
 - `echo "rgb ff00ffff" > /tmp/ckbpipe000`
 - `echo "rgb space:00ff00ff" > /tmp/ckbpipe000`
 
 Syntax is either `rgb <r><g><b><a>` or `rgb <k>:<r><g><b><a>`:
+
 - `<r>` is the red value of the color in 2-digit hexadecimal notation
 - `<g>` is the green value of the color in 2-digit hexadecimal notation
 - `<b>` is the blue value of the color in 2-digit hexadecimal notation
@@ -42,6 +45,7 @@ Syntax is either `rgb <r><g><b><a>` or `rgb <k>:<r><g><b><a>`:
 Specifically "&lt;k&gt;" corresponds to a led zone, which includes each individual key on a keyboard, the front and back panels of a mouse, or specific zones on a three-zone keyboard.
 
 If you are really curious as to what zones your device has, check `src/gui/keymap.cpp` and check the third item in the `Key` struct.
+
 </details>
 
 ### Example
@@ -57,6 +61,7 @@ First, select the zones you would like to assign this animation to and then sele
 ![ckb-next pipe animation settings dialog](assets/animations/pipe/settings_ckbpipe000.png)
 
 After setting up the animation in the ckb-next GUI, run the following command in a terminal:
+
 ```bash
 while true; \
 do \
@@ -78,6 +83,7 @@ First, select the zones you would like to assign this animation to and then sele
 ![ckb-next pipe animation settings dialog](assets/animations/pipe/settings_ckbpipe001.png)
 
 After setting up the animation in the GUI, run the following command in the project you would like to monitor:
+
 ```bash
 while true; \
 do \
@@ -89,6 +95,7 @@ done;
 ```
 
 Optionally, you can assign individual keys to show whether new files were created:
+
 ```bash
 while true; \
 do \
