@@ -70,6 +70,8 @@
 |          | RGB                         | Supported                                                           | 1b20        |          | v0.3.0-pre | 29f68dde |
 |          | MK.2                        | Supported                                                           | 1b48        |          | v0.3.2     | 07f2a5fc |
 | Vanguard | 96                          | [Requested #1263](https://github.com/ckb-next/ckb-next/issues/1263) | 2b0d        |          |            |          |
+|          | PRO 96 Hall Effect          | [Requested #1310](https://github.com/ckb-next/ckb-next/issues/1310) | 2b0e        |          |            |          |
+| Galleon  | 100 SD                      | [Requested #1264](https://github.com/ckb-next/ckb-next/issues/1264) | 2b0c        |          |            |          |
 
 \* = hardware playback not supported. Settings will be saved to software only.
 
