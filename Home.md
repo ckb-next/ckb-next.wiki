@@ -26,7 +26,7 @@ lsusb -d 1b1c: | sed -E 's/.*ID 1b1c:([0-9a-f]{4}) Corsair (CORSAIR )?/\1 | /'
 | \*Supported    | Device is supported except for the ability to save settings to the device   |
 | \*Experimental | You must [enable experimental devices](How-To-Enable-Experimental-Devices). |
 
-A row with a **commit** but no **version** is only in `master` — install from source (e.g. AUR `ckb-next-git`) to use it. Distribution release packages won't have it until the next tagged release.
+A row with a **commit** but no **version** is only in `master`. Install from source (e.g. AUR `ckb-next-git`) to use it. Distribution release packages won't have it until the next tagged release.
 
 ## Installation
 
