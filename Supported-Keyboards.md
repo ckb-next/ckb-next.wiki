@@ -27,6 +27,7 @@
 |          | RGB                         | Supported                                                           | 1b17        |          | v0.3.0-pre | 29f68dde |
 |          | Legacy                      | Supported                                                           | 1b07        |          | v0.3.0-pre | b9fdb07c |
 |          | Plus Wireless               | [Requested #1207](https://github.com/ckb-next/ckb-next/issues/1207) | 2b11 & 2b07 | ✓        |            |          |
+|          | RGB Mini 60%                | [Requested #1351](https://github.com/ckb-next/ckb-next/issues/1351) | 1bcf        |          |            |          |
 | K66      | RGB                         | Supported                                                           | 1b41        |          | v0.3.2     | 1db02eaa |
 | K68      | RGB                         | Supported                                                           | 1b4f        |          | v0.3.0-pre | 29f68dde |
 |          | RAPIDFIRE                   | Supported                                                           | 1b3f        |          | v0.3.0-pre | 29f68dde |
