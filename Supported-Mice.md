@@ -40,6 +40,7 @@
 |            | ELITE Wireless                         | [Requested #1193](https://github.com/ckb-next/ckb-next/issues/1193) | 1bba              |          |            |          |
 | IRONCLAW   | RGB                                    | \*Supported                                                         | 1b5d              |          | v0.4.2     | dd5a87dd |
 |            | RGB Wireless                           | \*Experimental #558                                                 | 1b4c & 1b66       |          | v0.5.0     | adc24062 |
+|            | Wireless SE                            | [Requested #1329](https://github.com/ckb-next/ckb-next/issues/1329) | 2b00              | ✓        |            |          |
 | NIGHTSWORD | RGB                                    | Supported                                                           | 1b5c              |          | v0.4.3     | fa6dcfbe |
 | DARK CORE  | RGB                                    | \*Experimental #101                                                 | 1b35 & 1b64       |          | v0.5.0     | 3278cc9a |
 |            | SE                                     | \*Experimental                                                      | 1b4b & 1b51       |          | v0.5.0     | 3278cc9a |
