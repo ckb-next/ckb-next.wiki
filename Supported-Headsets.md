@@ -16,6 +16,7 @@
 | HS80     | RGB WIRELESS (DE)                    | [Requested #964](https://github.com/ckb-next/ckb-next/issues/964)   | 0a6b        |          |         |        |
 |          | RGB WIRELESS (EU)                    | [Requested #1026](https://github.com/ckb-next/ckb-next/issues/1026) | 0a97        |          |         |        |
 |          | RGB WIRELESS (EU)                    | [Requested #1100](https://github.com/ckb-next/ckb-next/issues/1100) | 0a71        |          |         |        |
+| Void     | Elite USB Gaming Headset - 0A52      | [Requested #1350](https://github.com/ckb-next/ckb-next/issues/1350) | 0a52        |          |         |        |
 
 \* = hardware playback not supported. Settings will be saved to software only.
 
